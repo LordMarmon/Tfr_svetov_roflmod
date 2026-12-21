@@ -1,17 +1,47 @@
 guiTypes = {
     containerWindowType = {
         name = "svtm_victory_window"
-        size = { width = 944 height = 670 }
+        size = { width = 1001 height = 639 }
         position = { x = 0 y = 0 }
         orientation = center
         origo = center
         moveable = yes
         clipping = no
         background = { name = "svtm_victory_card" spriteType = "GFX_svtm_victory_card" }
+        iconType = {
+            name = "svtm_victory_frame"
+            spriteType = "GFX_Super_event_bg"
+            position = { x = 0 y = 0 }
+        }
+        instantTextBoxType = {
+            name = "svtm_victory_location"
+            position = { x = 112 y = 11 }
+            font = "VCR02_14"
+            text = "svtm_victory_place"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 776 maxHeight = 19 fixedsize = yes format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_victory_headline"
+            position = { x = 112 y = 31 }
+            font = "VCR02_20"
+            text = "svtm_victory_title"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 776 maxHeight = 26 fixedsize = yes format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_victory_text"
+            position = { x = 205 y = 437 }
+            font = "VCR02_16"
+            text = "svtm_victory_quote"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 590 maxHeight = 130 fixedsize = yes format = center
+        }
         buttonType = {
-            name = "svtm_victory_close" position = { x = 312 y = 614 }
+            name = "svtm_victory_close"
+            position = { x = 350 y = 585 }
             buttonText = "svtm_victory_button" buttonFont = "VCR02_16"
-            quadTextureSprite = "GFX_svtm_victory_button" clicksound = click_ok
+            quadTextureSprite = "GFX_spacebar" clicksound = click_ok
         }
     }
 }

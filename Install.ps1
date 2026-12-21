@@ -54,7 +54,7 @@ if ($pos -lt 0 -or $eco.Substring($pos-120,120) -notmatch 'value\s*=\s*12\s*}') 
 $eco = $eco.Insert($pos,'svtm_restore_growth = yes' + $nl + '    ')
 $utf = New-Object System.Text.UTF8Encoding($false)
 [IO.Directory]::CreateDirectory($dst) | Out-Null
-[IO.File]::WriteAllText($marker,'TFR submod - Svetov 4.5.0',$utf)
+[IO.File]::WriteAllText($marker,'TFR submod - Svetov 4.5.1',$utf)
 foreach ($file in Get-ChildItem -LiteralPath $src -Recurse -File) {
     $to = Join-Path $dst ($file.FullName.Substring($src.Length+1))
     [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($to)) | Out-Null

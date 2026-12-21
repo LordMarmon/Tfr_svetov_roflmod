@@ -1,4 +1,7 @@
 spriteTypes = {
-    spriteType = { name = "GFX_svtm_victory_card" texturefile = "gfx/interface/svtm_victory.png" }
-    spriteType = { name = "GFX_svtm_victory_button" texturefile = "gfx/interface/svtm_victory_button.png" }
+    spriteType = {
+        name = "GFX_svtm_victory_card"
+        texturefile = "gfx/interface/svtm_victory.png"
+        legacy_lazy_load = no
+    }
 }
