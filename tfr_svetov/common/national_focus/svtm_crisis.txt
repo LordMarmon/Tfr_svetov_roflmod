@@ -1,0 +1,340 @@
+focus_tree = {
+    id = svtm_crisis_tree
+    country = { factor = 0 }
+    continuous_focus_position = { x = 1500 y = 1100 }
+    focus = {
+        id = svtm_wreck
+        icon = GFX_goal_svtm_wreck
+        x = 5
+        y = 0
+        cost = 2
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_political_power = 45 add_stability = 0.02
+            country_event = { id = svtmotion.27 }
+        }
+    }
+    focus = {
+        id = svtm_radio
+        icon = GFX_goal_svtm_radio
+        x = 1
+        y = 1
+        cost = 2
+        prerequisite = { focus = svtm_wreck }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.12 }
+        }
+    }
+    focus = {
+        id = svtm_checks
+        icon = GFX_goal_svtm_checks
+        x = 5
+        y = 1
+        cost = 2
+        prerequisite = { focus = svtm_wreck }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_political_power = 40 add_stability = 0.02
+            country_event = { id = svtmotion.28 }
+        }
+    }
+    focus = {
+        id = svtm_mutiny
+        icon = GFX_goal_svtm_mutiny
+        x = 9
+        y = 1
+        cost = 2
+        prerequisite = { focus = svtm_wreck }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.13 }
+        }
+    }
+    focus = {
+        id = svtm_cabinet_a
+        icon = GFX_goal_svtm_cabinet_a
+        x = 3
+        y = 2
+        cost = 2
+        prerequisite = { focus = svtm_radio }
+        prerequisite = { focus = svtm_checks }
+        prerequisite = { focus = svtm_mutiny }
+        mutually_exclusive = { focus = svtm_cabinet_b }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            promote_character = { character = SOV_nikolay_rybakov ideology = progressivism } set_politics = { ruling_party = social_democrat elections_allowed = no } add_stability = 0.04 country_event = { id = svtmotion.14 }
+        }
+    }
+    focus = {
+        id = svtm_cabinet_b
+        icon = GFX_goal_svtm_cabinet_b
+        x = 7
+        y = 2
+        cost = 2
+        prerequisite = { focus = svtm_radio }
+        prerequisite = { focus = svtm_checks }
+        prerequisite = { focus = svtm_mutiny }
+        mutually_exclusive = { focus = svtm_cabinet_a }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            promote_character = SOV_provisional_LDPR set_politics = { ruling_party = nationalist elections_allowed = no } army_experience = 25 add_war_support = 0.06 
+            country_event = { id = svtmotion.29 }
+        }
+    }
+    focus = {
+        id = svtm_return
+        icon = GFX_goal_svtm_return
+        x = 5
+        y = 3
+        cost = 2
+        prerequisite = { focus = svtm_cabinet_a focus = svtm_cabinet_b }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.15 }
+        }
+    }
+    focus = {
+        id = svtm_archive
+        icon = GFX_goal_svtm_archive
+        x = 3
+        y = 4
+        cost = 2
+        prerequisite = { focus = svtm_return }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_reach_one = yes add_political_power = 30
+            country_event = { id = svtmotion.30 }
+        }
+    }
+    focus = {
+        id = svtm_ticket
+        icon = GFX_goal_svtm_ticket
+        x = 7
+        y = 4
+        cost = 2
+        prerequisite = { focus = svtm_return }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_stability = 0.02 add_political_power = 45
+            country_event = { id = svtmotion.31 }
+        }
+    }
+    focus = {
+        id = svtm_hall
+        icon = GFX_goal_svtm_hall
+        x = 5
+        y = 5
+        cost = 2
+        prerequisite = { focus = svtm_archive }
+        prerequisite = { focus = svtm_ticket }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.16 }
+        }
+    }
+    focus = {
+        id = svtm_peter
+        icon = GFX_goal_svtm_peter
+        x = 1
+        y = 6
+        cost = 2
+        prerequisite = { focus = svtm_hall }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes add_political_power = 15
+            country_event = { id = svtmotion.32 }
+        }
+    }
+    focus = {
+        id = svtm_kazan
+        icon = GFX_goal_svtm_kazan
+        x = 5
+        y = 6
+        cost = 2
+        prerequisite = { focus = svtm_hall }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes add_stability = 0.01
+            country_event = { id = svtmotion.33 }
+        }
+    }
+    focus = {
+        id = svtm_rostov
+        icon = GFX_goal_svtm_rostov
+        x = 9
+        y = 6
+        cost = 2
+        prerequisite = { focus = svtm_hall }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes army_experience = 5
+            country_event = { id = svtmotion.34 }
+        }
+    }
+    focus = {
+        id = svtm_perm
+        icon = GFX_goal_svtm_perm
+        x = 1
+        y = 7
+        cost = 2
+        prerequisite = { focus = svtm_peter }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes country_event = { id = svtmotion.17 }
+        }
+    }
+    focus = {
+        id = svtm_ekb
+        icon = GFX_goal_svtm_ekb
+        x = 5
+        y = 7
+        cost = 2
+        prerequisite = { focus = svtm_kazan }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes add_stability = 0.01
+            country_event = { id = svtmotion.35 }
+        }
+    }
+    focus = {
+        id = svtm_omsk
+        icon = GFX_goal_svtm_omsk
+        x = 9
+        y = 7
+        cost = 2
+        prerequisite = { focus = svtm_rostov }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes country_event = { id = svtmotion.18 }
+        }
+    }
+    focus = {
+        id = svtm_nsk
+        icon = GFX_goal_svtm_nsk
+        x = 1
+        y = 8
+        cost = 2
+        prerequisite = { focus = svtm_perm }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes add_political_power = 15
+            country_event = { id = svtmotion.36 }
+        }
+    }
+    focus = {
+        id = svtm_irk
+        icon = GFX_goal_svtm_irk
+        x = 5
+        y = 8
+        cost = 2
+        prerequisite = { focus = svtm_ekb }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes add_stability = 0.01
+            country_event = { id = svtmotion.37 }
+        }
+    }
+    focus = {
+        id = svtm_vlad
+        icon = GFX_goal_svtm_vlad
+        x = 9
+        y = 8
+        cost = 2
+        prerequisite = { focus = svtm_omsk }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_lecture = yes country_event = { id = svtmotion.19 }
+        }
+    }
+    focus = {
+        id = svtm_relay
+        icon = GFX_goal_svtm_relay
+        x = 5
+        y = 9
+        cost = 2
+        prerequisite = { focus = svtm_nsk }
+        prerequisite = { focus = svtm_irk }
+        prerequisite = { focus = svtm_vlad }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.20 }
+        }
+    }
+    focus = {
+        id = svtm_crowd
+        icon = GFX_goal_svtm_crowd
+        x = 3
+        y = 10
+        cost = 2
+        prerequisite = { focus = svtm_relay }
+        mutually_exclusive = { focus = svtm_debates }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_reach_two = yes add_political_power = -30
+            country_event = { id = svtmotion.38 }
+        }
+    }
+    focus = {
+        id = svtm_debates
+        icon = GFX_goal_svtm_debates
+        x = 7
+        y = 10
+        cost = 2
+        prerequisite = { focus = svtm_relay }
+        mutually_exclusive = { focus = svtm_crowd }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            svtm_reach_one = yes add_stability = 0.03 add_political_power = 20
+            country_event = { id = svtmotion.39 }
+        }
+    }
+    focus = {
+        id = svtm_ballot
+        icon = GFX_goal_svtm_ballot
+        x = 5
+        y = 11
+        cost = 3
+        prerequisite = { focus = svtm_crowd focus = svtm_debates }
+        available = { custom_trigger_tooltip = { tooltip = svtm_quorum check_variable = { svtm_reach > 13 } } }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.21 }
+        }
+    }
+    focus = {
+        id = svtm_hoppe
+        icon = GFX_goal_svtm_hoppe
+        x = 5
+        y = 12
+        cost = 2
+        prerequisite = { focus = svtm_ballot }
+        
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_seven country_event = { id = svtmotion.22 }
+        }
+    }
+}

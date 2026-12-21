@@ -1,0 +1,6 @@
+svtm_in_office = {
+    tag = SOV
+    has_country_flag = svtm_active
+    has_country_leader = { character = SOV_mikhail_kasyanov ruling_only = yes }
+    has_country_leader_with_trait = svtm_degenerate
+}

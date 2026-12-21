@@ -1,0 +1,143 @@
+svtm_clear_zone = {
+    217 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    265 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    260 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    220 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    224 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    243 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    242 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    210 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    209 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+    208 = { if = { limit = { is_owned_by = SOV } set_demilitarized_zone = no } }
+}
+
+svtm_begin_war = {
+    set_country_flag = svtm_campaign
+    set_global_flag = second_nato_war_flag
+    set_variable = { svtm_duchies = 0 }
+    every_other_country = {
+        limit = { svtm_atlantic = yes }
+        set_country_flag = svtm_foe
+        if = {
+            limit = { svtm_lead = yes }
+            capital_scope = { set_state_flag = svtm_capital set_state_flag = svtm_origin_@PREV }
+        }
+    }
+    if = {
+        limit = { NOT = { any_state = { has_state_flag = svtm_capital } } }
+        every_other_country = { limit = { has_country_flag = svtm_foe } capital_scope = { set_state_flag = svtm_capital set_state_flag = svtm_origin_@PREV } }
+    }
+    every_other_country = {
+        limit = { has_country_flag = svtm_foe NOT = { has_war_with = SOV } }
+        SOV = { declare_war_on = { target = PREV type = annex_everything } }
+    }
+    every_other_country = {
+        limit = { has_country_flag = svtm_foe }
+        if = {
+            limit = { has_war_with = SOV }
+            SOV = { set_country_flag = svtm_engaged }
+            every_owned_state = { limit = { is_on_continent = europe } set_state_flag = svtm_partition }
+            log = "SVTM combatant [This.GetTag]"
+        }
+        else = {
+            clr_country_flag = svtm_foe
+            every_owned_state = { clr_state_flag = svtm_capital }
+        }
+    }
+    log = "SVTM declaration complete"
+}
+svtm_end_war = {
+    clr_country_flag = svtm_campaign
+    clr_country_flag = svtm_engaged
+    clr_global_flag = second_nato_war_flag
+    every_state = {
+        limit = { OR = { has_state_flag = svtm_capital has_state_flag = svtm_treaty } }
+        clr_state_flag = svtm_capital
+        clr_state_flag = svtm_treaty
+        clr_state_flag = svtm_partition
+        clr_state_flag = svtm_seed
+    }
+    every_country = { limit = { has_country_flag = svtm_foe } clr_country_flag = svtm_foe }
+}
+svtm_win = {
+    clr_country_flag = svtm_campaign
+    set_country_flag = svtm_victory
+    set_global_flag = SOV_russia_second_nato_war_victory_global
+    every_enemy_country = {
+        limit = { has_country_flag = svtm_foe }
+        SOV = { white_peace = PREV }
+    }
+    svtm_mark_treaty = yes
+    set_country_flag = svtm_settlement
+    set_variable = { svtm_wave = -2 }
+    log = "SVTM CEASEFIRE"
+}
+svtm_next_wave = {
+    add_to_variable = { svtm_wave = 1 }
+    if = {
+        limit = { check_variable = { svtm_wave = -1 } }
+        every_other_country = {
+            limit = { any_owned_state = { has_state_flag = svtm_treaty } }
+            if = {
+                limit = { NOT = { any_owned_state = { NOT = { has_state_flag = svtm_treaty } } } }
+                log = "SVTM transition [This.GetTag]"
+                SOV = { annex_country = { target = PREV transfer_troops = no } }
+            }
+            else = {
+                log = "SVTM overseas [This.GetTag]"
+                random_owned_state = {
+                    limit = { NOT = { has_state_flag = svtm_treaty } }
+                    save_event_target_as = svtm_remote
+                }
+                set_capital = { state = event_target:svtm_remote remember_old_capital = no }
+                every_owned_state = {
+                    limit = { has_state_flag = svtm_treaty }
+                    transfer_state_to = SOV
+                }
+            }
+        }
+        log = "SVTM transition ended"
+    }
+    else_if = { limit = { check_variable = { svtm_wave = 0 } } svtm_seed_treaty = yes }
+    else = { svtm_partition_europe = yes }
+    log = "SVTM wave [?svtm_wave] total [?svtm_duchies]"
+    if = {
+        limit = { check_variable = { svtm_wave > 9 } }
+        clr_country_flag = svtm_settlement
+        svtm_finish_protocol = yes
+    }
+}
+svtm_finish_protocol = {
+    svtm_end_war = yes
+    svtm_confirm_subjects = yes
+    log = "SVTM VADUZ duchies [?svtm_duchies]"
+    set_country_flag = svtm_victory_pending
+    country_event = { id = svtmotion.72 }
+}
+svtm_check_war = {
+    if = {
+        limit = { svtm_secured = yes }
+        svtm_win = yes
+    }
+    else_if = {
+        limit = {
+            OR = {
+                has_country_flag = svtm_fell
+                has_capitulated = yes
+                NOT = { any_enemy_country = { has_country_flag = svtm_foe } }
+            }
+        }
+        svtm_end_war = yes
+        set_country_flag = svtm_defeat
+        country_event = { id = svtmotion.73 }
+    }
+}
+
+# One-time settlement for saves made during or after the older partition.
+svtm_confirm_subjects = {
+    set_country_flag = svtm_subjects_confirmed
+    every_other_country = {
+        limit = { has_country_flag = svtm_vaduz_state is_subject = no }
+        SOV = { puppet = PREV }
+    }
+}

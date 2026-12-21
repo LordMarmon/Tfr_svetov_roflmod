@@ -1,0 +1,13 @@
+leader_traits = {
+    svtm_degenerate = {
+        random = no
+        weekly_manpower = 10000
+        custom_modifier_tooltip = svtm_gdp_tt
+    }
+    svtm_for_conway = {
+        random = no
+        political_power_factor = 0.15
+        consumer_goods_factor = -0.04
+        custom_modifier_tooltip = svtm_conway_prices_tt
+    }
+}

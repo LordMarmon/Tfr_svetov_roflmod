@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_svtm_hoppe_moscow"
+        texturefile = "gfx/event_pictures/svtm_hoppe_moscow.png"
+    }
+}

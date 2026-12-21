@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = { name = "GFX_svtm_panel" texturefile = "gfx/interface/svtm_panel.png" }
+    spriteType = { name = "GFX_svtm_flag" texturefile = "gfx/interface/svtm_flag.png" }
+    spriteType = { name = "GFX_svtm_speaker" texturefile = "gfx/event_pictures/Mikhail_Svetov.png" }
+    spriteType = { name = "GFX_svtm_portrait" texturefile = "gfx/leaders/SOV/Mikhail_Svetov.png" }
+}

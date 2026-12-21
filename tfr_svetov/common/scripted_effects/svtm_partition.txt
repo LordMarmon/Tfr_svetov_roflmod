@@ -1,0 +1,2477 @@
+svtm_mark_treaty = {
+    11 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    12 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    13 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    73 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    80 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    89 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    91 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    93 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    94 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    95 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    96 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    111 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    145 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    148 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    149 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    150 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    188 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    189 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    190 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    191 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    192 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    193 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    194 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    196 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    197 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    198 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    199 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    200 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    201 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    202 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    203 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    204 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    206 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    207 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    221 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    225 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    226 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    227 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    228 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    241 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    259 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    806 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    808 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    840 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1090 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1091 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1182 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1184 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1185 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1285 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1329 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1374 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1375 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1476 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1477 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1478 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1479 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1480 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1481 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1482 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1483 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1484 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1485 = { set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV }
+    1 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    2 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    3 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    4 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    5 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    6 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    7 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    8 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    9 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    10 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    14 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    15 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    16 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    17 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    18 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    19 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    20 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    21 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    22 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    23 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    24 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    25 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    26 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    27 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    28 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    29 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    30 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    31 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    32 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    33 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    34 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    35 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    36 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    37 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    38 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    39 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    41 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    42 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    43 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    44 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    45 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    46 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    47 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    48 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    50 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    51 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    52 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    53 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    54 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    55 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    56 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    57 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    58 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    59 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    60 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    61 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    62 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    63 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    64 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    65 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    66 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    67 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    68 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    69 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    70 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    71 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    72 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    74 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    75 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    76 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    77 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    78 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    79 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    81 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    82 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    83 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    84 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    85 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    86 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    87 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    88 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    90 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    92 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    97 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    98 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    99 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    100 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    102 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    103 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    104 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    105 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    106 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    107 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    108 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    109 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    110 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    112 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    113 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    114 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    115 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    116 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    117 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    118 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    119 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    120 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    121 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    122 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    123 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    124 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    125 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    126 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    127 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    128 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    129 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    130 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    131 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    132 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    133 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    134 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    135 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    136 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    138 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    139 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    140 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    141 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    142 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    143 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    144 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    151 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    152 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    153 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    154 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    155 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    156 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    157 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    158 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    159 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    160 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    161 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    162 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    163 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    165 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    166 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    167 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    168 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    169 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    170 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    171 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    172 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    173 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    174 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    175 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    176 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    177 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    179 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    180 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    181 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    182 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    183 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    184 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    185 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    186 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    211 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    212 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    229 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    230 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    231 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    337 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    338 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    341 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    664 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    666 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    698 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    731 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    735 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    736 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    742 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    743 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    785 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    786 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    790 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    791 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    796 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    797 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    800 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    809 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    832 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    835 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    836 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    838 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    841 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    848 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    849 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    850 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    851 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    852 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    854 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    855 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    857 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    877 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    878 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    886 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    887 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    888 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    899 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    900 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1047 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1048 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1049 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1127 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1128 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1129 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1130 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1282 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1288 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1289 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1290 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1291 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1292 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1296 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1302 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1305 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1306 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1307 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1308 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1309 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1310 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1311 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1312 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1313 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1314 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1315 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1316 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1364 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1378 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1422 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1423 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1434 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1447 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1448 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1449 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1450 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1453 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1454 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1455 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1456 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1457 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1458 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1460 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1461 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1462 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1463 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1464 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1465 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1466 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1467 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1468 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1469 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1470 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1471 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1472 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1473 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1474 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1475 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1489 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1490 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1492 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1493 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty } }
+    1059 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    1283 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    1284 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    1330 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    1339 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    137 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    1396 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    146 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    147 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    195 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    205 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    208 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    209 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    210 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    213 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    214 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    215 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    216 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    217 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    218 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    219 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    220 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    222 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    223 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    224 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    232 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    233 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    234 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    235 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    237 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    238 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    239 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    240 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    242 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    243 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    244 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    245 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    246 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    247 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    248 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    253 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    254 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    255 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    257 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    258 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    260 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    263 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    265 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    351 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    573 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    722 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    741 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    828 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+    853 = { if = { limit = { has_state_flag = svtm_partition } set_state_flag = svtm_treaty clr_state_flag = svtm_partition add_core_of = SOV } }
+}
+svtm_seed_treaty = {
+    # XAA
+    if = { limit = { 42 = { has_state_flag = svtm_partition is_owned_by = SOV } } 42 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAA }
+    else_if = { limit = { 54 = { has_state_flag = svtm_partition is_owned_by = SOV } } 54 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAA }
+    else_if = { limit = { 55 = { has_state_flag = svtm_partition is_owned_by = SOV } } 55 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAA }
+    else_if = { limit = { 60 = { has_state_flag = svtm_partition is_owned_by = SOV } } 60 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAA }
+    # XAB
+    if = { limit = { 50 = { has_state_flag = svtm_partition is_owned_by = SOV } } 50 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAB }
+    else_if = { limit = { 52 = { has_state_flag = svtm_partition is_owned_by = SOV } } 52 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAB }
+    else_if = { limit = { 53 = { has_state_flag = svtm_partition is_owned_by = SOV } } 53 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAB }
+    # XAC
+    if = { limit = { 51 = { has_state_flag = svtm_partition is_owned_by = SOV } } 51 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAC }
+    else_if = { limit = { 56 = { has_state_flag = svtm_partition is_owned_by = SOV } } 56 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAC }
+    else_if = { limit = { 57 = { has_state_flag = svtm_partition is_owned_by = SOV } } 57 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAC }
+    else_if = { limit = { 888 = { has_state_flag = svtm_partition is_owned_by = SOV } } 888 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAC }
+    # XAD
+    if = { limit = { 58 = { has_state_flag = svtm_partition is_owned_by = SOV } } 58 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAD }
+    else_if = { limit = { 59 = { has_state_flag = svtm_partition is_owned_by = SOV } } 59 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAD }
+    else_if = { limit = { 68 = { has_state_flag = svtm_partition is_owned_by = SOV } } 68 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAD }
+    else_if = { limit = { 809 = { has_state_flag = svtm_partition is_owned_by = SOV } } 809 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAD }
+    # XAE
+    if = { limit = { 61 = { has_state_flag = svtm_partition is_owned_by = SOV } } 61 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAE }
+    else_if = { limit = { 62 = { has_state_flag = svtm_partition is_owned_by = SOV } } 62 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAE }
+    else_if = { limit = { 64 = { has_state_flag = svtm_partition is_owned_by = SOV } } 64 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAE }
+    else_if = { limit = { 65 = { has_state_flag = svtm_partition is_owned_by = SOV } } 65 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAE }
+    else_if = { limit = { 1378 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1378 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAE }
+    # XAF
+    if = { limit = { 1 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAF }
+    # XAG
+    if = { limit = { 14 = { has_state_flag = svtm_partition is_owned_by = SOV } } 14 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAG }
+    else_if = { limit = { 15 = { has_state_flag = svtm_partition is_owned_by = SOV } } 15 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAG }
+    else_if = { limit = { 23 = { has_state_flag = svtm_partition is_owned_by = SOV } } 23 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAG }
+    else_if = { limit = { 29 = { has_state_flag = svtm_partition is_owned_by = SOV } } 29 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAG }
+    else_if = { limit = { 30 = { has_state_flag = svtm_partition is_owned_by = SOV } } 30 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAG }
+    # XAH
+    if = { limit = { 16 = { has_state_flag = svtm_partition is_owned_by = SOV } } 16 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAH }
+    else_if = { limit = { 24 = { has_state_flag = svtm_partition is_owned_by = SOV } } 24 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAH }
+    else_if = { limit = { 33 = { has_state_flag = svtm_partition is_owned_by = SOV } } 33 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAH }
+    else_if = { limit = { 1423 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1423 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAH }
+    # XAI
+    if = { limit = { 17 = { has_state_flag = svtm_partition is_owned_by = SOV } } 17 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 18 = { has_state_flag = svtm_partition is_owned_by = SOV } } 18 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 27 = { has_state_flag = svtm_partition is_owned_by = SOV } } 27 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 28 = { has_state_flag = svtm_partition is_owned_by = SOV } } 28 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 800 = { has_state_flag = svtm_partition is_owned_by = SOV } } 800 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 3 = { has_state_flag = svtm_partition is_owned_by = SOV } } 3 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 151 = { has_state_flag = svtm_partition is_owned_by = SOV } } 151 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 838 = { has_state_flag = svtm_partition is_owned_by = SOV } } 838 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    else_if = { limit = { 1450 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1450 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAI }
+    # XAJ
+    if = { limit = { 19 = { has_state_flag = svtm_partition is_owned_by = SOV } } 19 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    else_if = { limit = { 22 = { has_state_flag = svtm_partition is_owned_by = SOV } } 22 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    else_if = { limit = { 25 = { has_state_flag = svtm_partition is_owned_by = SOV } } 25 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    else_if = { limit = { 26 = { has_state_flag = svtm_partition is_owned_by = SOV } } 26 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    else_if = { limit = { 31 = { has_state_flag = svtm_partition is_owned_by = SOV } } 31 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    else_if = { limit = { 1447 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1447 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAJ }
+    # XAK
+    if = { limit = { 20 = { has_state_flag = svtm_partition is_owned_by = SOV } } 20 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAK }
+    else_if = { limit = { 21 = { has_state_flag = svtm_partition is_owned_by = SOV } } 21 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAK }
+    else_if = { limit = { 32 = { has_state_flag = svtm_partition is_owned_by = SOV } } 32 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAK }
+    else_if = { limit = { 735 = { has_state_flag = svtm_partition is_owned_by = SOV } } 735 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAK }
+    # XAL
+    if = { limit = { 118 = { has_state_flag = svtm_partition is_owned_by = SOV } } 118 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAL }
+    # XAM
+    if = { limit = { 119 = { has_state_flag = svtm_partition is_owned_by = SOV } } 119 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1047 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1047 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1048 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1048 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1049 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1049 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1127 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1127 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1128 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1128 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1129 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1129 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 1130 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1130 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 113 = { has_state_flag = svtm_partition is_owned_by = SOV } } 113 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 134 = { has_state_flag = svtm_partition is_owned_by = SOV } } 134 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    else_if = { limit = { 135 = { has_state_flag = svtm_partition is_owned_by = SOV } } 135 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAM }
+    # XAN
+    if = { limit = { 120 = { has_state_flag = svtm_partition is_owned_by = SOV } } 120 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAN }
+    else_if = { limit = { 121 = { has_state_flag = svtm_partition is_owned_by = SOV } } 121 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAN }
+    else_if = { limit = { 133 = { has_state_flag = svtm_partition is_owned_by = SOV } } 133 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAN }
+    else_if = { limit = { 136 = { has_state_flag = svtm_partition is_owned_by = SOV } } 136 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAN }
+    # XAO
+    if = { limit = { 122 = { has_state_flag = svtm_partition is_owned_by = SOV } } 122 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 128 = { has_state_flag = svtm_partition is_owned_by = SOV } } 128 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 132 = { has_state_flag = svtm_partition is_owned_by = SOV } } 132 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 1312 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1312 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 1313 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1313 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 1314 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1314 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 1315 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1315 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    else_if = { limit = { 1316 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1316 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAO }
+    # XAP
+    if = { limit = { 123 = { has_state_flag = svtm_partition is_owned_by = SOV } } 123 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    else_if = { limit = { 338 = { has_state_flag = svtm_partition is_owned_by = SOV } } 338 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    else_if = { limit = { 1307 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1307 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    else_if = { limit = { 1309 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1309 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    else_if = { limit = { 1310 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1310 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    else_if = { limit = { 1311 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1311 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAP }
+    # XAQ
+    if = { limit = { 125 = { has_state_flag = svtm_partition is_owned_by = SOV } } 125 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAQ }
+    else_if = { limit = { 126 = { has_state_flag = svtm_partition is_owned_by = SOV } } 126 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAQ }
+    else_if = { limit = { 127 = { has_state_flag = svtm_partition is_owned_by = SOV } } 127 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAQ }
+    else_if = { limit = { 1308 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1308 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAQ }
+    # XAR
+    if = { limit = { 129 = { has_state_flag = svtm_partition is_owned_by = SOV } } 129 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAR }
+    else_if = { limit = { 130 = { has_state_flag = svtm_partition is_owned_by = SOV } } 130 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAR }
+    else_if = { limit = { 131 = { has_state_flag = svtm_partition is_owned_by = SOV } } 131 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAR }
+    # XAS
+    if = { limit = { 2 = { has_state_flag = svtm_partition is_owned_by = SOV } } 2 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAS }
+    else_if = { limit = { 157 = { has_state_flag = svtm_partition is_owned_by = SOV } } 157 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAS }
+    else_if = { limit = { 1448 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1448 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAS }
+    else_if = { limit = { 1449 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1449 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAS }
+    else_if = { limit = { 1493 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1493 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAS }
+    # XAT
+    if = { limit = { 39 = { has_state_flag = svtm_partition is_owned_by = SOV } } 39 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 158 = { has_state_flag = svtm_partition is_owned_by = SOV } } 158 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 159 = { has_state_flag = svtm_partition is_owned_by = SOV } } 159 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 160 = { has_state_flag = svtm_partition is_owned_by = SOV } } 160 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 161 = { has_state_flag = svtm_partition is_owned_by = SOV } } 161 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 162 = { has_state_flag = svtm_partition is_owned_by = SOV } } 162 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 786 = { has_state_flag = svtm_partition is_owned_by = SOV } } 786 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 1492 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1492 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    else_if = { limit = { 153 = { has_state_flag = svtm_partition is_owned_by = SOV } } 153 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAT }
+    # XAU
+    if = { limit = { 114 = { has_state_flag = svtm_partition is_owned_by = SOV } } 114 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAU }
+    # XAV
+    if = { limit = { 115 = { has_state_flag = svtm_partition is_owned_by = SOV } } 115 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAV }
+    else_if = { limit = { 116 = { has_state_flag = svtm_partition is_owned_by = SOV } } 116 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAV }
+    # XAW
+    if = { limit = { 117 = { has_state_flag = svtm_partition is_owned_by = SOV } } 117 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAW }
+    else_if = { limit = { 156 = { has_state_flag = svtm_partition is_owned_by = SOV } } 156 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAW }
+    # XAX
+    if = { limit = { 5 = { has_state_flag = svtm_partition is_owned_by = SOV } } 5 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 63 = { has_state_flag = svtm_partition is_owned_by = SOV } } 63 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 85 = { has_state_flag = svtm_partition is_owned_by = SOV } } 85 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 98 = { has_state_flag = svtm_partition is_owned_by = SOV } } 98 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 124 = { has_state_flag = svtm_partition is_owned_by = SOV } } 124 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 141 = { has_state_flag = svtm_partition is_owned_by = SOV } } 141 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 1469 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1469 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    else_if = { limit = { 1471 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1471 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAX }
+    # XAY
+    if = { limit = { 10 = { has_state_flag = svtm_partition is_owned_by = SOV } } 10 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAY }
+    else_if = { limit = { 92 = { has_state_flag = svtm_partition is_owned_by = SOV } } 92 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAY }
+    else_if = { limit = { 97 = { has_state_flag = svtm_partition is_owned_by = SOV } } 97 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAY }
+    else_if = { limit = { 855 = { has_state_flag = svtm_partition is_owned_by = SOV } } 855 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAY }
+    # XAZ
+    if = { limit = { 66 = { has_state_flag = svtm_partition is_owned_by = SOV } } 66 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAZ }
+    else_if = { limit = { 86 = { has_state_flag = svtm_partition is_owned_by = SOV } } 86 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAZ }
+    else_if = { limit = { 742 = { has_state_flag = svtm_partition is_owned_by = SOV } } 742 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAZ }
+    else_if = { limit = { 743 = { has_state_flag = svtm_partition is_owned_by = SOV } } 743 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XAZ }
+    # XBA
+    if = { limit = { 67 = { has_state_flag = svtm_partition is_owned_by = SOV } } 67 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBA }
+    else_if = { limit = { 87 = { has_state_flag = svtm_partition is_owned_by = SOV } } 87 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBA }
+    else_if = { limit = { 88 = { has_state_flag = svtm_partition is_owned_by = SOV } } 88 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBA }
+    else_if = { limit = { 90 = { has_state_flag = svtm_partition is_owned_by = SOV } } 90 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBA }
+    # XBB
+    if = { limit = { 41 = { has_state_flag = svtm_partition is_owned_by = SOV } } 41 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 167 = { has_state_flag = svtm_partition is_owned_by = SOV } } 167 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 168 = { has_state_flag = svtm_partition is_owned_by = SOV } } 168 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 173 = { has_state_flag = svtm_partition is_owned_by = SOV } } 173 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 175 = { has_state_flag = svtm_partition is_owned_by = SOV } } 175 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 176 = { has_state_flag = svtm_partition is_owned_by = SOV } } 176 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 1290 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1290 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    else_if = { limit = { 1291 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1291 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBB }
+    # XBC
+    if = { limit = { 165 = { has_state_flag = svtm_partition is_owned_by = SOV } } 165 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBC }
+    else_if = { limit = { 166 = { has_state_flag = svtm_partition is_owned_by = SOV } } 166 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBC }
+    else_if = { limit = { 172 = { has_state_flag = svtm_partition is_owned_by = SOV } } 172 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBC }
+    else_if = { limit = { 852 = { has_state_flag = svtm_partition is_owned_by = SOV } } 852 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBC }
+    else_if = { limit = { 1289 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1289 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBC }
+    # XBD
+    if = { limit = { 169 = { has_state_flag = svtm_partition is_owned_by = SOV } } 169 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBD }
+    else_if = { limit = { 170 = { has_state_flag = svtm_partition is_owned_by = SOV } } 170 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBD }
+    else_if = { limit = { 1292 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1292 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBD }
+    else_if = { limit = { 1302 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1302 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBD }
+    # XBE
+    if = { limit = { 171 = { has_state_flag = svtm_partition is_owned_by = SOV } } 171 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBE }
+    else_if = { limit = { 174 = { has_state_flag = svtm_partition is_owned_by = SOV } } 174 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBE }
+    else_if = { limit = { 1288 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1288 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBE }
+    else_if = { limit = { 1489 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1489 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBE }
+    # XBF
+    if = { limit = { 177 = { has_state_flag = svtm_partition is_owned_by = SOV } } 177 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBF }
+    # XBG
+    if = { limit = { 112 = { has_state_flag = svtm_partition is_owned_by = SOV } } 112 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBG }
+    else_if = { limit = { 179 = { has_state_flag = svtm_partition is_owned_by = SOV } } 179 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBG }
+    else_if = { limit = { 180 = { has_state_flag = svtm_partition is_owned_by = SOV } } 180 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBG }
+    else_if = { limit = { 181 = { has_state_flag = svtm_partition is_owned_by = SOV } } 181 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBG }
+    else_if = { limit = { 698 = { has_state_flag = svtm_partition is_owned_by = SOV } } 698 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBG }
+    # XBH
+    if = { limit = { 110 = { has_state_flag = svtm_partition is_owned_by = SOV } } 110 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 142 = { has_state_flag = svtm_partition is_owned_by = SOV } } 142 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 143 = { has_state_flag = svtm_partition is_owned_by = SOV } } 143 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1453 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1453 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1455 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1455 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1456 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1456 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1458 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1458 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1460 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1460 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 38 = { has_state_flag = svtm_partition is_owned_by = SOV } } 38 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1462 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1462 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1464 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1464 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    else_if = { limit = { 1474 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1474 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBH }
+    # XBI
+    if = { limit = { 144 = { has_state_flag = svtm_partition is_owned_by = SOV } } 144 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    else_if = { limit = { 1457 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1457 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    else_if = { limit = { 666 = { has_state_flag = svtm_partition is_owned_by = SOV } } 666 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    else_if = { limit = { 1466 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1466 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    else_if = { limit = { 1470 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1470 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    else_if = { limit = { 1473 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1473 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBI }
+    # XBJ
+    if = { limit = { 37 = { has_state_flag = svtm_partition is_owned_by = SOV } } 37 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 99 = { has_state_flag = svtm_partition is_owned_by = SOV } } 99 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 337 = { has_state_flag = svtm_partition is_owned_by = SOV } } 337 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 887 = { has_state_flag = svtm_partition is_owned_by = SOV } } 887 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 138 = { has_state_flag = svtm_partition is_owned_by = SOV } } 138 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 139 = { has_state_flag = svtm_partition is_owned_by = SOV } } 139 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 140 = { has_state_flag = svtm_partition is_owned_by = SOV } } 140 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1461 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1461 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1463 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1463 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1465 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1465 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1467 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1467 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1468 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1468 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1472 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1472 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    else_if = { limit = { 1475 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1475 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBJ }
+    # XBK
+    if = { limit = { 100 = { has_state_flag = svtm_partition is_owned_by = SOV } } 100 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBK }
+    else_if = { limit = { 1454 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1454 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBK }
+    # XBL
+    if = { limit = { 9 = { has_state_flag = svtm_partition is_owned_by = SOV } } 9 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBL }
+    else_if = { limit = { 69 = { has_state_flag = svtm_partition is_owned_by = SOV } } 69 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBL }
+    else_if = { limit = { 72 = { has_state_flag = svtm_partition is_owned_by = SOV } } 72 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBL }
+    else_if = { limit = { 74 = { has_state_flag = svtm_partition is_owned_by = SOV } } 74 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBL }
+    else_if = { limit = { 75 = { has_state_flag = svtm_partition is_owned_by = SOV } } 75 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBL }
+    # XBM
+    if = { limit = { 43 = { has_state_flag = svtm_partition is_owned_by = SOV } } 43 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    else_if = { limit = { 154 = { has_state_flag = svtm_partition is_owned_by = SOV } } 154 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    else_if = { limit = { 155 = { has_state_flag = svtm_partition is_owned_by = SOV } } 155 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    else_if = { limit = { 854 = { has_state_flag = svtm_partition is_owned_by = SOV } } 854 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    else_if = { limit = { 4 = { has_state_flag = svtm_partition is_owned_by = SOV } } 4 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    else_if = { limit = { 152 = { has_state_flag = svtm_partition is_owned_by = SOV } } 152 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBM }
+    # XBN
+    if = { limit = { 70 = { has_state_flag = svtm_partition is_owned_by = SOV } } 70 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBN }
+    else_if = { limit = { 71 = { has_state_flag = svtm_partition is_owned_by = SOV } } 71 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBN }
+    else_if = { limit = { 664 = { has_state_flag = svtm_partition is_owned_by = SOV } } 664 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBN }
+    # XBO
+    if = { limit = { 6 = { has_state_flag = svtm_partition is_owned_by = SOV } } 6 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBO }
+    else_if = { limit = { 1364 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1364 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBO }
+    else_if = { limit = { 1490 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1490 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBO }
+    # XBP
+    if = { limit = { 7 = { has_state_flag = svtm_partition is_owned_by = SOV } } 7 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBP }
+    else_if = { limit = { 35 = { has_state_flag = svtm_partition is_owned_by = SOV } } 35 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBP }
+    else_if = { limit = { 36 = { has_state_flag = svtm_partition is_owned_by = SOV } } 36 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBP }
+    else_if = { limit = { 841 = { has_state_flag = svtm_partition is_owned_by = SOV } } 841 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBP }
+    # XBQ
+    if = { limit = { 8 = { has_state_flag = svtm_partition is_owned_by = SOV } } 8 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBQ }
+    else_if = { limit = { 34 = { has_state_flag = svtm_partition is_owned_by = SOV } } 34 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBQ }
+    else_if = { limit = { 1422 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1422 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBQ }
+    # XBR
+    if = { limit = { 48 = { has_state_flag = svtm_partition is_owned_by = SOV } } 48 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 77 = { has_state_flag = svtm_partition is_owned_by = SOV } } 77 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 211 = { has_state_flag = svtm_partition is_owned_by = SOV } } 211 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 212 = { has_state_flag = svtm_partition is_owned_by = SOV } } 212 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 108 = { has_state_flag = svtm_partition is_owned_by = SOV } } 108 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 341 = { has_state_flag = svtm_partition is_owned_by = SOV } } 341 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    else_if = { limit = { 791 = { has_state_flag = svtm_partition is_owned_by = SOV } } 791 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBR }
+    # XBS
+    if = { limit = { 46 = { has_state_flag = svtm_partition is_owned_by = SOV } } 46 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBS }
+    else_if = { limit = { 835 = { has_state_flag = svtm_partition is_owned_by = SOV } } 835 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBS }
+    else_if = { limit = { 899 = { has_state_flag = svtm_partition is_owned_by = SOV } } 899 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBS }
+    # XBT
+    if = { limit = { 76 = { has_state_flag = svtm_partition is_owned_by = SOV } } 76 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 79 = { has_state_flag = svtm_partition is_owned_by = SOV } } 79 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 81 = { has_state_flag = svtm_partition is_owned_by = SOV } } 81 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 82 = { has_state_flag = svtm_partition is_owned_by = SOV } } 82 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 83 = { has_state_flag = svtm_partition is_owned_by = SOV } } 83 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 84 = { has_state_flag = svtm_partition is_owned_by = SOV } } 84 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 1434 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1434 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 78 = { has_state_flag = svtm_partition is_owned_by = SOV } } 78 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    else_if = { limit = { 857 = { has_state_flag = svtm_partition is_owned_by = SOV } } 857 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBT }
+    # XBU
+    if = { limit = { 47 = { has_state_flag = svtm_partition is_owned_by = SOV } } 47 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 182 = { has_state_flag = svtm_partition is_owned_by = SOV } } 182 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 184 = { has_state_flag = svtm_partition is_owned_by = SOV } } 184 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 185 = { has_state_flag = svtm_partition is_owned_by = SOV } } 185 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 186 = { has_state_flag = svtm_partition is_owned_by = SOV } } 186 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 731 = { has_state_flag = svtm_partition is_owned_by = SOV } } 731 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 183 = { has_state_flag = svtm_partition is_owned_by = SOV } } 183 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 229 = { has_state_flag = svtm_partition is_owned_by = SOV } } 229 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 230 = { has_state_flag = svtm_partition is_owned_by = SOV } } 230 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 231 = { has_state_flag = svtm_partition is_owned_by = SOV } } 231 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 790 = { has_state_flag = svtm_partition is_owned_by = SOV } } 790 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 796 = { has_state_flag = svtm_partition is_owned_by = SOV } } 796 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 797 = { has_state_flag = svtm_partition is_owned_by = SOV } } 797 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 832 = { has_state_flag = svtm_partition is_owned_by = SOV } } 832 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 836 = { has_state_flag = svtm_partition is_owned_by = SOV } } 836 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 877 = { has_state_flag = svtm_partition is_owned_by = SOV } } 877 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 878 = { has_state_flag = svtm_partition is_owned_by = SOV } } 878 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    else_if = { limit = { 1282 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1282 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBU }
+    # XBV
+    if = { limit = { 44 = { has_state_flag = svtm_partition is_owned_by = SOV } } 44 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 103 = { has_state_flag = svtm_partition is_owned_by = SOV } } 103 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 105 = { has_state_flag = svtm_partition is_owned_by = SOV } } 105 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 106 = { has_state_flag = svtm_partition is_owned_by = SOV } } 106 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 886 = { has_state_flag = svtm_partition is_owned_by = SOV } } 886 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 104 = { has_state_flag = svtm_partition is_owned_by = SOV } } 104 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 785 = { has_state_flag = svtm_partition is_owned_by = SOV } } 785 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 848 = { has_state_flag = svtm_partition is_owned_by = SOV } } 848 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 849 = { has_state_flag = svtm_partition is_owned_by = SOV } } 849 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 851 = { has_state_flag = svtm_partition is_owned_by = SOV } } 851 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    else_if = { limit = { 1305 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1305 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBV }
+    # XBW
+    if = { limit = { 102 = { has_state_flag = svtm_partition is_owned_by = SOV } } 102 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBW }
+    else_if = { limit = { 163 = { has_state_flag = svtm_partition is_owned_by = SOV } } 163 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBW }
+    else_if = { limit = { 736 = { has_state_flag = svtm_partition is_owned_by = SOV } } 736 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBW }
+    else_if = { limit = { 900 = { has_state_flag = svtm_partition is_owned_by = SOV } } 900 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBW }
+    # XBX
+    if = { limit = { 109 = { has_state_flag = svtm_partition is_owned_by = SOV } } 109 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    else_if = { limit = { 1306 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1306 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    else_if = { limit = { 45 = { has_state_flag = svtm_partition is_owned_by = SOV } } 45 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    else_if = { limit = { 107 = { has_state_flag = svtm_partition is_owned_by = SOV } } 107 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    else_if = { limit = { 850 = { has_state_flag = svtm_partition is_owned_by = SOV } } 850 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    else_if = { limit = { 1296 = { has_state_flag = svtm_partition is_owned_by = SOV } } 1296 = { set_state_flag = svtm_seed } set_country_flag = svtm_has_XBX }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAA } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAA
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAB } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAB
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAC } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAC
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAD } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAD
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAE } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAE
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAF } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAF
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAG } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAG
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAH } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAH
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAI } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAI
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAJ } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAJ
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAK } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAK
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAL } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAL
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAM } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAM
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAN } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAN
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAO } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAO
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAP } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAP
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAQ } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAQ
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAR } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAR
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAS } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAS
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAT } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAT
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAU } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAU
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAV } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAV
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAW } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAW
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAX } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAX
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAY } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAY
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XAZ } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XAZ
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBA } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBA
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBB } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBB
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBC } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBC
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBD } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBD
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBE } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBE
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBF } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBF
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBG } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBG
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBH } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBH
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBI } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBI
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBJ } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBJ
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBK } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBK
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBL } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBL
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBM } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBM
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBN } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBN
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBO } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBO
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBP } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBP
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBQ } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBQ
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBR } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBR
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBS } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBS
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBT } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBT
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBU } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBU
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBV } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBV
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBW } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBW
+        }
+    }
+    if = {
+        limit = { NOT = { has_country_flag = svtm_has_XBX } }
+        random_owned_state = {
+            limit = { has_state_flag = svtm_partition NOT = { has_state_flag = svtm_seed } }
+            set_state_flag = svtm_seed
+            set_state_flag = svtm_reassigned set_state_flag = svtm_spare_XBX
+        }
+    }
+}
+svtm_partition_europe = {
+    if = {
+        limit = { check_variable = { svtm_wave = 1 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAA }
+            clr_country_flag = svtm_has_XAA
+            if = { limit = { 42 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAA = { add_state_core = 42 transfer_state = 42 } }
+            if = { limit = { 54 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAA = { add_state_core = 54 transfer_state = 54 } }
+            if = { limit = { 55 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAA = { add_state_core = 55 transfer_state = 55 } }
+            if = { limit = { 60 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAA = { add_state_core = 60 transfer_state = 60 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAA }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAA
+                add_core_of = XAA
+                transfer_state_to = XAA
+            }
+        }
+        if = {
+            limit = { XAA = { exists = yes } }
+            XAA = { set_country_flag = svtm_vaduz_state }
+            puppet = XAA
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAA" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 1 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAB }
+            clr_country_flag = svtm_has_XAB
+            if = { limit = { 50 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAB = { add_state_core = 50 transfer_state = 50 } }
+            if = { limit = { 52 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAB = { add_state_core = 52 transfer_state = 52 } }
+            if = { limit = { 53 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAB = { add_state_core = 53 transfer_state = 53 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAB }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAB
+                add_core_of = XAB
+                transfer_state_to = XAB
+            }
+        }
+        if = {
+            limit = { XAB = { exists = yes } }
+            XAB = { set_country_flag = svtm_vaduz_state }
+            puppet = XAB
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAB" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 1 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAC }
+            clr_country_flag = svtm_has_XAC
+            if = { limit = { 51 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAC = { add_state_core = 51 transfer_state = 51 } }
+            if = { limit = { 56 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAC = { add_state_core = 56 transfer_state = 56 } }
+            if = { limit = { 57 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAC = { add_state_core = 57 transfer_state = 57 } }
+            if = { limit = { 888 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAC = { add_state_core = 888 transfer_state = 888 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAC }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAC
+                add_core_of = XAC
+                transfer_state_to = XAC
+            }
+        }
+        if = {
+            limit = { XAC = { exists = yes } }
+            XAC = { set_country_flag = svtm_vaduz_state }
+            puppet = XAC
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAC" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 1 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAD }
+            clr_country_flag = svtm_has_XAD
+            if = { limit = { 58 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAD = { add_state_core = 58 transfer_state = 58 } }
+            if = { limit = { 59 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAD = { add_state_core = 59 transfer_state = 59 } }
+            if = { limit = { 68 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAD = { add_state_core = 68 transfer_state = 68 } }
+            if = { limit = { 809 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAD = { add_state_core = 809 transfer_state = 809 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAD }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAD
+                add_core_of = XAD
+                transfer_state_to = XAD
+            }
+        }
+        if = {
+            limit = { XAD = { exists = yes } }
+            XAD = { set_country_flag = svtm_vaduz_state }
+            puppet = XAD
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAD" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 1 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAE }
+            clr_country_flag = svtm_has_XAE
+            if = { limit = { 61 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAE = { add_state_core = 61 transfer_state = 61 } }
+            if = { limit = { 62 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAE = { add_state_core = 62 transfer_state = 62 } }
+            if = { limit = { 64 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAE = { add_state_core = 64 transfer_state = 64 } }
+            if = { limit = { 65 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAE = { add_state_core = 65 transfer_state = 65 } }
+            if = { limit = { 1378 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAE = { add_state_core = 1378 transfer_state = 1378 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAE }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAE
+                add_core_of = XAE
+                transfer_state_to = XAE
+            }
+        }
+        if = {
+            limit = { XAE = { exists = yes } }
+            XAE = { set_country_flag = svtm_vaduz_state }
+            puppet = XAE
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAE" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 2 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAF }
+            clr_country_flag = svtm_has_XAF
+            if = { limit = { 1 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAF = { add_state_core = 1 transfer_state = 1 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAF }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAF
+                add_core_of = XAF
+                transfer_state_to = XAF
+            }
+        }
+        if = {
+            limit = { XAF = { exists = yes } }
+            XAF = { set_country_flag = svtm_vaduz_state }
+            puppet = XAF
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAF" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 2 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAG }
+            clr_country_flag = svtm_has_XAG
+            if = { limit = { 14 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAG = { add_state_core = 14 transfer_state = 14 } }
+            if = { limit = { 15 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAG = { add_state_core = 15 transfer_state = 15 } }
+            if = { limit = { 23 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAG = { add_state_core = 23 transfer_state = 23 } }
+            if = { limit = { 29 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAG = { add_state_core = 29 transfer_state = 29 } }
+            if = { limit = { 30 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAG = { add_state_core = 30 transfer_state = 30 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAG }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAG
+                add_core_of = XAG
+                transfer_state_to = XAG
+            }
+        }
+        if = {
+            limit = { XAG = { exists = yes } }
+            XAG = { set_country_flag = svtm_vaduz_state }
+            puppet = XAG
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAG" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 2 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAH }
+            clr_country_flag = svtm_has_XAH
+            if = { limit = { 16 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAH = { add_state_core = 16 transfer_state = 16 } }
+            if = { limit = { 24 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAH = { add_state_core = 24 transfer_state = 24 } }
+            if = { limit = { 33 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAH = { add_state_core = 33 transfer_state = 33 } }
+            if = { limit = { 1423 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAH = { add_state_core = 1423 transfer_state = 1423 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAH }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAH
+                add_core_of = XAH
+                transfer_state_to = XAH
+            }
+        }
+        if = {
+            limit = { XAH = { exists = yes } }
+            XAH = { set_country_flag = svtm_vaduz_state }
+            puppet = XAH
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAH" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 2 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAI }
+            clr_country_flag = svtm_has_XAI
+            if = { limit = { 17 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 17 transfer_state = 17 } }
+            if = { limit = { 18 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 18 transfer_state = 18 } }
+            if = { limit = { 27 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 27 transfer_state = 27 } }
+            if = { limit = { 28 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 28 transfer_state = 28 } }
+            if = { limit = { 800 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 800 transfer_state = 800 } }
+            if = { limit = { 3 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 3 transfer_state = 3 } }
+            if = { limit = { 151 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 151 transfer_state = 151 } }
+            if = { limit = { 838 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 838 transfer_state = 838 } }
+            if = { limit = { 1450 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAI = { add_state_core = 1450 transfer_state = 1450 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAI }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAI
+                add_core_of = XAI
+                transfer_state_to = XAI
+            }
+        }
+        if = {
+            limit = { XAI = { exists = yes } }
+            XAI = { set_country_flag = svtm_vaduz_state }
+            puppet = XAI
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAI" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 2 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAJ }
+            clr_country_flag = svtm_has_XAJ
+            if = { limit = { 19 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 19 transfer_state = 19 } }
+            if = { limit = { 22 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 22 transfer_state = 22 } }
+            if = { limit = { 25 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 25 transfer_state = 25 } }
+            if = { limit = { 26 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 26 transfer_state = 26 } }
+            if = { limit = { 31 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 31 transfer_state = 31 } }
+            if = { limit = { 1447 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAJ = { add_state_core = 1447 transfer_state = 1447 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAJ }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAJ
+                add_core_of = XAJ
+                transfer_state_to = XAJ
+            }
+        }
+        if = {
+            limit = { XAJ = { exists = yes } }
+            XAJ = { set_country_flag = svtm_vaduz_state }
+            puppet = XAJ
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAJ" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 3 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAK }
+            clr_country_flag = svtm_has_XAK
+            if = { limit = { 20 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAK = { add_state_core = 20 transfer_state = 20 } }
+            if = { limit = { 21 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAK = { add_state_core = 21 transfer_state = 21 } }
+            if = { limit = { 32 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAK = { add_state_core = 32 transfer_state = 32 } }
+            if = { limit = { 735 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAK = { add_state_core = 735 transfer_state = 735 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAK }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAK
+                add_core_of = XAK
+                transfer_state_to = XAK
+            }
+        }
+        if = {
+            limit = { XAK = { exists = yes } }
+            XAK = { set_country_flag = svtm_vaduz_state }
+            puppet = XAK
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAK" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 3 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAL }
+            clr_country_flag = svtm_has_XAL
+            if = { limit = { 118 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAL = { add_state_core = 118 transfer_state = 118 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAL }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAL
+                add_core_of = XAL
+                transfer_state_to = XAL
+            }
+        }
+        if = {
+            limit = { XAL = { exists = yes } }
+            XAL = { set_country_flag = svtm_vaduz_state }
+            puppet = XAL
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAL" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 3 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAM }
+            clr_country_flag = svtm_has_XAM
+            if = { limit = { 119 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 119 transfer_state = 119 } }
+            if = { limit = { 1047 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1047 transfer_state = 1047 } }
+            if = { limit = { 1048 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1048 transfer_state = 1048 } }
+            if = { limit = { 1049 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1049 transfer_state = 1049 } }
+            if = { limit = { 1127 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1127 transfer_state = 1127 } }
+            if = { limit = { 1128 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1128 transfer_state = 1128 } }
+            if = { limit = { 1129 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1129 transfer_state = 1129 } }
+            if = { limit = { 1130 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 1130 transfer_state = 1130 } }
+            if = { limit = { 113 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 113 transfer_state = 113 } }
+            if = { limit = { 134 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 134 transfer_state = 134 } }
+            if = { limit = { 135 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAM = { add_state_core = 135 transfer_state = 135 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAM }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAM
+                add_core_of = XAM
+                transfer_state_to = XAM
+            }
+        }
+        if = {
+            limit = { XAM = { exists = yes } }
+            XAM = { set_country_flag = svtm_vaduz_state }
+            puppet = XAM
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAM" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 3 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAN }
+            clr_country_flag = svtm_has_XAN
+            if = { limit = { 120 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAN = { add_state_core = 120 transfer_state = 120 } }
+            if = { limit = { 121 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAN = { add_state_core = 121 transfer_state = 121 } }
+            if = { limit = { 133 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAN = { add_state_core = 133 transfer_state = 133 } }
+            if = { limit = { 136 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAN = { add_state_core = 136 transfer_state = 136 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAN }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAN
+                add_core_of = XAN
+                transfer_state_to = XAN
+            }
+        }
+        if = {
+            limit = { XAN = { exists = yes } }
+            XAN = { set_country_flag = svtm_vaduz_state }
+            puppet = XAN
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAN" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 3 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAO }
+            clr_country_flag = svtm_has_XAO
+            if = { limit = { 122 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 122 transfer_state = 122 } }
+            if = { limit = { 128 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 128 transfer_state = 128 } }
+            if = { limit = { 132 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 132 transfer_state = 132 } }
+            if = { limit = { 1312 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 1312 transfer_state = 1312 } }
+            if = { limit = { 1313 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 1313 transfer_state = 1313 } }
+            if = { limit = { 1314 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 1314 transfer_state = 1314 } }
+            if = { limit = { 1315 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 1315 transfer_state = 1315 } }
+            if = { limit = { 1316 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAO = { add_state_core = 1316 transfer_state = 1316 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAO }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAO
+                add_core_of = XAO
+                transfer_state_to = XAO
+            }
+        }
+        if = {
+            limit = { XAO = { exists = yes } }
+            XAO = { set_country_flag = svtm_vaduz_state }
+            puppet = XAO
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAO" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 4 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAP }
+            clr_country_flag = svtm_has_XAP
+            if = { limit = { 123 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 123 transfer_state = 123 } }
+            if = { limit = { 338 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 338 transfer_state = 338 } }
+            if = { limit = { 1307 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 1307 transfer_state = 1307 } }
+            if = { limit = { 1309 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 1309 transfer_state = 1309 } }
+            if = { limit = { 1310 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 1310 transfer_state = 1310 } }
+            if = { limit = { 1311 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAP = { add_state_core = 1311 transfer_state = 1311 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAP }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAP
+                add_core_of = XAP
+                transfer_state_to = XAP
+            }
+        }
+        if = {
+            limit = { XAP = { exists = yes } }
+            XAP = { set_country_flag = svtm_vaduz_state }
+            puppet = XAP
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAP" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 4 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAQ }
+            clr_country_flag = svtm_has_XAQ
+            if = { limit = { 125 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAQ = { add_state_core = 125 transfer_state = 125 } }
+            if = { limit = { 126 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAQ = { add_state_core = 126 transfer_state = 126 } }
+            if = { limit = { 127 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAQ = { add_state_core = 127 transfer_state = 127 } }
+            if = { limit = { 1308 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAQ = { add_state_core = 1308 transfer_state = 1308 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAQ }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAQ
+                add_core_of = XAQ
+                transfer_state_to = XAQ
+            }
+        }
+        if = {
+            limit = { XAQ = { exists = yes } }
+            XAQ = { set_country_flag = svtm_vaduz_state }
+            puppet = XAQ
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAQ" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 4 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAR }
+            clr_country_flag = svtm_has_XAR
+            if = { limit = { 129 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAR = { add_state_core = 129 transfer_state = 129 } }
+            if = { limit = { 130 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAR = { add_state_core = 130 transfer_state = 130 } }
+            if = { limit = { 131 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAR = { add_state_core = 131 transfer_state = 131 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAR }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAR
+                add_core_of = XAR
+                transfer_state_to = XAR
+            }
+        }
+        if = {
+            limit = { XAR = { exists = yes } }
+            XAR = { set_country_flag = svtm_vaduz_state }
+            puppet = XAR
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAR" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 4 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAS }
+            clr_country_flag = svtm_has_XAS
+            if = { limit = { 2 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAS = { add_state_core = 2 transfer_state = 2 } }
+            if = { limit = { 157 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAS = { add_state_core = 157 transfer_state = 157 } }
+            if = { limit = { 1448 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAS = { add_state_core = 1448 transfer_state = 1448 } }
+            if = { limit = { 1449 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAS = { add_state_core = 1449 transfer_state = 1449 } }
+            if = { limit = { 1493 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAS = { add_state_core = 1493 transfer_state = 1493 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAS }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAS
+                add_core_of = XAS
+                transfer_state_to = XAS
+            }
+        }
+        if = {
+            limit = { XAS = { exists = yes } }
+            XAS = { set_country_flag = svtm_vaduz_state }
+            puppet = XAS
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAS" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 4 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAT }
+            clr_country_flag = svtm_has_XAT
+            if = { limit = { 39 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 39 transfer_state = 39 } }
+            if = { limit = { 158 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 158 transfer_state = 158 } }
+            if = { limit = { 159 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 159 transfer_state = 159 } }
+            if = { limit = { 160 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 160 transfer_state = 160 } }
+            if = { limit = { 161 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 161 transfer_state = 161 } }
+            if = { limit = { 162 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 162 transfer_state = 162 } }
+            if = { limit = { 786 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 786 transfer_state = 786 } }
+            if = { limit = { 1492 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 1492 transfer_state = 1492 } }
+            if = { limit = { 153 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAT = { add_state_core = 153 transfer_state = 153 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAT }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAT
+                add_core_of = XAT
+                transfer_state_to = XAT
+            }
+        }
+        if = {
+            limit = { XAT = { exists = yes } }
+            XAT = { set_country_flag = svtm_vaduz_state }
+            puppet = XAT
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAT" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 5 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAU }
+            clr_country_flag = svtm_has_XAU
+            if = { limit = { 114 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAU = { add_state_core = 114 transfer_state = 114 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAU }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAU
+                add_core_of = XAU
+                transfer_state_to = XAU
+            }
+        }
+        if = {
+            limit = { XAU = { exists = yes } }
+            XAU = { set_country_flag = svtm_vaduz_state }
+            puppet = XAU
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAU" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 5 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAV }
+            clr_country_flag = svtm_has_XAV
+            if = { limit = { 115 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAV = { add_state_core = 115 transfer_state = 115 } }
+            if = { limit = { 116 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAV = { add_state_core = 116 transfer_state = 116 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAV }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAV
+                add_core_of = XAV
+                transfer_state_to = XAV
+            }
+        }
+        if = {
+            limit = { XAV = { exists = yes } }
+            XAV = { set_country_flag = svtm_vaduz_state }
+            puppet = XAV
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAV" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 5 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAW }
+            clr_country_flag = svtm_has_XAW
+            if = { limit = { 117 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAW = { add_state_core = 117 transfer_state = 117 } }
+            if = { limit = { 156 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAW = { add_state_core = 156 transfer_state = 156 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAW }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAW
+                add_core_of = XAW
+                transfer_state_to = XAW
+            }
+        }
+        if = {
+            limit = { XAW = { exists = yes } }
+            XAW = { set_country_flag = svtm_vaduz_state }
+            puppet = XAW
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAW" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 5 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAX }
+            clr_country_flag = svtm_has_XAX
+            if = { limit = { 5 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 5 transfer_state = 5 } }
+            if = { limit = { 63 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 63 transfer_state = 63 } }
+            if = { limit = { 85 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 85 transfer_state = 85 } }
+            if = { limit = { 98 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 98 transfer_state = 98 } }
+            if = { limit = { 124 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 124 transfer_state = 124 } }
+            if = { limit = { 141 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 141 transfer_state = 141 } }
+            if = { limit = { 1469 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 1469 transfer_state = 1469 } }
+            if = { limit = { 1471 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAX = { add_state_core = 1471 transfer_state = 1471 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAX }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAX
+                add_core_of = XAX
+                transfer_state_to = XAX
+            }
+        }
+        if = {
+            limit = { XAX = { exists = yes } }
+            XAX = { set_country_flag = svtm_vaduz_state }
+            puppet = XAX
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAX" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 5 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAY }
+            clr_country_flag = svtm_has_XAY
+            if = { limit = { 10 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAY = { add_state_core = 10 transfer_state = 10 } }
+            if = { limit = { 92 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAY = { add_state_core = 92 transfer_state = 92 } }
+            if = { limit = { 97 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAY = { add_state_core = 97 transfer_state = 97 } }
+            if = { limit = { 855 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAY = { add_state_core = 855 transfer_state = 855 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAY }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAY
+                add_core_of = XAY
+                transfer_state_to = XAY
+            }
+        }
+        if = {
+            limit = { XAY = { exists = yes } }
+            XAY = { set_country_flag = svtm_vaduz_state }
+            puppet = XAY
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAY" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 6 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XAZ }
+            clr_country_flag = svtm_has_XAZ
+            if = { limit = { 66 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAZ = { add_state_core = 66 transfer_state = 66 } }
+            if = { limit = { 86 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAZ = { add_state_core = 86 transfer_state = 86 } }
+            if = { limit = { 742 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAZ = { add_state_core = 742 transfer_state = 742 } }
+            if = { limit = { 743 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XAZ = { add_state_core = 743 transfer_state = 743 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XAZ }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XAZ
+                add_core_of = XAZ
+                transfer_state_to = XAZ
+            }
+        }
+        if = {
+            limit = { XAZ = { exists = yes } }
+            XAZ = { set_country_flag = svtm_vaduz_state }
+            puppet = XAZ
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XAZ" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 6 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBA }
+            clr_country_flag = svtm_has_XBA
+            if = { limit = { 67 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBA = { add_state_core = 67 transfer_state = 67 } }
+            if = { limit = { 87 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBA = { add_state_core = 87 transfer_state = 87 } }
+            if = { limit = { 88 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBA = { add_state_core = 88 transfer_state = 88 } }
+            if = { limit = { 90 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBA = { add_state_core = 90 transfer_state = 90 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBA }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBA
+                add_core_of = XBA
+                transfer_state_to = XBA
+            }
+        }
+        if = {
+            limit = { XBA = { exists = yes } }
+            XBA = { set_country_flag = svtm_vaduz_state }
+            puppet = XBA
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBA" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 6 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBB }
+            clr_country_flag = svtm_has_XBB
+            if = { limit = { 41 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 41 transfer_state = 41 } }
+            if = { limit = { 167 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 167 transfer_state = 167 } }
+            if = { limit = { 168 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 168 transfer_state = 168 } }
+            if = { limit = { 173 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 173 transfer_state = 173 } }
+            if = { limit = { 175 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 175 transfer_state = 175 } }
+            if = { limit = { 176 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 176 transfer_state = 176 } }
+            if = { limit = { 1290 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 1290 transfer_state = 1290 } }
+            if = { limit = { 1291 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBB = { add_state_core = 1291 transfer_state = 1291 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBB }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBB
+                add_core_of = XBB
+                transfer_state_to = XBB
+            }
+        }
+        if = {
+            limit = { XBB = { exists = yes } }
+            XBB = { set_country_flag = svtm_vaduz_state }
+            puppet = XBB
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBB" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 6 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBC }
+            clr_country_flag = svtm_has_XBC
+            if = { limit = { 165 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBC = { add_state_core = 165 transfer_state = 165 } }
+            if = { limit = { 166 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBC = { add_state_core = 166 transfer_state = 166 } }
+            if = { limit = { 172 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBC = { add_state_core = 172 transfer_state = 172 } }
+            if = { limit = { 852 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBC = { add_state_core = 852 transfer_state = 852 } }
+            if = { limit = { 1289 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBC = { add_state_core = 1289 transfer_state = 1289 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBC }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBC
+                add_core_of = XBC
+                transfer_state_to = XBC
+            }
+        }
+        if = {
+            limit = { XBC = { exists = yes } }
+            XBC = { set_country_flag = svtm_vaduz_state }
+            puppet = XBC
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBC" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 6 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBD }
+            clr_country_flag = svtm_has_XBD
+            if = { limit = { 169 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBD = { add_state_core = 169 transfer_state = 169 } }
+            if = { limit = { 170 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBD = { add_state_core = 170 transfer_state = 170 } }
+            if = { limit = { 1292 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBD = { add_state_core = 1292 transfer_state = 1292 } }
+            if = { limit = { 1302 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBD = { add_state_core = 1302 transfer_state = 1302 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBD }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBD
+                add_core_of = XBD
+                transfer_state_to = XBD
+            }
+        }
+        if = {
+            limit = { XBD = { exists = yes } }
+            XBD = { set_country_flag = svtm_vaduz_state }
+            puppet = XBD
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBD" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 7 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBE }
+            clr_country_flag = svtm_has_XBE
+            if = { limit = { 171 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBE = { add_state_core = 171 transfer_state = 171 } }
+            if = { limit = { 174 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBE = { add_state_core = 174 transfer_state = 174 } }
+            if = { limit = { 1288 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBE = { add_state_core = 1288 transfer_state = 1288 } }
+            if = { limit = { 1489 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBE = { add_state_core = 1489 transfer_state = 1489 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBE }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBE
+                add_core_of = XBE
+                transfer_state_to = XBE
+            }
+        }
+        if = {
+            limit = { XBE = { exists = yes } }
+            XBE = { set_country_flag = svtm_vaduz_state }
+            puppet = XBE
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBE" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 7 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBF }
+            clr_country_flag = svtm_has_XBF
+            if = { limit = { 177 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBF = { add_state_core = 177 transfer_state = 177 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBF }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBF
+                add_core_of = XBF
+                transfer_state_to = XBF
+            }
+        }
+        if = {
+            limit = { XBF = { exists = yes } }
+            XBF = { set_country_flag = svtm_vaduz_state }
+            puppet = XBF
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBF" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 7 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBG }
+            clr_country_flag = svtm_has_XBG
+            if = { limit = { 112 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBG = { add_state_core = 112 transfer_state = 112 } }
+            if = { limit = { 179 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBG = { add_state_core = 179 transfer_state = 179 } }
+            if = { limit = { 180 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBG = { add_state_core = 180 transfer_state = 180 } }
+            if = { limit = { 181 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBG = { add_state_core = 181 transfer_state = 181 } }
+            if = { limit = { 698 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBG = { add_state_core = 698 transfer_state = 698 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBG }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBG
+                add_core_of = XBG
+                transfer_state_to = XBG
+            }
+        }
+        if = {
+            limit = { XBG = { exists = yes } }
+            XBG = { set_country_flag = svtm_vaduz_state }
+            puppet = XBG
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBG" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 7 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBH }
+            clr_country_flag = svtm_has_XBH
+            if = { limit = { 110 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 110 transfer_state = 110 } }
+            if = { limit = { 142 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 142 transfer_state = 142 } }
+            if = { limit = { 143 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 143 transfer_state = 143 } }
+            if = { limit = { 1453 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1453 transfer_state = 1453 } }
+            if = { limit = { 1455 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1455 transfer_state = 1455 } }
+            if = { limit = { 1456 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1456 transfer_state = 1456 } }
+            if = { limit = { 1458 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1458 transfer_state = 1458 } }
+            if = { limit = { 1460 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1460 transfer_state = 1460 } }
+            if = { limit = { 38 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 38 transfer_state = 38 } }
+            if = { limit = { 1462 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1462 transfer_state = 1462 } }
+            if = { limit = { 1464 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1464 transfer_state = 1464 } }
+            if = { limit = { 1474 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBH = { add_state_core = 1474 transfer_state = 1474 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBH }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBH
+                add_core_of = XBH
+                transfer_state_to = XBH
+            }
+        }
+        if = {
+            limit = { XBH = { exists = yes } }
+            XBH = { set_country_flag = svtm_vaduz_state }
+            puppet = XBH
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBH" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 7 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBI }
+            clr_country_flag = svtm_has_XBI
+            if = { limit = { 144 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 144 transfer_state = 144 } }
+            if = { limit = { 1457 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 1457 transfer_state = 1457 } }
+            if = { limit = { 666 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 666 transfer_state = 666 } }
+            if = { limit = { 1466 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 1466 transfer_state = 1466 } }
+            if = { limit = { 1470 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 1470 transfer_state = 1470 } }
+            if = { limit = { 1473 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBI = { add_state_core = 1473 transfer_state = 1473 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBI }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBI
+                add_core_of = XBI
+                transfer_state_to = XBI
+            }
+        }
+        if = {
+            limit = { XBI = { exists = yes } }
+            XBI = { set_country_flag = svtm_vaduz_state }
+            puppet = XBI
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBI" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 8 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBJ }
+            clr_country_flag = svtm_has_XBJ
+            if = { limit = { 37 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 37 transfer_state = 37 } }
+            if = { limit = { 99 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 99 transfer_state = 99 } }
+            if = { limit = { 337 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 337 transfer_state = 337 } }
+            if = { limit = { 887 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 887 transfer_state = 887 } }
+            if = { limit = { 138 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 138 transfer_state = 138 } }
+            if = { limit = { 139 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 139 transfer_state = 139 } }
+            if = { limit = { 140 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 140 transfer_state = 140 } }
+            if = { limit = { 1461 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1461 transfer_state = 1461 } }
+            if = { limit = { 1463 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1463 transfer_state = 1463 } }
+            if = { limit = { 1465 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1465 transfer_state = 1465 } }
+            if = { limit = { 1467 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1467 transfer_state = 1467 } }
+            if = { limit = { 1468 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1468 transfer_state = 1468 } }
+            if = { limit = { 1472 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1472 transfer_state = 1472 } }
+            if = { limit = { 1475 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBJ = { add_state_core = 1475 transfer_state = 1475 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBJ }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBJ
+                add_core_of = XBJ
+                transfer_state_to = XBJ
+            }
+        }
+        if = {
+            limit = { XBJ = { exists = yes } }
+            XBJ = { set_country_flag = svtm_vaduz_state }
+            puppet = XBJ
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBJ" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 8 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBK }
+            clr_country_flag = svtm_has_XBK
+            if = { limit = { 100 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBK = { add_state_core = 100 transfer_state = 100 } }
+            if = { limit = { 1454 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBK = { add_state_core = 1454 transfer_state = 1454 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBK }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBK
+                add_core_of = XBK
+                transfer_state_to = XBK
+            }
+        }
+        if = {
+            limit = { XBK = { exists = yes } }
+            XBK = { set_country_flag = svtm_vaduz_state }
+            puppet = XBK
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBK" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 8 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBL }
+            clr_country_flag = svtm_has_XBL
+            if = { limit = { 9 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBL = { add_state_core = 9 transfer_state = 9 } }
+            if = { limit = { 69 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBL = { add_state_core = 69 transfer_state = 69 } }
+            if = { limit = { 72 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBL = { add_state_core = 72 transfer_state = 72 } }
+            if = { limit = { 74 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBL = { add_state_core = 74 transfer_state = 74 } }
+            if = { limit = { 75 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBL = { add_state_core = 75 transfer_state = 75 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBL }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBL
+                add_core_of = XBL
+                transfer_state_to = XBL
+            }
+        }
+        if = {
+            limit = { XBL = { exists = yes } }
+            XBL = { set_country_flag = svtm_vaduz_state }
+            puppet = XBL
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBL" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 8 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBM }
+            clr_country_flag = svtm_has_XBM
+            if = { limit = { 43 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 43 transfer_state = 43 } }
+            if = { limit = { 154 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 154 transfer_state = 154 } }
+            if = { limit = { 155 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 155 transfer_state = 155 } }
+            if = { limit = { 854 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 854 transfer_state = 854 } }
+            if = { limit = { 4 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 4 transfer_state = 4 } }
+            if = { limit = { 152 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBM = { add_state_core = 152 transfer_state = 152 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBM }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBM
+                add_core_of = XBM
+                transfer_state_to = XBM
+            }
+        }
+        if = {
+            limit = { XBM = { exists = yes } }
+            XBM = { set_country_flag = svtm_vaduz_state }
+            puppet = XBM
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBM" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 8 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBN }
+            clr_country_flag = svtm_has_XBN
+            if = { limit = { 70 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBN = { add_state_core = 70 transfer_state = 70 } }
+            if = { limit = { 71 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBN = { add_state_core = 71 transfer_state = 71 } }
+            if = { limit = { 664 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBN = { add_state_core = 664 transfer_state = 664 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBN }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBN
+                add_core_of = XBN
+                transfer_state_to = XBN
+            }
+        }
+        if = {
+            limit = { XBN = { exists = yes } }
+            XBN = { set_country_flag = svtm_vaduz_state }
+            puppet = XBN
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBN" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 9 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBO }
+            clr_country_flag = svtm_has_XBO
+            if = { limit = { 6 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBO = { add_state_core = 6 transfer_state = 6 } }
+            if = { limit = { 1364 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBO = { add_state_core = 1364 transfer_state = 1364 } }
+            if = { limit = { 1490 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBO = { add_state_core = 1490 transfer_state = 1490 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBO }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBO
+                add_core_of = XBO
+                transfer_state_to = XBO
+            }
+        }
+        if = {
+            limit = { XBO = { exists = yes } }
+            XBO = { set_country_flag = svtm_vaduz_state }
+            puppet = XBO
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBO" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 9 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBP }
+            clr_country_flag = svtm_has_XBP
+            if = { limit = { 7 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBP = { add_state_core = 7 transfer_state = 7 } }
+            if = { limit = { 35 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBP = { add_state_core = 35 transfer_state = 35 } }
+            if = { limit = { 36 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBP = { add_state_core = 36 transfer_state = 36 } }
+            if = { limit = { 841 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBP = { add_state_core = 841 transfer_state = 841 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBP }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBP
+                add_core_of = XBP
+                transfer_state_to = XBP
+            }
+        }
+        if = {
+            limit = { XBP = { exists = yes } }
+            XBP = { set_country_flag = svtm_vaduz_state }
+            puppet = XBP
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBP" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 9 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBQ }
+            clr_country_flag = svtm_has_XBQ
+            if = { limit = { 8 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBQ = { add_state_core = 8 transfer_state = 8 } }
+            if = { limit = { 34 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBQ = { add_state_core = 34 transfer_state = 34 } }
+            if = { limit = { 1422 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBQ = { add_state_core = 1422 transfer_state = 1422 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBQ }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBQ
+                add_core_of = XBQ
+                transfer_state_to = XBQ
+            }
+        }
+        if = {
+            limit = { XBQ = { exists = yes } }
+            XBQ = { set_country_flag = svtm_vaduz_state }
+            puppet = XBQ
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBQ" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 9 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBR }
+            clr_country_flag = svtm_has_XBR
+            if = { limit = { 48 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 48 transfer_state = 48 } }
+            if = { limit = { 77 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 77 transfer_state = 77 } }
+            if = { limit = { 211 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 211 transfer_state = 211 } }
+            if = { limit = { 212 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 212 transfer_state = 212 } }
+            if = { limit = { 108 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 108 transfer_state = 108 } }
+            if = { limit = { 341 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 341 transfer_state = 341 } }
+            if = { limit = { 791 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBR = { add_state_core = 791 transfer_state = 791 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBR }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBR
+                add_core_of = XBR
+                transfer_state_to = XBR
+            }
+        }
+        if = {
+            limit = { XBR = { exists = yes } }
+            XBR = { set_country_flag = svtm_vaduz_state }
+            puppet = XBR
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBR" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 9 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBS }
+            clr_country_flag = svtm_has_XBS
+            if = { limit = { 46 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBS = { add_state_core = 46 transfer_state = 46 } }
+            if = { limit = { 835 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBS = { add_state_core = 835 transfer_state = 835 } }
+            if = { limit = { 899 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBS = { add_state_core = 899 transfer_state = 899 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBS }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBS
+                add_core_of = XBS
+                transfer_state_to = XBS
+            }
+        }
+        if = {
+            limit = { XBS = { exists = yes } }
+            XBS = { set_country_flag = svtm_vaduz_state }
+            puppet = XBS
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBS" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 10 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBT }
+            clr_country_flag = svtm_has_XBT
+            if = { limit = { 76 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 76 transfer_state = 76 } }
+            if = { limit = { 79 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 79 transfer_state = 79 } }
+            if = { limit = { 81 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 81 transfer_state = 81 } }
+            if = { limit = { 82 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 82 transfer_state = 82 } }
+            if = { limit = { 83 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 83 transfer_state = 83 } }
+            if = { limit = { 84 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 84 transfer_state = 84 } }
+            if = { limit = { 1434 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 1434 transfer_state = 1434 } }
+            if = { limit = { 78 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 78 transfer_state = 78 } }
+            if = { limit = { 857 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBT = { add_state_core = 857 transfer_state = 857 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBT }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBT
+                add_core_of = XBT
+                transfer_state_to = XBT
+            }
+        }
+        if = {
+            limit = { XBT = { exists = yes } }
+            XBT = { set_country_flag = svtm_vaduz_state }
+            puppet = XBT
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBT" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 10 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBU }
+            clr_country_flag = svtm_has_XBU
+            if = { limit = { 47 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 47 transfer_state = 47 } }
+            if = { limit = { 182 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 182 transfer_state = 182 } }
+            if = { limit = { 184 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 184 transfer_state = 184 } }
+            if = { limit = { 185 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 185 transfer_state = 185 } }
+            if = { limit = { 186 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 186 transfer_state = 186 } }
+            if = { limit = { 731 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 731 transfer_state = 731 } }
+            if = { limit = { 183 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 183 transfer_state = 183 } }
+            if = { limit = { 229 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 229 transfer_state = 229 } }
+            if = { limit = { 230 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 230 transfer_state = 230 } }
+            if = { limit = { 231 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 231 transfer_state = 231 } }
+            if = { limit = { 790 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 790 transfer_state = 790 } }
+            if = { limit = { 796 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 796 transfer_state = 796 } }
+            if = { limit = { 797 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 797 transfer_state = 797 } }
+            if = { limit = { 832 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 832 transfer_state = 832 } }
+            if = { limit = { 836 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 836 transfer_state = 836 } }
+            if = { limit = { 877 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 877 transfer_state = 877 } }
+            if = { limit = { 878 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 878 transfer_state = 878 } }
+            if = { limit = { 1282 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBU = { add_state_core = 1282 transfer_state = 1282 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBU }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBU
+                add_core_of = XBU
+                transfer_state_to = XBU
+            }
+        }
+        if = {
+            limit = { XBU = { exists = yes } }
+            XBU = { set_country_flag = svtm_vaduz_state }
+            puppet = XBU
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBU" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 10 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBV }
+            clr_country_flag = svtm_has_XBV
+            if = { limit = { 44 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 44 transfer_state = 44 } }
+            if = { limit = { 103 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 103 transfer_state = 103 } }
+            if = { limit = { 105 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 105 transfer_state = 105 } }
+            if = { limit = { 106 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 106 transfer_state = 106 } }
+            if = { limit = { 886 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 886 transfer_state = 886 } }
+            if = { limit = { 104 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 104 transfer_state = 104 } }
+            if = { limit = { 785 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 785 transfer_state = 785 } }
+            if = { limit = { 848 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 848 transfer_state = 848 } }
+            if = { limit = { 849 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 849 transfer_state = 849 } }
+            if = { limit = { 851 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 851 transfer_state = 851 } }
+            if = { limit = { 1305 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBV = { add_state_core = 1305 transfer_state = 1305 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBV }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBV
+                add_core_of = XBV
+                transfer_state_to = XBV
+            }
+        }
+        if = {
+            limit = { XBV = { exists = yes } }
+            XBV = { set_country_flag = svtm_vaduz_state }
+            puppet = XBV
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBV" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 10 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBW }
+            clr_country_flag = svtm_has_XBW
+            if = { limit = { 102 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBW = { add_state_core = 102 transfer_state = 102 } }
+            if = { limit = { 163 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBW = { add_state_core = 163 transfer_state = 163 } }
+            if = { limit = { 736 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBW = { add_state_core = 736 transfer_state = 736 } }
+            if = { limit = { 900 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBW = { add_state_core = 900 transfer_state = 900 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBW }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBW
+                add_core_of = XBW
+                transfer_state_to = XBW
+            }
+        }
+        if = {
+            limit = { XBW = { exists = yes } }
+            XBW = { set_country_flag = svtm_vaduz_state }
+            puppet = XBW
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBW" }
+    }
+    if = {
+        limit = { check_variable = { svtm_wave = 10 } }
+        if = {
+            limit = { has_country_flag = svtm_has_XBX }
+            clr_country_flag = svtm_has_XBX
+            if = { limit = { 109 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 109 transfer_state = 109 } }
+            if = { limit = { 1306 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 1306 transfer_state = 1306 } }
+            if = { limit = { 45 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 45 transfer_state = 45 } }
+            if = { limit = { 107 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 107 transfer_state = 107 } }
+            if = { limit = { 850 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 850 transfer_state = 850 } }
+            if = { limit = { 1296 = { is_owned_by = SOV has_state_flag = svtm_partition NOT = { has_state_flag = svtm_reassigned } } } XBX = { add_state_core = 1296 transfer_state = 1296 } }
+        }
+        else = {
+            every_owned_state = {
+                limit = { has_state_flag = svtm_spare_XBX }
+                clr_state_flag = svtm_reassigned clr_state_flag = svtm_spare_XBX
+                add_core_of = XBX
+                transfer_state_to = XBX
+            }
+        }
+        if = {
+            limit = { XBX = { exists = yes } }
+            XBX = { set_country_flag = svtm_vaduz_state }
+            puppet = XBX
+            add_to_variable = { svtm_duchies = 1 }
+        }
+        else = { log = "SVTM no territory for XBX" }
+    }
+}

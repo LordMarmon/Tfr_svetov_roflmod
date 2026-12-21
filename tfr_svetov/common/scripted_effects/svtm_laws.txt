@@ -1,0 +1,31 @@
+svtm_law1a_pick = { clr_country_flag = svtm_law1b set_country_flag = svtm_law1a svtm_count_laws = yes }
+svtm_law1b_pick = { clr_country_flag = svtm_law1a set_country_flag = svtm_law1b svtm_count_laws = yes }
+svtm_law2a_pick = { clr_country_flag = svtm_law2b set_country_flag = svtm_law2a svtm_count_laws = yes }
+svtm_law2b_pick = { clr_country_flag = svtm_law2a set_country_flag = svtm_law2b svtm_count_laws = yes }
+svtm_law3a_pick = { clr_country_flag = svtm_law3b set_country_flag = svtm_law3a svtm_count_laws = yes }
+svtm_law3b_pick = { clr_country_flag = svtm_law3a set_country_flag = svtm_law3b svtm_count_laws = yes }
+svtm_law4a_pick = { clr_country_flag = svtm_law4b set_country_flag = svtm_law4a svtm_count_laws = yes }
+svtm_law4b_pick = { clr_country_flag = svtm_law4a set_country_flag = svtm_law4b svtm_count_laws = yes }
+svtm_law5a_pick = { clr_country_flag = svtm_law5b set_country_flag = svtm_law5a svtm_count_laws = yes }
+svtm_law5b_pick = { clr_country_flag = svtm_law5a set_country_flag = svtm_law5b svtm_count_laws = yes }
+svtm_count_laws = {
+    set_variable = { svtm_articles = 0 }
+    if = { limit = { OR = { has_country_flag = svtm_law1a has_country_flag = svtm_law1b } } add_to_variable = { svtm_articles = 1 } }
+    if = { limit = { OR = { has_country_flag = svtm_law2a has_country_flag = svtm_law2b } } add_to_variable = { svtm_articles = 1 } }
+    if = { limit = { OR = { has_country_flag = svtm_law3a has_country_flag = svtm_law3b } } add_to_variable = { svtm_articles = 1 } }
+    if = { limit = { OR = { has_country_flag = svtm_law4a has_country_flag = svtm_law4b } } add_to_variable = { svtm_articles = 1 } }
+    if = { limit = { OR = { has_country_flag = svtm_law5a has_country_flag = svtm_law5b } } add_to_variable = { svtm_articles = 1 } }
+}
+svtm_enact = {
+    clr_country_flag = svtm_drafting
+    if = { limit = { has_country_flag = svtm_law1a } add_ideas = svtm_law1a }
+    if = { limit = { has_country_flag = svtm_law1b } add_ideas = svtm_law1b }
+    if = { limit = { has_country_flag = svtm_law2a } add_ideas = svtm_law2a }
+    if = { limit = { has_country_flag = svtm_law2b } add_ideas = svtm_law2b }
+    if = { limit = { has_country_flag = svtm_law3a } add_ideas = svtm_law3a }
+    if = { limit = { has_country_flag = svtm_law3b } add_ideas = svtm_law3b }
+    if = { limit = { has_country_flag = svtm_law4a } add_ideas = svtm_law4a }
+    if = { limit = { has_country_flag = svtm_law4b } add_ideas = svtm_law4b }
+    if = { limit = { has_country_flag = svtm_law5a } add_ideas = svtm_law5a }
+    if = { limit = { has_country_flag = svtm_law5b } add_ideas = svtm_law5b }
+}

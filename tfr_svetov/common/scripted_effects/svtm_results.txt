@@ -1,0 +1,27 @@
+svtm_verdict = {
+    if = {
+        limit = { svtm_has_majority = yes svtm_ready = yes }
+        remove_ideas = svtm_cabinet
+        if = { limit = { has_idea = svtm_minority } remove_ideas = svtm_minority }
+        set_country_flag = svtm_ratified
+        svtm_enact = yes
+        if = {
+            limit = { has_country_flag = svtm_cities }
+            set_cosmetic_tag = SVTM_FREE
+            change_government_type_right_free_territory = yes
+            change_economy_type_ancap = yes
+            add_ideas = svtm_free
+            country_event = { id = svtmotion.10 }
+        }
+        else = {
+            change_government_type_parliamentary_republic = yes
+            change_economy_type_minarchism = yes
+            add_ideas = svtm_watch
+            country_event = { id = svtmotion.9 }
+        }
+    }
+    else = {
+        if = { limit = { NOT = { has_idea = svtm_minority } } add_ideas = svtm_minority }
+        country_event = { id = svtmotion.11 }
+    }
+}

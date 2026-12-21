@@ -1,0 +1,17 @@
+guiTypes = {
+    containerWindowType = {
+        name = "svtm_victory_window"
+        size = { width = 944 height = 670 }
+        position = { x = 0 y = 0 }
+        orientation = center
+        origo = center
+        moveable = yes
+        clipping = no
+        background = { name = "svtm_victory_card" spriteType = "GFX_svtm_victory_card" }
+        buttonType = {
+            name = "svtm_victory_close" position = { x = 312 y = 614 }
+            buttonText = "svtm_victory_button" buttonFont = "VCR02_16"
+            quadTextureSprite = "GFX_svtm_victory_button" clicksound = click_ok
+        }
+    }
+}

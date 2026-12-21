@@ -1,0 +1,10 @@
+on_actions = {
+    on_weekly_SOV = {
+        effect = {
+            if = {
+                limit = { svtm_in_office = yes }
+                svtm_growth = yes
+            }
+        }
+    }
+}

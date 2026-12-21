@@ -1,0 +1,7 @@
+svtm_ready = {
+    OR = { has_country_flag = svtm_law1a has_country_flag = svtm_law1b }
+    OR = { has_country_flag = svtm_law2a has_country_flag = svtm_law2b }
+    OR = { has_country_flag = svtm_law3a has_country_flag = svtm_law3b }
+    OR = { has_country_flag = svtm_law4a has_country_flag = svtm_law4b }
+    OR = { has_country_flag = svtm_law5a has_country_flag = svtm_law5b }
+}

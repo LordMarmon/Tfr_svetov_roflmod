@@ -1,0 +1,1691 @@
+add_namespace = svtmotion
+
+country_event = {
+    id = svtmotion.1
+    title = svtmotion.1.t
+    desc = svtmotion.1.d
+    picture = GFX_SOV_kremlin_corridor
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV NOT = { has_country_flag = svtm_active } NOT = { has_country_flag = svtm_crisis } }
+    immediate = { hidden_effect = { svtm_start_crisis = yes log = "SVTM STORY 1" } }
+    option = {
+        name = svtmotion.1.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 40
+    }
+    option = {
+        name = svtmotion.1.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.03
+    }
+}
+
+country_event = {
+    id = svtmotion.12
+    title = svtmotion.12.t
+    desc = svtmotion.12.d
+    picture = GFX_SOV_Russian_TV
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 12" } }
+    option = {
+        name = svtmotion.12.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.12.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 35
+    }
+}
+
+country_event = {
+    id = svtmotion.13
+    title = svtmotion.13.t
+    desc = svtmotion.13.d
+    picture = GFX_SOV_russia_map
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 13" } }
+    option = {
+        name = svtmotion.13.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes add_political_power = -15
+    }
+    option = {
+        name = svtmotion.13.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 30
+    }
+}
+
+country_event = {
+    id = svtmotion.14
+    title = svtmotion.14.t
+    desc = svtmotion.14.d
+    picture = GFX_SOV_volodin_dum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 14" } }
+    option = {
+        name = svtmotion.14.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.15
+    title = svtmotion.15.t
+    desc = svtmotion.15.d
+    picture = GFX_SOV_Svetov
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = { set_country_flag = svtm_home log = "SVTM STORY 15" } }
+    option = {
+        name = svtmotion.15.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_two = yes add_stability = -0.02
+    }
+    option = {
+        name = svtmotion.15.b
+        ai_chance = { factor = 30 }
+        
+        svtm_reach_one = yes add_political_power = 35
+    }
+}
+
+country_event = {
+    id = svtmotion.16
+    title = svtmotion.16.t
+    desc = svtmotion.16.d
+    picture = GFX_SOV_Svetov
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 16" } }
+    option = {
+        name = svtmotion.16.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.16.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = -25 svtm_reach_two = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.17
+    title = svtmotion.17.t
+    desc = svtmotion.17.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 17" } }
+    option = {
+        name = svtmotion.17.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -20 svtm_reach_two = yes
+    }
+    option = {
+        name = svtmotion.17.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.18
+    title = svtmotion.18.t
+    desc = svtmotion.18.d
+    picture = GFX_SOV_protest_arrest
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 18" } }
+    option = {
+        name = svtmotion.18.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_two = yes add_stability = -0.02
+    }
+    option = {
+        name = svtmotion.18.b
+        ai_chance = { factor = 30 }
+        
+        svtm_reach_one = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.19
+    title = svtmotion.19.t
+    desc = svtmotion.19.d
+    picture = GFX_SOV_russia_morning
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 19" } }
+    option = {
+        name = svtmotion.19.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.19.b
+        ai_chance = { factor = 30 }
+        
+        add_popularity = { ideology = market_liberal popularity = 0.04 }
+    }
+}
+
+country_event = {
+    id = svtmotion.20
+    title = svtmotion.20.t
+    desc = svtmotion.20.d
+    picture = GFX_SOV_national_russia_congress
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 20" } }
+    option = {
+        name = svtmotion.20.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 45
+    }
+}
+
+country_event = {
+    id = svtmotion.21
+    title = svtmotion.21.t
+    desc = svtmotion.21.d
+    picture = GFX_SOV_russian_elections_1
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 21" } }
+    option = {
+        name = svtmotion.21.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.03
+    }
+}
+
+country_event = {
+    id = svtmotion.22
+    title = svtmotion.22.t
+    desc = svtmotion.22.d
+    picture = GFX_svtm_hoppe_moscow
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = { set_country_flag = svtm_countdown country_event = { id = svtmotion.23 days = 7 } log = "SVTM STORY 22" } }
+    option = {
+        name = svtmotion.22.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.22.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 30
+    }
+}
+
+country_event = {
+    id = svtmotion.23
+    title = svtmotion.23.t
+    desc = svtmotion.23.d
+    picture = GFX_SOV_Svetov
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis has_country_flag = svtm_countdown }
+    immediate = { hidden_effect = { svtm_take_power = yes log = "SVTM STORY 23" } }
+    option = {
+        name = svtmotion.23.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 35 hidden_effect = { svtm_broadcast = yes }
+    }
+    option = {
+        name = svtmotion.23.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes hidden_effect = { svtm_broadcast = yes }
+    }
+}
+
+country_event = {
+    id = svtmotion.24
+    title = svtmotion.24.t
+    desc = svtmotion.24.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 24" } }
+    option = {
+        name = svtmotion.24.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = 0.03
+    }
+    option = {
+        name = svtmotion.24.b
+        ai_chance = { factor = 30 }
+        trigger = { has_idea = SOV_Prigozhin }
+        army_experience = 30 add_political_power = 30
+    }
+}
+
+country_event = {
+    id = svtmotion.25
+    title = svtmotion.25.t
+    desc = svtmotion.25.d
+    picture = GFX_SOV_moscow_morning
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 25" } }
+    option = {
+        name = svtmotion.25.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.05
+    }
+    option = {
+        name = svtmotion.25.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 65
+    }
+}
+
+country_event = {
+    id = svtmotion.26
+    title = svtmotion.26.t
+    desc = svtmotion.26.d
+    picture = GFX_SOV_Svetov
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 26" } }
+    option = {
+        name = svtmotion.26.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.04 add_political_power = 75
+    }
+}
+
+country_event = {
+    id = svtmotion.2
+    title = svtmotion.2.t
+    desc = svtmotion.2.d
+    picture = GFX_SOV_Duma_1
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 2" } }
+    option = {
+        name = svtmotion.2.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain_two = yes add_political_power = -30
+    }
+    option = {
+        name = svtmotion.2.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.04
+    }
+}
+
+country_event = {
+    id = svtmotion.3
+    title = svtmotion.3.t
+    desc = svtmotion.3.d
+    picture = GFX_SOV_moscow_street
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = { add_ideas = svtm_pickets log = "SVTM STORY 3" } }
+    option = {
+        name = svtmotion.3.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -45 svtm_gain = yes
+    }
+    option = {
+        name = svtmotion.3.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 30 add_stability = -0.03
+    }
+}
+
+country_event = {
+    id = svtmotion.4
+    title = svtmotion.4.t
+    desc = svtmotion.4.d
+    picture = GFX_SOV_prigozhin
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 4" } }
+    option = {
+        name = svtmotion.4.a
+        ai_chance = { factor = 70 }
+        
+        set_country_flag = SOV_prigozhin_minister_enabled_flag add_ideas = SOV_Prigozhin svtm_lose = yes army_experience = 35
+    }
+    option = {
+        name = svtmotion.4.b
+        ai_chance = { factor = 30 }
+        
+        set_country_flag = svtm_offer add_political_power = 25
+    }
+}
+
+country_event = {
+    id = svtmotion.5
+    title = svtmotion.5.t
+    desc = svtmotion.5.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 5" } }
+    option = {
+        name = svtmotion.5.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -40 svtm_gain_two = yes
+    }
+    option = {
+        name = svtmotion.5.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 40 svtm_lose = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.6
+    title = svtmotion.6.t
+    desc = svtmotion.6.d
+    picture = GFX_SOV_economic_forum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 6" } }
+    option = {
+        name = svtmotion.6.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.6.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 65 add_war_support = 0.03
+    }
+}
+
+country_event = {
+    id = svtmotion.7
+    title = svtmotion.7.t
+    desc = svtmotion.7.d
+    picture = GFX_SOV_rally_flags
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 7" } }
+    option = {
+        name = svtmotion.7.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain_two = yes add_stability = -0.03
+    }
+    option = {
+        name = svtmotion.7.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes add_political_power = -20
+    }
+}
+
+country_event = {
+    id = svtmotion.8
+    title = svtmotion.8.t
+    desc = svtmotion.8.d
+    picture = GFX_SOV_good_constitution_referendum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 8" } }
+    option = {
+        name = svtmotion.8.a
+        ai_chance = { factor = 70 }
+        
+        custom_effect_tooltip = svtm_threshold
+    }
+    option = {
+        name = svtmotion.8.b
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_no_pension_vote }
+        svtm_gain = yes add_political_power = -40
+    }
+}
+
+country_event = {
+    id = svtmotion.9
+    title = svtmotion.9.t
+    desc = svtmotion.9.d
+    picture = GFX_SOV_moscow_morning
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 9" } }
+    option = {
+        name = svtmotion.9.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.05
+    }
+}
+
+country_event = {
+    id = svtmotion.10
+    title = svtmotion.10.t
+    desc = svtmotion.10.d
+    picture = GFX_TFR_Free_Russia
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 10" } }
+    option = {
+        name = svtmotion.10.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 75
+    }
+}
+
+country_event = {
+    id = svtmotion.11
+    title = svtmotion.11.t
+    desc = svtmotion.11.d
+    picture = GFX_SOV_Duma_1
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 11" } }
+    option = {
+        name = svtmotion.11.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 50
+    }
+}
+
+country_event = {
+    id = svtmotion.27
+    title = svtmotion.27.t
+    desc = svtmotion.27.d
+    picture = GFX_SOV_war_torn_city
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 27" } }
+    option = {
+        name = svtmotion.27.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = 0.025 set_country_flag = svtm_train
+    }
+    option = {
+        name = svtmotion.27.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015 add_political_power = -10
+    }
+}
+
+country_event = {
+    id = svtmotion.28
+    title = svtmotion.28.t
+    desc = svtmotion.28.d
+    picture = GFX_SOV_kremlin_night_spooky
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 28" } }
+    option = {
+        name = svtmotion.28.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = -0.01 svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.28.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.29
+    title = svtmotion.29.t
+    desc = svtmotion.29.d
+    picture = GFX_SOV_tanks_in_city
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 29" } }
+    option = {
+        name = svtmotion.29.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.29.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 10
+    }
+}
+
+country_event = {
+    id = svtmotion.30
+    title = svtmotion.30.t
+    desc = svtmotion.30.d
+    picture = GFX_SOV_livejournal
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 30" } }
+    option = {
+        name = svtmotion.30.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -20 svtm_reach_one = yes set_country_flag = svtm_lena
+    }
+    option = {
+        name = svtmotion.30.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 15
+    }
+}
+
+country_event = {
+    id = svtmotion.31
+    title = svtmotion.31.t
+    desc = svtmotion.31.d
+    picture = GFX_SOV_blinok_cafe
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 31" } }
+    option = {
+        name = svtmotion.31.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes add_political_power = -10
+    }
+    option = {
+        name = svtmotion.31.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 25 add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = svtmotion.32
+    title = svtmotion.32.t
+    desc = svtmotion.32.d
+    picture = GFX_SOV_pereulok
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 32" } }
+    option = {
+        name = svtmotion.32.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.32.b
+        ai_chance = { factor = 30 }
+        
+        add_popularity = { ideology = market_liberal popularity = 0.012 }
+    }
+}
+
+country_event = {
+    id = svtmotion.33
+    title = svtmotion.33.t
+    desc = svtmotion.33.d
+    picture = GFX_SOV_national_russia_congress
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 33" } }
+    option = {
+        name = svtmotion.33.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes set_country_flag = svtm_kazan
+    }
+    option = {
+        name = svtmotion.33.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.34
+    title = svtmotion.34.t
+    desc = svtmotion.34.d
+    picture = GFX_SOV_ribbon_soldiers
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 34" } }
+    option = {
+        name = svtmotion.34.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = 0.02 set_country_flag = svtm_signal
+    }
+    option = {
+        name = svtmotion.34.b
+        ai_chance = { factor = 30 }
+        
+        svtm_reach_one = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.35
+    title = svtmotion.35.t
+    desc = svtmotion.35.d
+    picture = GFX_SOV_Moscow_city
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 35" } }
+    option = {
+        name = svtmotion.35.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -15 svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.35.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.01
+    }
+}
+
+country_event = {
+    id = svtmotion.36
+    title = svtmotion.36.t
+    desc = svtmotion.36.d
+    picture = GFX_SOV_office_room
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 36" } }
+    option = {
+        name = svtmotion.36.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.36.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 15
+    }
+}
+
+country_event = {
+    id = svtmotion.37
+    title = svtmotion.37.t
+    desc = svtmotion.37.d
+    picture = GFX_SOV_russia_map
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 37" } }
+    option = {
+        name = svtmotion.37.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.37.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015
+    }
+}
+
+country_event = {
+    id = svtmotion.38
+    title = svtmotion.38.t
+    desc = svtmotion.38.d
+    picture = GFX_SOV_russian_apartments
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 38" } }
+    option = {
+        name = svtmotion.38.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -10 svtm_reach_one = yes
+    }
+    option = {
+        name = svtmotion.38.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.39
+    title = svtmotion.39.t
+    desc = svtmotion.39.d
+    picture = GFX_SOV_radio_studio
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_crisis }
+    immediate = { hidden_effect = {  log = "SVTM STORY 39" } }
+    option = {
+        name = svtmotion.39.a
+        ai_chance = { factor = 70 }
+        
+        svtm_reach_two = yes add_stability = -0.02
+    }
+    option = {
+        name = svtmotion.39.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.40
+    title = svtmotion.40.t
+    desc = svtmotion.40.d
+    picture = GFX_SOV_radio_studio
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 40" } }
+    option = {
+        name = svtmotion.40.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes add_political_power = -20
+    }
+    option = {
+        name = svtmotion.40.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015
+    }
+    option = {
+        name = svtmotion.40.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_lena }
+        svtm_gain = yes add_political_power = 15
+    }
+}
+
+country_event = {
+    id = svtmotion.41
+    title = svtmotion.41.t
+    desc = svtmotion.41.d
+    picture = GFX_SOV_busted_corruption
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 41" } }
+    option = {
+        name = svtmotion.41.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = -0.01 add_political_power = 35
+    }
+    option = {
+        name = svtmotion.41.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes add_political_power = -20
+    }
+}
+
+country_event = {
+    id = svtmotion.42
+    title = svtmotion.42.t
+    desc = svtmotion.42.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 42" } }
+    option = {
+        name = svtmotion.42.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02 add_political_power = -15
+    }
+    option = {
+        name = svtmotion.42.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 10
+    }
+    option = {
+        name = svtmotion.42.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_signal }
+        add_war_support = 0.03 add_stability = 0.015
+    }
+}
+
+country_event = {
+    id = svtmotion.43
+    title = svtmotion.43.t
+    desc = svtmotion.43.d
+    picture = GFX_SOV_russian_apartments_2
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 43" } }
+    option = {
+        name = svtmotion.43.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -40 add_stability = 0.035 set_country_flag = svtm_bridge
+    }
+    option = {
+        name = svtmotion.43.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 30 svtm_lose = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.44
+    title = svtmotion.44.t
+    desc = svtmotion.44.d
+    picture = GFX_SOV_big_mall
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 44" } }
+    option = {
+        name = svtmotion.44.a
+        ai_chance = { factor = 70 }
+        
+        add_popularity = { ideology = market_liberal popularity = 0.018 }
+    }
+    option = {
+        name = svtmotion.44.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015
+    }
+}
+
+country_event = {
+    id = svtmotion.45
+    title = svtmotion.45.t
+    desc = svtmotion.45.d
+    picture = GFX_SOV_russian_elections
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 45" } }
+    option = {
+        name = svtmotion.45.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -15 add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.45.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 15
+    }
+}
+
+country_event = {
+    id = svtmotion.46
+    title = svtmotion.46.t
+    desc = svtmotion.46.d
+    picture = GFX_SOV_rus_officers_guard
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 46" } }
+    option = {
+        name = svtmotion.46.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -20 add_war_support = 0.035
+    }
+    option = {
+        name = svtmotion.46.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 12
+    }
+}
+
+country_event = {
+    id = svtmotion.47
+    title = svtmotion.47.t
+    desc = svtmotion.47.d
+    picture = GFX_SOV_blocked_site
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 47" } }
+    option = {
+        name = svtmotion.47.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes add_political_power = -15
+    }
+    option = {
+        name = svtmotion.47.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015
+    }
+}
+
+country_event = {
+    id = svtmotion.48
+    title = svtmotion.48.t
+    desc = svtmotion.48.d
+    picture = GFX_SOV_soldier_training
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 48" } }
+    option = {
+        name = svtmotion.48.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -25 add_manpower = 15000
+    }
+    option = {
+        name = svtmotion.48.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 10 add_stability = 0.01
+    }
+}
+
+country_event = {
+    id = svtmotion.49
+    title = svtmotion.49.t
+    desc = svtmotion.49.d
+    picture = GFX_SOV_economic_miracle
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 49" } }
+    option = {
+        name = svtmotion.49.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -35 capital_scope = { add_extra_state_shared_building_slots = 1 }
+    }
+    option = {
+        name = svtmotion.49.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.50
+    title = svtmotion.50.t
+    desc = svtmotion.50.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 50" } }
+    option = {
+        name = svtmotion.50.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.015
+    }
+    option = {
+        name = svtmotion.50.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = svtmotion.51
+    title = svtmotion.51.t
+    desc = svtmotion.51.d
+    picture = GFX_SOV_kremlin_office
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 51" } }
+    option = {
+        name = svtmotion.51.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes add_political_power = -25
+    }
+    option = {
+        name = svtmotion.51.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.52
+    title = svtmotion.52.t
+    desc = svtmotion.52.d
+    picture = GFX_SOV_russia_map
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 52" } }
+    option = {
+        name = svtmotion.52.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.52.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes add_political_power = -20
+    }
+    option = {
+        name = svtmotion.52.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_kazan }
+        add_stability = 0.02 svtm_gain = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.53
+    title = svtmotion.53.t
+    desc = svtmotion.53.d
+    picture = GFX_SOV_empty_office
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 53" } }
+    option = {
+        name = svtmotion.53.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes add_political_power = -20
+    }
+    option = {
+        name = svtmotion.53.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.54
+    title = svtmotion.54.t
+    desc = svtmotion.54.d
+    picture = GFX_SOV_blinok_cafe
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 54" } }
+    option = {
+        name = svtmotion.54.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -15 add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.54.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes
+    }
+    option = {
+        name = svtmotion.54.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_bridge }
+        add_stability = 0.025 svtm_gain = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.55
+    title = svtmotion.55.t
+    desc = svtmotion.55.d
+    picture = GFX_SOV_fsb_slezhka
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 55" } }
+    option = {
+        name = svtmotion.55.a
+        ai_chance = { factor = 70 }
+        
+        add_popularity = { ideology = market_liberal popularity = 0.015 }
+    }
+    option = {
+        name = svtmotion.55.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.015
+    }
+}
+
+country_event = {
+    id = svtmotion.56
+    title = svtmotion.56.t
+    desc = svtmotion.56.d
+    picture = GFX_SOV_Svetov
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 56" } }
+    option = {
+        name = svtmotion.56.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes
+    }
+    option = {
+        name = svtmotion.56.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.57
+    title = svtmotion.57.t
+    desc = svtmotion.57.d
+    picture = GFX_SOV_moscow_metro
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 57" } }
+    option = {
+        name = svtmotion.57.a
+        ai_chance = { factor = 70 }
+        
+        svtm_gain = yes
+    }
+    option = {
+        name = svtmotion.57.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.58
+    title = svtmotion.58.t
+    desc = svtmotion.58.d
+    picture = GFX_SOV_sud_vremeni
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 58" } }
+    option = {
+        name = svtmotion.58.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -10 add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.58.b
+        ai_chance = { factor = 30 }
+        
+        svtm_gain = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.59
+    title = svtmotion.59.t
+    desc = svtmotion.59.d
+    picture = GFX_SOV_office_room
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 59" } }
+    option = {
+        name = svtmotion.59.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.59.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = svtmotion.60
+    title = svtmotion.60.t
+    desc = svtmotion.60.d
+    picture = GFX_SOV_atomic_submarine
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 60" } }
+    option = {
+        name = svtmotion.60.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -25 set_country_flag = svtm_safe add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.60.b
+        ai_chance = { factor = 30 }
+        
+        set_country_flag = svtm_risk add_political_power = 35
+    }
+}
+
+country_event = {
+    id = svtmotion.61
+    title = svtmotion.61.t
+    desc = svtmotion.61.d
+    picture = GFX_SOV_economic_forum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 61" } }
+    option = {
+        name = svtmotion.61.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -20 add_stability = 0.015
+    }
+    option = {
+        name = svtmotion.61.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = -0.01 add_political_power = 20
+    }
+    option = {
+        name = svtmotion.61.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_safe }
+        capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.61.e
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_risk }
+        add_political_power = 55 add_stability = -0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.62
+    title = svtmotion.62.t
+    desc = svtmotion.62.d
+    picture = GFX_SOV_kremlin_office
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 62" } }
+    option = {
+        name = svtmotion.62.a
+        ai_chance = { factor = 70 }
+        
+        set_country_flag = svtm_one_term svtm_gain = yes add_stability = 0.01
+    }
+    option = {
+        name = svtmotion.62.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 45
+    }
+}
+
+country_event = {
+    id = svtmotion.63
+    title = svtmotion.63.t
+    desc = svtmotion.63.d
+    picture = GFX_SOV_economic_forum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 63" } }
+    option = {
+        name = svtmotion.63.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = -15 svtm_gain = yes
+    }
+    option = {
+        name = svtmotion.63.b
+        ai_chance = { factor = 30 }
+        
+        add_popularity = { ideology = market_liberal popularity = 0.02 }
+    }
+}
+
+country_event = {
+    id = svtmotion.64
+    title = svtmotion.64.t
+    desc = svtmotion.64.d
+    picture = GFX_SOV_rally_flags
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 64" } }
+    option = {
+        name = svtmotion.64.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.025
+    }
+    option = {
+        name = svtmotion.64.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 30
+    }
+    option = {
+        name = svtmotion.64.c
+        ai_chance = { factor = 30 }
+        trigger = { has_country_flag = svtm_one_term }
+        add_stability = 0.035 svtm_gain = yes
+    }
+}
+
+country_event = {
+    id = svtmotion.65
+    title = svtmotion.65.t
+    desc = svtmotion.65.d
+    picture = GFX_SOV_russia_map
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 65" } }
+    option = {
+        name = svtmotion.65.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.02
+    }
+    option = {
+        name = svtmotion.65.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.66
+    title = svtmotion.66.t
+    desc = svtmotion.66.d
+    picture = GFX_SOV_train_station
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 66" } }
+    option = {
+        name = svtmotion.66.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.025 add_political_power = -15
+    }
+    option = {
+        name = svtmotion.66.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 25
+    }
+}
+
+country_event = {
+    id = svtmotion.67
+    title = svtmotion.67.t
+    desc = svtmotion.67.d
+    picture = GFX_SOV_radio_studio
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 67" } }
+    option = {
+        name = svtmotion.67.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 30
+    }
+    option = {
+        name = svtmotion.67.b
+        ai_chance = { factor = 30 }
+        
+        air_experience = 25
+    }
+}
+
+country_event = {
+    id = svtmotion.68
+    title = svtmotion.68.t
+    desc = svtmotion.68.d
+    picture = GFX_SOV_soldier_training
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 68" } }
+    option = {
+        name = svtmotion.68.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = 0.035 add_political_power = -20
+    }
+    option = {
+        name = svtmotion.68.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 20
+    }
+}
+
+country_event = {
+    id = svtmotion.69
+    title = svtmotion.69.t
+    desc = svtmotion.69.d
+    picture = GFX_SOV_ribbon_soldiers
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 69" } }
+    option = {
+        name = svtmotion.69.a
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.03 add_political_power = -25
+    }
+    option = {
+        name = svtmotion.69.b
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 15
+    }
+}
+
+country_event = {
+    id = svtmotion.70
+    title = svtmotion.70.t
+    desc = svtmotion.70.d
+    picture = GFX_SOV_national_russia_congress
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 70" } }
+    option = {
+        name = svtmotion.70.a
+        ai_chance = { factor = 70 }
+        
+        add_political_power = 40
+    }
+    option = {
+        name = svtmotion.70.b
+        ai_chance = { factor = 30 }
+        
+        add_stability = 0.02
+    }
+}
+
+country_event = {
+    id = svtmotion.71
+    title = svtmotion.71.t
+    desc = svtmotion.71.d
+    picture = GFX_SOV_kremlin_night_spooky
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { svtm_in_office = yes }
+    immediate = { hidden_effect = {  log = "SVTM STORY 71" } }
+    option = {
+        name = svtmotion.71.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = 0.035
+    }
+    option = {
+        name = svtmotion.71.b
+        ai_chance = { factor = 30 }
+        
+        army_experience = 35
+    }
+}
+
+country_event = {
+    id = svtmotion.72
+    title = svtmotion.72.t
+    desc = svtmotion.72.d
+    picture = GFX_SOV_economic_forum
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { has_country_flag = svtm_victory }
+    immediate = { hidden_effect = {  log = "SVTM STORY 72" } }
+    option = {
+        name = svtmotion.72.a
+        hidden_effect = { svtm_victory_broadcast = yes }
+        ai_chance = { factor = 70 }
+        
+        add_stability = 0.05
+    }
+    option = {
+        name = svtmotion.72.b
+        hidden_effect = { svtm_victory_broadcast = yes }
+        ai_chance = { factor = 30 }
+        
+        add_political_power = 100
+    }
+}
+
+country_event = {
+    id = svtmotion.73
+    title = svtmotion.73.t
+    desc = svtmotion.73.d
+    picture = GFX_SOV_war_torn_city
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { has_country_flag = svtm_defeat }
+    immediate = { hidden_effect = {  log = "SVTM STORY 73" } }
+    option = {
+        name = svtmotion.73.a
+        ai_chance = { factor = 70 }
+        
+        add_war_support = -0.05
+    }
+}
+
+country_event = {
+    id = svtmotion.74
+    title = svtmotion.74.t
+    desc = svtmotion.74.d
+    picture = GFX_SOV_rally_flags
+    is_triggered_only = yes
+    fire_only_once = yes
+    trigger = { tag = SOV has_country_flag = svtm_active }
+    immediate = { hidden_effect = { log = "SVTM STORY 74" } }
+    option = {
+        name = svtmotion.74.a
+        ai_chance = { factor = 100 }
+    }
+}

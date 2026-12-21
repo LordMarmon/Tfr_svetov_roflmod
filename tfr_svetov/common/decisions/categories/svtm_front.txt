@@ -1,0 +1,1 @@
+svtm_front = { icon = SOV_russian_reformation priority = 120 allowed = { original_tag = SOV } visible = { has_country_flag = svtm_campaign } visible_when_empty = yes }

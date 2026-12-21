@@ -1,0 +1,2 @@
+soundeffect = { name = "svtm_when_money" sounds = { sound = svtm_when_money } volume = 1.35 }
+soundeffect = { name = "svtm_victory_march" sounds = { sound = svtm_victory_march } volume = 1.20 }

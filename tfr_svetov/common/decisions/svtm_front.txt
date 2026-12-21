@@ -1,0 +1,11 @@
+svtm_front = {
+    svtm_objective = {
+        icon = GFX_SOV_decision_nato_war_deadline
+        state_target = yes
+        target_trigger = { FROM = { has_state_flag = svtm_capital } }
+        available = { FROM = { controller = { svtm_our_side = yes } } }
+        visible = { has_country_flag = svtm_campaign }
+        fire_only_once = yes complete_effect = { add_political_power = 10 }
+        ai_will_do = { factor = 0 }
+    }
+}

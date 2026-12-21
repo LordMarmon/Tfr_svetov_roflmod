@@ -1,0 +1,8 @@
+scripted_gui = {
+    svtm_super_event = {
+        context_type = player_context
+        window_name = "svtm_broadcast_window"
+        visible = { has_country_flag = svtm_on_air }
+        effects = { svtm_close_click = { clr_country_flag = svtm_on_air } }
+    }
+}

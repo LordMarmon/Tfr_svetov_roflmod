@@ -1,0 +1,9 @@
+svtm_has_majority = {
+    OR = {
+        check_variable = { svtm_votes > 6 }
+        AND = {
+            NOT = { has_country_flag = svtm_no_pension_vote }
+            check_variable = { svtm_votes > 5 }
+        }
+    }
+}

@@ -1,0 +1,7 @@
+svtm_movement = {
+    icon = SOV_russian_reformation
+    priority = 95
+    allowed = { original_tag = SOV }
+    visible = { svtm_in_office = yes }
+    visible_when_empty = yes
+}

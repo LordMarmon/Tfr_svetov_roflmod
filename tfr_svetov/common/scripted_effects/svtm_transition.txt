@@ -1,0 +1,75 @@
+svtm_start_crisis = {
+    set_country_flag = svtm_crisis
+    clr_country_flag = SOV_enable_revanchist_ai
+    drop_cosmetic_tag = yes
+    change_government_type_provisional_government = yes
+    add_country_leader_role = {
+        character = SOV_vyacheslav_volodin
+        promote_leader = yes
+        country_leader = { ideology = hybrid_regime expire = "1.1.1.1" traits = { hos_political_deadlock } }
+    }
+    set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+    set_variable = { svtm_reach = 0 }
+    set_variable = { svtm_stops = 0 }
+    add_political_power = 70
+    load_focus_tree = svtm_crisis_tree
+    log = "SVTM: postwar crisis"
+}
+svtm_reach_one = {
+    custom_effect_tooltip = svtm_reach1
+    hidden_effect = { add_to_variable = { svtm_reach = 1 } }
+}
+svtm_reach_two = {
+    custom_effect_tooltip = svtm_reach2
+    hidden_effect = { add_to_variable = { svtm_reach = 2 } }
+}
+svtm_lecture = {
+    svtm_reach_one = yes
+    hidden_effect = { add_to_variable = { svtm_stops = 1 } }
+    add_popularity = { ideology = market_liberal popularity = 0.008 }
+}
+svtm_screen = {
+    set_country_flag = svtm_on_air
+    scoped_play_song = "one_minute_of_silence"
+    scoped_sound_effect = svtm_when_money
+    log = "SVTM: broadcast and march [This.GetTag]"
+}
+svtm_broadcast = {
+    if = {
+        limit = { is_ai = no NOT = { has_global_flag = super_events_off_flag } }
+        svtm_screen = yes
+    }
+    every_country = {
+        limit = { is_ai = no NOT = { tag = SOV } NOT = { has_global_flag = super_events_off_flag } }
+        svtm_screen = yes
+    }
+}
+
+svtm_victory_screen = {
+    clr_country_flag = svtm_on_air
+    set_country_flag = svtm_victory_on_air
+    scoped_play_song = "one_minute_of_silence"
+    scoped_sound_effect = svtm_victory_march
+    log = "SVTM45 victory screen [This.GetTag]"
+}
+svtm_victory_broadcast = {
+    if = {
+        limit = {
+            tag = SOV
+            has_country_flag = svtm_victory
+            NOT = { has_country_flag = svtm_settlement }
+            NOT = { has_country_flag = svtm_victory_announced }
+        }
+        clr_country_flag = svtm_victory_pending
+        set_country_flag = svtm_victory_announced
+        log = "SVTM45 treaty signed"
+        if = {
+            limit = { NOT = { has_global_flag = super_events_off_flag } }
+            if = { limit = { is_ai = no } svtm_victory_screen = yes }
+            every_other_country = {
+                limit = { is_ai = no }
+                svtm_victory_screen = yes
+            }
+        }
+    }
+}

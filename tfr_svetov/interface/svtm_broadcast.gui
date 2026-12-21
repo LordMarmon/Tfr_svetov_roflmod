@@ -1,0 +1,36 @@
+guiTypes = {
+    containerWindowType = {
+        name = "svtm_broadcast_window"
+        size = { width = 840 height = 524 }
+        position = { x = 0 y = 0 }
+        orientation = center
+        origo = center
+        moveable = yes
+        clipping = no
+        background = { name = "svtm_card" spriteType = "GFX_svtm_panel" }
+        iconType = { name = "svtm_banner" spriteType = "GFX_svtm_flag" position = { x = 746 y = 15 } }
+        iconType = { name = "svtm_stage" spriteType = "GFX_svtm_speaker" position = { x = 62 y = 124 } }
+        iconType = { name = "svtm_face" spriteType = "GFX_svtm_portrait" position = { x = 631 y = 124 } }
+        instantTextBoxType = {
+            name = "svtm_air" position = { x = 54 y = 24 }
+            font = "VCR02_16" text = "svtm_se_live" maxWidth = 680 maxHeight = 32 format = left
+        }
+        instantTextBoxType = {
+            name = "svtm_head" position = { x = 32 y = 72 }
+            font = "VCR02_20" text = "svtm_se_title" maxWidth = 776 maxHeight = 33 format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_tag" position = { x = 610 y = 349 }
+            font = "VCR02_16" text = "svtm_se_caption" maxWidth = 198 maxHeight = 35 format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_body" position = { x = 52 y = 407 }
+            font = "VCR02_16" text = "svtm_se_quote" maxWidth = 747 maxHeight = 60 format = left
+        }
+        buttonType = {
+            name = "svtm_close" position = { x = 270 y = 478 }
+            buttonText = "svtm_se_close" buttonFont = "VCR02_16"
+            quadTextureSprite = "GFX_spacebar" clicksound = click_ok
+        }
+    }
+}

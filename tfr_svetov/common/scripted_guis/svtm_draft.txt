@@ -1,0 +1,57 @@
+scripted_gui = {
+    svtm_draft = {
+        context_type = player_context
+        window_name = "svtm_draft_window"
+        visible = { has_country_flag = svtm_drafting NOT = { has_country_flag = svtm_ratified } }
+        triggers = {
+            svtm_law1_blank_visible = { NOT = { OR = { has_country_flag = svtm_law1a has_country_flag = svtm_law1b } } }
+            svtm_law1a_click_enabled = { has_completed_focus = svtm_audit }
+            svtm_law1a_chosen_visible = { has_country_flag = svtm_law1a }
+            svtm_law1a_mark_visible = { has_country_flag = svtm_law1a }
+            svtm_law1b_click_enabled = { has_completed_focus = svtm_boom }
+            svtm_law1b_chosen_visible = { has_country_flag = svtm_law1b }
+            svtm_law1b_mark_visible = { has_country_flag = svtm_law1b }
+            svtm_law2_blank_visible = { NOT = { OR = { has_country_flag = svtm_law2a has_country_flag = svtm_law2b } } }
+            svtm_law2a_click_enabled = { has_completed_focus = svtm_shop }
+            svtm_law2a_chosen_visible = { has_country_flag = svtm_law2a }
+            svtm_law2a_mark_visible = { has_country_flag = svtm_law2a }
+            svtm_law2b_click_enabled = { has_completed_focus = svtm_auction }
+            svtm_law2b_chosen_visible = { has_country_flag = svtm_law2b }
+            svtm_law2b_mark_visible = { has_country_flag = svtm_law2b }
+            svtm_law3_blank_visible = { NOT = { OR = { has_country_flag = svtm_law3a has_country_flag = svtm_law3b } } }
+            svtm_law3a_click_enabled = { has_completed_focus = svtm_town }
+            svtm_law3a_chosen_visible = { has_country_flag = svtm_law3a }
+            svtm_law3a_mark_visible = { has_country_flag = svtm_law3a }
+            svtm_law3b_click_enabled = { has_completed_focus = svtm_debate }
+            svtm_law3b_chosen_visible = { has_country_flag = svtm_law3b }
+            svtm_law3b_mark_visible = { has_country_flag = svtm_law3b }
+            svtm_law4_blank_visible = { NOT = { OR = { has_country_flag = svtm_law4a has_country_flag = svtm_law4b } } }
+            svtm_law4a_click_enabled = { has_completed_focus = svtm_press }
+            svtm_law4a_chosen_visible = { has_country_flag = svtm_law4a }
+            svtm_law4a_mark_visible = { has_country_flag = svtm_law4a }
+            svtm_law4b_click_enabled = { has_completed_focus = svtm_civic }
+            svtm_law4b_chosen_visible = { has_country_flag = svtm_law4b }
+            svtm_law4b_mark_visible = { has_country_flag = svtm_law4b }
+            svtm_law5_blank_visible = { NOT = { OR = { has_country_flag = svtm_law5a has_country_flag = svtm_law5b } } }
+            svtm_law5a_click_enabled = { has_completed_focus = svtm_vets }
+            svtm_law5a_chosen_visible = { has_country_flag = svtm_law5a }
+            svtm_law5a_mark_visible = { has_country_flag = svtm_law5a }
+            svtm_law5b_click_enabled = { has_completed_focus = svtm_borders }
+            svtm_law5b_chosen_visible = { has_country_flag = svtm_law5b }
+            svtm_law5b_mark_visible = { has_country_flag = svtm_law5b }
+        }
+        effects = {
+            svtm_file_click = { clr_country_flag = svtm_drafting }
+            svtm_law1a_click = { if = { limit = { has_completed_focus = svtm_audit NOT = { has_country_flag = svtm_ratified } } svtm_law1a_pick = yes } }
+            svtm_law1b_click = { if = { limit = { has_completed_focus = svtm_boom NOT = { has_country_flag = svtm_ratified } } svtm_law1b_pick = yes } }
+            svtm_law2a_click = { if = { limit = { has_completed_focus = svtm_shop NOT = { has_country_flag = svtm_ratified } } svtm_law2a_pick = yes } }
+            svtm_law2b_click = { if = { limit = { has_completed_focus = svtm_auction NOT = { has_country_flag = svtm_ratified } } svtm_law2b_pick = yes } }
+            svtm_law3a_click = { if = { limit = { has_completed_focus = svtm_town NOT = { has_country_flag = svtm_ratified } } svtm_law3a_pick = yes } }
+            svtm_law3b_click = { if = { limit = { has_completed_focus = svtm_debate NOT = { has_country_flag = svtm_ratified } } svtm_law3b_pick = yes } }
+            svtm_law4a_click = { if = { limit = { has_completed_focus = svtm_press NOT = { has_country_flag = svtm_ratified } } svtm_law4a_pick = yes } }
+            svtm_law4b_click = { if = { limit = { has_completed_focus = svtm_civic NOT = { has_country_flag = svtm_ratified } } svtm_law4b_pick = yes } }
+            svtm_law5a_click = { if = { limit = { has_completed_focus = svtm_vets NOT = { has_country_flag = svtm_ratified } } svtm_law5a_pick = yes } }
+            svtm_law5b_click = { if = { limit = { has_completed_focus = svtm_borders NOT = { has_country_flag = svtm_ratified } } svtm_law5b_pick = yes } }
+        }
+    }
+}

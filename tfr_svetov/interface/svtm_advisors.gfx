@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_idea_svtm_conway"
+        texturefile = "gfx/interface/ideas/svtm_conway.png"
+    }
+}

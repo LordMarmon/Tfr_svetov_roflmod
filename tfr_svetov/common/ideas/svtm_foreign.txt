@@ -1,0 +1,32 @@
+ideas = {
+    foreign_minister = {
+        svtm_conway = {
+            picture = svtm_conway
+            allowed = { original_tag = SOV }
+            visible = { svtm_in_office = yes }
+            available = { svtm_in_office = yes }
+            allowed_to_remove = { always = yes }
+            traits = { svtm_for_conway }
+            on_add = {
+                hidden_effect = {
+                    if = {
+                        limit = { NOT = { has_country_flag = svtm_conway_inflation } }
+                        set_country_flag = svtm_conway_inflation
+                        set_temp_variable = { inflation_var_temp = -0.03 }
+                        add_inflation = yes
+                    }
+                }
+            }
+            on_remove = {
+                hidden_effect = {
+                    if = {
+                        limit = { has_country_flag = svtm_conway_inflation }
+                        clr_country_flag = svtm_conway_inflation
+                        set_temp_variable = { inflation_var_temp = 0.03 }
+                        add_inflation = yes
+                    }
+                }
+            }
+        }
+    }
+}

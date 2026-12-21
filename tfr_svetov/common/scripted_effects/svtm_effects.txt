@@ -1,0 +1,91 @@
+svtm_take_power = {
+    set_country_flag = svtm_active
+    clr_country_flag = SOV_enable_revanchist_ai
+    clr_country_flag = svtm_crisis
+    clr_country_flag = svtm_countdown
+    set_cosmetic_tag = SVTM_RUS
+    set_party_name = { ideology = market_liberal name = svtm_party long_name = svtm_party_long }
+    promote_character = { character = SOV_mikhail_kasyanov ideology = right_anarchism }
+    set_politics = { ruling_party = market_liberal elections_allowed = no }
+    add_country_leader_trait = svtm_degenerate
+    change_government_type_presidential_republic = yes
+    change_economy_type_capitalism = yes
+    add_popularity = { ideology = market_liberal popularity = 0.18 }
+    set_variable = { svtm_articles = 0 } set_variable = { svtm_votes = 2 }
+    if = { limit = { check_variable = { svtm_reach > 17 } } svtm_gain_two = yes }
+    set_variable = { svtm_bank = 0 }
+    set_variable = { svtm_weeks = 0 }
+    add_political_power = 100
+    add_ideas = svtm_cabinet
+    load_focus_tree = svtm_tree
+    country_event = { id = svtmotion.62 days = 30 }
+    country_event = { id = svtmotion.63 days = 105 }
+    country_event = { id = svtmotion.64 days = 365 }
+    log = "SVTM: transition to Svetov"
+}
+svtm_growth = {
+    add_to_variable = { svtm_weeks = 1 }
+    set_temp_variable = { svtm_delta = gdp_var }
+    multiply_temp_variable = { svtm_delta = 0.02 }
+    clamp_temp_variable = { var = svtm_delta min = 0 }
+    # Stay within Clausewitz signed fixed-point range even in very long campaigns.
+    set_temp_variable = { svtm_room = 2000000 }
+    subtract_from_temp_variable = { svtm_room = gdp_var }
+    clamp_temp_variable = { var = svtm_room min = 0 }
+    clamp_temp_variable = { var = svtm_delta max = svtm_room }
+    add_to_variable = { svtm_bank = svtm_delta }
+    add_to_variable = { gdp_var = svtm_delta }
+    set_variable = { gdp_billion_var = gdp_var }
+    set_variable = { gdp_trillion_var = gdp_var }
+    multiply_variable = { gdp_trillion_var = 0.001 }
+    set_variable = { gdp_million_var = gdp_var }
+    clamp_variable = { var = gdp_million_var max = 2147 }
+    multiply_variable = { gdp_million_var = 1000 }
+    set_temp_variable = { svtm_prices = 1 }
+    add_to_temp_variable = { svtm_prices = inflation_var }
+    clamp_temp_variable = { var = svtm_prices min = 0.001 }
+    set_variable = { gdp_total_var = gdp_var }
+    divide_variable = { gdp_total_var = svtm_prices }
+    set_variable = { gdp_total_billion_var = gdp_total_var }
+    set_variable = { gdp_total_trillion_var = gdp_total_var }
+    multiply_variable = { gdp_total_trillion_var = 0.001 }
+    set_variable = { gdp_total_million_var = gdp_total_var }
+    clamp_variable = { var = gdp_total_million_var max = 2147 }
+    multiply_variable = { gdp_total_million_var = 1000 }
+    check_gdp = yes
+}
+svtm_restore_growth = {
+    if = {
+        limit = { tag = SOV has_country_flag = svtm_active }
+        add_to_variable = { gdp_var = svtm_bank }
+        clamp_variable = { var = gdp_var max = 2000000 }
+    }
+}
+svtm_gain = {
+    custom_effect_tooltip = svtm_gain_tt
+    hidden_effect = {
+        add_to_variable = { svtm_votes = 1 }
+        clamp_variable = { var = svtm_votes min = 0 max = 10 }
+    }
+}
+svtm_gain_two = {
+    custom_effect_tooltip = svtm_gain_two_tt
+    hidden_effect = {
+        add_to_variable = { svtm_votes = 2 }
+        clamp_variable = { var = svtm_votes min = 0 max = 10 }
+    }
+}
+svtm_lose = {
+    custom_effect_tooltip = svtm_lose_tt
+    hidden_effect = {
+        add_to_variable = { svtm_votes = -1 }
+        clamp_variable = { var = svtm_votes min = 0 max = 10 }
+    }
+}
+svtm_lose_two = {
+    custom_effect_tooltip = svtm_lose_two_tt
+    hidden_effect = {
+        add_to_variable = { svtm_votes = -2 }
+        clamp_variable = { var = svtm_votes min = 0 max = 10 }
+    }
+}

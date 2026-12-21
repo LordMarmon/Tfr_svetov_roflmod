@@ -1,0 +1,49 @@
+guiTypes = { containerWindowType = {
+    name = "svtm_draft_window" size = { width = 902 height = 510 }
+    position = { x = 0 y = 0 } orientation = center origo = center moveable = yes
+    background = { name = "svtm_folder" spriteType = "GFX_svtm_folder" }
+    instantTextBoxType = { name = "svtm_draft_title" position = { x = 30 y = 22 } font = "VCR02_20" text = "svtm_draft_title" maxWidth = 845 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_draft_note" position = { x = 30 y = 61 } font = "VCR02_16" text = "svtm_draft_note" maxWidth = 850 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_draft_sum" position = { x = 30 y = 456 } font = "VCR02_16" text = "svtm_draft_sum" maxWidth = 530 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_file" position = { x = 572 y = 447 } buttonText = "svtm_file" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok }
+    instantTextBoxType = { name = "svtm_law1" position = { x = 29 y = 104 } font = "VCR02_16" text = "svtm_law1" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law1_blank" position = { x = 29 y = 128 } font = "VCR02_16" text = "svtm_blank" maxWidth = 213 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_law1a" position = { x = 243 y = 107 } buttonText = "svtm_law1a" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law1a_tt" }
+    instantTextBoxType = { name = "svtm_law1a_chosen" position = { x = 29 y = 128 } font = "VCR02_16" text = "svtm_law1a" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law1a_mark" position = { x = 243 y = 141 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    buttonType = { name = "svtm_law1b" position = { x = 562 y = 107 } buttonText = "svtm_law1b" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law1b_tt" }
+    instantTextBoxType = { name = "svtm_law1b_chosen" position = { x = 29 y = 128 } font = "VCR02_16" text = "svtm_law1b" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law1b_mark" position = { x = 562 y = 141 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    instantTextBoxType = { name = "svtm_law2" position = { x = 29 y = 172 } font = "VCR02_16" text = "svtm_law2" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law2_blank" position = { x = 29 y = 196 } font = "VCR02_16" text = "svtm_blank" maxWidth = 213 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_law2a" position = { x = 243 y = 175 } buttonText = "svtm_law2a" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law2a_tt" }
+    instantTextBoxType = { name = "svtm_law2a_chosen" position = { x = 29 y = 196 } font = "VCR02_16" text = "svtm_law2a" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law2a_mark" position = { x = 243 y = 209 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    buttonType = { name = "svtm_law2b" position = { x = 562 y = 175 } buttonText = "svtm_law2b" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law2b_tt" }
+    instantTextBoxType = { name = "svtm_law2b_chosen" position = { x = 29 y = 196 } font = "VCR02_16" text = "svtm_law2b" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law2b_mark" position = { x = 562 y = 209 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    instantTextBoxType = { name = "svtm_law3" position = { x = 29 y = 240 } font = "VCR02_16" text = "svtm_law3" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law3_blank" position = { x = 29 y = 264 } font = "VCR02_16" text = "svtm_blank" maxWidth = 213 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_law3a" position = { x = 243 y = 243 } buttonText = "svtm_law3a" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law3a_tt" }
+    instantTextBoxType = { name = "svtm_law3a_chosen" position = { x = 29 y = 264 } font = "VCR02_16" text = "svtm_law3a" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law3a_mark" position = { x = 243 y = 277 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    buttonType = { name = "svtm_law3b" position = { x = 562 y = 243 } buttonText = "svtm_law3b" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law3b_tt" }
+    instantTextBoxType = { name = "svtm_law3b_chosen" position = { x = 29 y = 264 } font = "VCR02_16" text = "svtm_law3b" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law3b_mark" position = { x = 562 y = 277 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    instantTextBoxType = { name = "svtm_law4" position = { x = 29 y = 308 } font = "VCR02_16" text = "svtm_law4" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law4_blank" position = { x = 29 y = 332 } font = "VCR02_16" text = "svtm_blank" maxWidth = 213 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_law4a" position = { x = 243 y = 311 } buttonText = "svtm_law4a" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law4a_tt" }
+    instantTextBoxType = { name = "svtm_law4a_chosen" position = { x = 29 y = 332 } font = "VCR02_16" text = "svtm_law4a" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law4a_mark" position = { x = 243 y = 345 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    buttonType = { name = "svtm_law4b" position = { x = 562 y = 311 } buttonText = "svtm_law4b" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law4b_tt" }
+    instantTextBoxType = { name = "svtm_law4b_chosen" position = { x = 29 y = 332 } font = "VCR02_16" text = "svtm_law4b" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law4b_mark" position = { x = 562 y = 345 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    instantTextBoxType = { name = "svtm_law5" position = { x = 29 y = 376 } font = "VCR02_16" text = "svtm_law5" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law5_blank" position = { x = 29 y = 400 } font = "VCR02_16" text = "svtm_blank" maxWidth = 213 maxHeight = 26 format = left }
+    buttonType = { name = "svtm_law5a" position = { x = 243 y = 379 } buttonText = "svtm_law5a" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law5a_tt" }
+    instantTextBoxType = { name = "svtm_law5a_chosen" position = { x = 29 y = 400 } font = "VCR02_16" text = "svtm_law5a" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law5a_mark" position = { x = 243 y = 413 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+    buttonType = { name = "svtm_law5b" position = { x = 562 y = 379 } buttonText = "svtm_law5b" buttonFont = "VCR02_16" quadTextureSprite = "GFX_spacebar" clicksound = click_ok pdx_tooltip = "svtm_law5b_tt" }
+    instantTextBoxType = { name = "svtm_law5b_chosen" position = { x = 29 y = 400 } font = "VCR02_16" text = "svtm_law5b" maxWidth = 213 maxHeight = 26 format = left }
+    instantTextBoxType = { name = "svtm_law5b_mark" position = { x = 562 y = 413 } font = "VCR02_16" text = "svtm_check" maxWidth = 300 maxHeight = 26 format = center }
+} }

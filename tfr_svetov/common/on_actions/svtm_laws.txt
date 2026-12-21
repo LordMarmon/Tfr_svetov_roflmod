@@ -1,0 +1,1 @@
+on_actions = { on_weekly_SOV = { effect = { if = { limit = { is_ai = yes svtm_in_office = yes has_completed_focus = svtm_congress NOT = { has_country_flag = svtm_ratified } svtm_ready = no } svtm_law1a_pick = yes svtm_law2a_pick = yes svtm_law3a_pick = yes svtm_law4a_pick = yes svtm_law5a_pick = yes } } } }

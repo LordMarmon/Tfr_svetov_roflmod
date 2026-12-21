@@ -1,0 +1,23 @@
+on_actions = {
+    on_daily_SOV = { effect = { if = { limit = { has_country_flag = svtm_settlement } svtm_next_wave = yes } else_if = { limit = { has_country_flag = svtm_campaign } svtm_check_war = yes }
+        else_if = {
+            limit = {
+                has_country_flag = svtm_victory
+                NOT = { has_country_flag = svtm_subjects_confirmed }
+                check_variable = { svtm_wave = 10 }
+            }
+            svtm_confirm_subjects = yes
+        } } }
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = { tag = SOV has_country_flag = svtm_campaign }
+                set_country_flag = svtm_fell
+            }
+            if = {
+                limit = { has_country_flag = svtm_foe FROM = { svtm_our_side = yes } SOV = { has_country_flag = svtm_campaign } }
+                every_state = { limit = { has_state_flag = svtm_capital has_state_flag = svtm_origin_@ROOT } clr_state_flag = svtm_capital }
+            }
+        }
+    }
+}

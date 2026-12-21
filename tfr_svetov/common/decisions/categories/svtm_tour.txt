@@ -1,0 +1,7 @@
+svtm_tour = {
+    icon = SOV_russian_reformation
+    priority = 96
+    allowed = { original_tag = SOV }
+    visible = { has_country_flag = svtm_crisis }
+    visible_when_empty = yes
+}

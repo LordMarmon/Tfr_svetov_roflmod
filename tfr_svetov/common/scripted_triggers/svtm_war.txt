@@ -1,0 +1,28 @@
+svtm_our_side = { OR = { tag = SOV is_in_faction_with = SOV is_subject_of = SOV is_ally_with = SOV } }
+svtm_atlantic = {
+    exists = yes
+    svtm_our_side = no
+    capital_scope = { is_on_continent = europe }
+    NOT = { SOV = { is_subject_of = PREV } }
+    OR = {
+        has_country_flag = NATO_current_leader
+        any_allied_country = { has_country_flag = NATO_current_leader is_in_faction_with = PREV }
+        AND = {
+            NOT = { any_country = { has_country_flag = NATO_current_leader capital_scope = { is_on_continent = europe } } }
+            OR = {
+                AND = { tag = GER is_in_faction = yes }
+                is_in_faction_with = GER
+                AND = { GER = { is_in_faction = no } OR = { is_in_faction_with = FRA AND = { tag = FRA is_in_faction = yes } } }
+                AND = { GER = { is_in_faction = no } FRA = { is_in_faction = no } OR = { is_in_faction_with = ENG AND = { tag = ENG is_in_faction = yes } } }
+            }
+        }
+    }
+}
+svtm_lead = { OR = { tag = GER tag = FRA tag = ENG tag = ITA has_country_flag = NATO_current_leader } }
+svtm_secured = {
+    has_country_flag = svtm_campaign
+    has_country_flag = svtm_engaged
+    has_capitulated = no
+    NOT = { has_country_flag = svtm_fell }
+    NOT = { any_state = { has_state_flag = svtm_capital NOT = { controller = { svtm_our_side = yes } } } }
+}

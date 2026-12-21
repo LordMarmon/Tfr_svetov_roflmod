@@ -1,0 +1,2 @@
+sound = { name = "svtm_when_money" file = "svtm/when_money.wav" }
+sound = { name = "svtm_victory_march" file = "svtm/victory.wav" }

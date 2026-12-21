@@ -1,0 +1,29 @@
+svtm_tour = {
+    svtm_extra = {
+        icon = GFX_SOV_svetov
+        cost = 0
+        days_re_enable = 28
+        visible = { has_country_flag = svtm_home has_country_flag = svtm_crisis NOT = { has_country_flag = svtm_countdown } }
+        available = { check_variable = { svtm_reach < 18 } }
+        complete_effect = { svtm_reach_one = yes }
+        ai_will_do = { factor = 10 }
+    }
+    svtm_rooms = {
+        icon = GFX_SOV_decision_president_election_category
+        cost = 30
+        days_re_enable = 42
+        visible = { has_country_flag = svtm_home has_country_flag = svtm_crisis NOT = { has_country_flag = svtm_countdown } }
+        available = { check_variable = { svtm_reach < 18 } }
+        complete_effect = { svtm_reach_two = yes }
+        ai_will_do = { factor = 10 }
+    }
+    svtm_tourrail = {
+        icon = GFX_SOV_decision_SOV_conscript_railway
+        cost = 45
+        days_re_enable = 56
+        visible = { has_country_flag = svtm_home has_country_flag = svtm_crisis NOT = { has_country_flag = svtm_countdown } }
+        available = { check_variable = { svtm_reach < 18 } }
+        complete_effect = { svtm_reach_two = yes add_stability = 0.01 }
+        ai_will_do = { factor = 10 }
+    }
+}

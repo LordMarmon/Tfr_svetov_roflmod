@@ -1,0 +1,103 @@
+svtm_movement = {
+    svtm_draft_open = {
+        icon = GFX_SOV_decision_president_election_category
+        cost = 0
+        days_re_enable = 1
+        visible = { svtm_in_office = yes NOT = { has_country_flag = svtm_ratified } is_ai = no NOT = { has_country_flag = svtm_drafting } }
+        available = { always = yes }
+        complete_effect = { set_country_flag = svtm_drafting svtm_count_laws = yes }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_stream = {
+        icon = GFX_SOV_svetov
+        cost = 30
+        days_re_enable = 35
+        visible = { svtm_in_office = yes NOT = { has_country_flag = svtm_ratified } }
+        available = { check_variable = { svtm_votes < 10 } }
+        complete_effect = { svtm_gain = yes }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_rail = {
+        icon = GFX_SOV_decision_SOV_conscript_railway
+        cost = 55
+        days_re_enable = 70
+        visible = { svtm_in_office = yes NOT = { has_country_flag = svtm_ratified } has_completed_focus = svtm_town }
+        available = { check_variable = { svtm_votes < 9 } }
+        complete_effect = { svtm_gain_two = yes add_stability = 0.01 }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_sponsor = {
+        icon = GFX_SOV_decision_SOV_oligarch_support
+        cost = 0
+        days_re_enable = 45
+        visible = { svtm_in_office = yes NOT = { has_country_flag = svtm_ratified } has_completed_focus = svtm_press }
+        available = { check_variable = { svtm_votes > 0 } }
+        complete_effect = { svtm_lose = yes add_political_power = 22 }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_talk = {
+        icon = GFX_SOV_decision_president_election_category
+        cost = 40
+        fire_only_once = yes
+        visible = { svtm_in_office = yes has_idea = svtm_pickets }
+        available = { always = yes }
+        complete_effect = { remove_ideas = svtm_pickets add_stability = 0.02 svtm_gain = yes }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_advisor = {
+        icon = GFX_SOV_decision_SOV_oligarch_mil_factory
+        cost = 40
+        fire_only_once = yes
+        visible = { svtm_in_office = yes has_country_flag = svtm_offer }
+        available = { always = yes }
+        complete_effect = { clr_country_flag = svtm_offer set_country_flag = SOV_prigozhin_minister_enabled_flag add_ideas = SOV_Prigozhin army_experience = 35 svtm_lose = yes }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_retry = {
+        icon = GFX_SOV_decision_president_election_category
+        cost = 35
+        fire_only_once = yes
+        visible = { svtm_in_office = yes has_idea = svtm_minority }
+        available = { custom_trigger_tooltip = { tooltip = svtm_majority_tt svtm_has_majority = yes } svtm_ready = yes }
+        complete_effect = { svtm_verdict = yes }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_bonds = {
+        icon = GFX_SOV_decision_SOV_buy_civ_factory
+        cost = 65
+        days_re_enable = 120
+        visible = { svtm_in_office = yes has_country_flag = svtm_ratified }
+        available = { always = yes }
+        complete_effect = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+        ai_will_do = { factor = 3 }
+    }
+    svtm_replay = {
+        icon = GFX_SOV_svetov
+        cost = 0
+        priority = 100
+        days_re_enable = 1
+        visible = { svtm_in_office = yes is_ai = no NOT = { has_country_flag = svtm_on_air } NOT = { has_country_flag = svtm_victory_on_air } }
+        complete_effect = { svtm_screen = yes }
+        ai_will_do = { factor = 0 }
+    }
+    svtm_replay_victory = {
+        icon = GFX_SOV_svetov
+        priority = 99
+        cost = 0
+        days_re_enable = 1
+        visible = {
+            svtm_in_office = yes
+            is_ai = no
+            has_country_flag = svtm_victory
+            NOT = { has_country_flag = svtm_settlement }
+            NOT = { has_country_flag = svtm_victory_on_air }
+            NOT = { has_country_flag = svtm_on_air }
+            OR = {
+                has_country_flag = svtm_victory_announced
+                AND = { check_variable = { svtm_wave = 10 } NOT = { has_country_flag = svtm_victory_pending } }
+            }
+        }
+        complete_effect = { svtm_victory_screen = yes }
+        ai_will_do = { factor = 0 }
+    }
+}
