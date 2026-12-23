@@ -1,0 +1,11 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_svtm_story_85"
+        texturefile = "gfx/event_pictures/svtm_story_85.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_crown_card"
+        texturefile = "gfx/interface/svtm_crown.png"
+        legacy_lazy_load = no
+    }
+}

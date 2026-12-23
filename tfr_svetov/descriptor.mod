@@ -1,4 +1,4 @@
-version="4.6.0"
+version="4.16.0"
 name="TFR submod - Svetov | Dvizhukha"
 tags={ "Alternative History" "National Focuses" "Events" }
 dependencies={ "The Fire Rises" }

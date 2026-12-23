@@ -1,1 +1,1 @@
-category = { name = "svtm_broadcast_audio" soundeffects = { svtm_when_money svtm_victory_march } }
+category = { name = "svtm_broadcast_audio" soundeffects = { svtm_when_money svtm_victory_march svtm_crown_bells } }

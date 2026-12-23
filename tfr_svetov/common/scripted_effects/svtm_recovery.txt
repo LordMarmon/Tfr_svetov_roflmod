@@ -1,0 +1,268 @@
+# The monthly hook calls this before restoring the separate weekly leader bonus.
+svtm_apply_base_bonus = {
+    set_variable = { svtm_rec_paid = gdp_var }
+    clamp_variable = { var = svtm_rec_paid min = 0 max = 2000000 }
+    multiply_variable = { svtm_rec_paid = svtm_rec_gdp }
+    add_to_variable = { gdp_var = svtm_rec_paid }
+    clamp_variable = { var = gdp_var max = 2000000 }
+}
+svtm_refresh_recovery = {
+    # Strip the previous award and bank before applying a new rate between monthly ticks.
+    subtract_from_variable = { gdp_var = svtm_rec_paid }
+    subtract_from_variable = { gdp_var = svtm_bank }
+    clamp_variable = { var = gdp_var min = 0 }
+    svtm_apply_base_bonus = yes
+    add_to_variable = { gdp_var = svtm_bank }
+    clamp_variable = { var = gdp_var max = 2000000 }
+    svtm_sync_gdp = yes
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = svtm_recovery } } }
+        add_dynamic_modifier = { modifier = svtm_recovery }
+    }
+    force_update_dynamic_modifier = yes
+}
+svtm_recovery_init = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_enabled } }
+        set_country_flag = svtm_rec_enabled
+        set_variable = { svtm_rec_paid = 0 }
+        set_variable = { svtm_rec_count = 0 }
+        set_variable = { svtm_rec_output = 0 }
+        set_variable = { svtm_rec_gdp = 0 }
+        set_variable = { svtm_rec_goods = 0 }
+        set_variable = { svtm_rec_arms = 0 }
+        set_variable = { svtm_rec_civ = 0 }
+    }
+}
+
+svtm_reform_audit = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_audit } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_audit
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.01 }
+        if = {
+            limit = { OR = { has_idea = SOV_national_catastrophe has_idea = SOV_national_catastrophe2 has_idea = SOV_national_catastrophe3 } }
+            SOV_decrease_national_catastrophe = yes
+        }
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_cuts_law = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_cuts_law } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_cuts_law
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.02 }
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_shop = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_shop } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_shop
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.02 }
+        increase_society = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_borders = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_borders } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_borders
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.03 }
+        increase_farming = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_fund = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_fund } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_fund
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.02 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.02 }
+        increase_poverty = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_auction = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_auction } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_auction
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.04 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.04 }
+        add_to_variable = { svtm_rec_civ = 0.01 }
+        increase_industry = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_railway = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_railway } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_railway
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.02 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.03 }
+        add_to_variable = { svtm_rec_civ = 0.03 }
+        increase_farming = yes
+        if = {
+            limit = { OR = { has_idea = SOV_national_catastrophe has_idea = SOV_national_catastrophe2 has_idea = SOV_national_catastrophe3 } }
+            SOV_decrease_national_catastrophe = yes
+        }
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_registry = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_registry } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_registry
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.03 }
+        increase_society = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_boom = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_boom } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_boom
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.03 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.03 }
+        add_to_variable = { svtm_rec_civ = 0.02 }
+        increase_industry = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_escort = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_escort } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_escort
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.04 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.04 }
+        add_to_variable = { svtm_rec_civ = 0.01 }
+        if = { limit = { NOT = { has_country_flag = svtm_arm_done_station } } increase_military = yes }
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_mutual = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_mutual } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_mutual
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.01 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        add_to_variable = { svtm_rec_goods = -0.01 }
+        add_to_variable = { svtm_rec_arms = 0.01 }
+        add_to_variable = { svtm_rec_civ = 0.02 }
+        increase_poverty = yes
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_tax_floor = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_tax_floor } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_tax_floor
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_gdp = 0.01 }
+        svtm_refresh_recovery = yes
+    }
+}
+
+svtm_reform_prosperity = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_rec_done_prosperity } }
+        svtm_recovery_init = yes
+        set_country_flag = svtm_rec_done_prosperity
+        add_to_variable = { svtm_rec_count = 1 }
+        add_to_variable = { svtm_rec_output = 0.06 }
+        add_to_variable = { svtm_rec_gdp = 0.04 }
+        add_to_variable = { svtm_rec_goods = -0.03 }
+        add_to_variable = { svtm_rec_arms = 0.06 }
+        add_to_variable = { svtm_rec_civ = 0.05 }
+        if = { limit = { NOT = { has_country_flag = svtm_arm_done_vets } } increase_military = yes }
+        if = { limit = { has_idea = SOV_national_catastrophe } remove_ideas = SOV_national_catastrophe }
+        if = { limit = { has_idea = SOV_national_catastrophe2 } remove_ideas = SOV_national_catastrophe2 }
+        if = { limit = { has_idea = SOV_national_catastrophe3 } remove_ideas = SOV_national_catastrophe3 }
+        if = { limit = { has_idea = SOV_devastated_industry_idea } remove_ideas = SOV_devastated_industry_idea }
+        if = { limit = { has_idea = SOV_devastated_industry2_idea } remove_ideas = SOV_devastated_industry2_idea }
+        if = { limit = { has_idea = SOV_devastated_industry3_idea } remove_ideas = SOV_devastated_industry3_idea }
+        if = { limit = { has_idea = SOV_devastated_industry4_idea } remove_ideas = SOV_devastated_industry4_idea }
+        svtm_refresh_recovery = yes
+    }
+}
+# Older campaigns receive only the new rewards, without replaying story events.
+svtm_restore_reforms = {
+    if = { limit = { has_completed_focus = svtm_audit } svtm_reform_audit = yes }
+    if = { limit = { has_completed_focus = svtm_cuts_law } svtm_reform_cuts_law = yes }
+    if = { limit = { has_completed_focus = svtm_shop } svtm_reform_shop = yes }
+    if = { limit = { has_completed_focus = svtm_borders } svtm_reform_borders = yes }
+    if = { limit = { has_completed_focus = svtm_fund } svtm_reform_fund = yes }
+    if = { limit = { has_completed_focus = svtm_auction } svtm_reform_auction = yes }
+    if = { limit = { has_completed_focus = svtm_railway } svtm_reform_railway = yes }
+    if = { limit = { has_completed_focus = svtm_registry } svtm_reform_registry = yes }
+    if = { limit = { has_completed_focus = svtm_boom } svtm_reform_boom = yes }
+    if = { limit = { has_completed_focus = svtm_escort } svtm_reform_escort = yes }
+    if = { limit = { has_completed_focus = svtm_mutual } svtm_reform_mutual = yes }
+    if = { limit = { has_completed_focus = svtm_prosperity } svtm_reform_prosperity = yes }
+    if = { limit = { has_completed_focus = svtm_tax_floor } svtm_reform_tax_floor = yes }
+}

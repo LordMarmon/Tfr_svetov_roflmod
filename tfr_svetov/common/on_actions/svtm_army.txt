@@ -1,0 +1,15 @@
+on_actions = {
+    on_daily_SOV = {
+        effect = {
+            if = {
+                limit = {
+                    svtm_in_office = yes
+                    has_completed_focus = svtm_station
+                    NOT = { has_country_flag = svtm_arm_migrated }
+                }
+                set_country_flag = svtm_arm_migrated
+                svtm_restore_army = yes
+            }
+        }
+    }
+}

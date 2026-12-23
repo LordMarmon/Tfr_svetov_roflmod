@@ -116,7 +116,7 @@ if ($useTrack) {
 
 $utf = New-Object System.Text.UTF8Encoding($false)
 [IO.Directory]::CreateDirectory($dst) | Out-Null
-[IO.File]::WriteAllText($marker,'TFR submod - Svetov 4.6.0',$utf)
+[IO.File]::WriteAllText($marker,'TFR submod - Svetov 4.16.0',$utf)
 foreach ($file in Get-ChildItem -LiteralPath $src -Recurse -File) {
     $to = Join-Path $dst ($file.FullName.Substring($src.Length+1))
     [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($to)) | Out-Null

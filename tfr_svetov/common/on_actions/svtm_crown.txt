@@ -1,0 +1,27 @@
+on_actions = {
+    on_daily_SOV = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = svtm_victory
+                    NOT = { has_country_flag = svtm_crowned }
+                    has_country_flag = svtm_victory_announced
+                    NOT = { has_country_flag = svtm_crown_wait }
+                    NOT = { has_country_flag = svtm_settlement }
+                    NOT = { has_country_flag = svtm_victory_pending }
+                    NOT = { has_country_flag = svtm_defeat }
+                    NOT = { has_country_flag = svtm_campaign }
+                    OR = {
+                        is_ai = yes
+                        AND = {
+                            NOT = { has_country_flag = svtm_victory_on_air }
+                            NOT = { has_country_flag = svtm_on_air }
+                        }
+                    }
+                    svtm_in_office = yes
+                }
+                country_event = { id = svtmotion.85 }
+            }
+        }
+    }
+}

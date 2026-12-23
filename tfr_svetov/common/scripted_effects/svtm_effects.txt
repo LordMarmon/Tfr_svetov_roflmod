@@ -35,6 +35,10 @@ svtm_growth = {
     clamp_temp_variable = { var = svtm_delta max = svtm_room }
     add_to_variable = { svtm_bank = svtm_delta }
     add_to_variable = { gdp_var = svtm_delta }
+    svtm_sync_gdp = yes
+    check_gdp = yes
+}
+svtm_sync_gdp = {
     set_variable = { gdp_billion_var = gdp_var }
     set_variable = { gdp_trillion_var = gdp_var }
     multiply_variable = { gdp_trillion_var = 0.001 }
@@ -52,11 +56,15 @@ svtm_growth = {
     set_variable = { gdp_total_million_var = gdp_total_var }
     clamp_variable = { var = gdp_total_million_var max = 2147 }
     multiply_variable = { gdp_total_million_var = 1000 }
-    check_gdp = yes
 }
 svtm_restore_growth = {
     if = {
         limit = { tag = SOV has_country_flag = svtm_active }
+        # TFR has just rebuilt GDP from scratch. Only base production gets this multiplier.
+        if = {
+            limit = { has_country_flag = svtm_rec_enabled }
+            svtm_apply_base_bonus = yes
+        }
         add_to_variable = { gdp_var = svtm_bank }
         clamp_variable = { var = gdp_var max = 2000000 }
     }

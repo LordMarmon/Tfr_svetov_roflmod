@@ -1,0 +1,334 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_svtm_story_1"
+        texturefile = "gfx/event_pictures/svtm_story_1.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_10"
+        texturefile = "gfx/event_pictures/svtm_story_10.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_11"
+        texturefile = "gfx/event_pictures/svtm_story_11.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_12"
+        texturefile = "gfx/event_pictures/svtm_story_12.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_13"
+        texturefile = "gfx/event_pictures/svtm_story_13.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_14"
+        texturefile = "gfx/event_pictures/svtm_story_14.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_15"
+        texturefile = "gfx/event_pictures/svtm_story_15.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_16"
+        texturefile = "gfx/event_pictures/svtm_story_16.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_17"
+        texturefile = "gfx/event_pictures/svtm_story_17.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_18"
+        texturefile = "gfx/event_pictures/svtm_story_18.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_19"
+        texturefile = "gfx/event_pictures/svtm_story_19.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_2"
+        texturefile = "gfx/event_pictures/svtm_story_2.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_20"
+        texturefile = "gfx/event_pictures/svtm_story_20.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_21"
+        texturefile = "gfx/event_pictures/svtm_story_21.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_24"
+        texturefile = "gfx/event_pictures/svtm_story_24.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_25"
+        texturefile = "gfx/event_pictures/svtm_story_25.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_26"
+        texturefile = "gfx/event_pictures/svtm_story_26.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_27"
+        texturefile = "gfx/event_pictures/svtm_story_27.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_28"
+        texturefile = "gfx/event_pictures/svtm_story_28.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_29"
+        texturefile = "gfx/event_pictures/svtm_story_29.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_3"
+        texturefile = "gfx/event_pictures/svtm_story_3.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_30"
+        texturefile = "gfx/event_pictures/svtm_story_30.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_31"
+        texturefile = "gfx/event_pictures/svtm_story_31.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_32"
+        texturefile = "gfx/event_pictures/svtm_story_32.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_33"
+        texturefile = "gfx/event_pictures/svtm_story_33.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_34"
+        texturefile = "gfx/event_pictures/svtm_story_34.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_35"
+        texturefile = "gfx/event_pictures/svtm_story_35.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_36"
+        texturefile = "gfx/event_pictures/svtm_story_36.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_37"
+        texturefile = "gfx/event_pictures/svtm_story_37.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_38"
+        texturefile = "gfx/event_pictures/svtm_story_38.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_39"
+        texturefile = "gfx/event_pictures/svtm_story_39.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_40"
+        texturefile = "gfx/event_pictures/svtm_story_40.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_41"
+        texturefile = "gfx/event_pictures/svtm_story_41.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_42"
+        texturefile = "gfx/event_pictures/svtm_story_42.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_43"
+        texturefile = "gfx/event_pictures/svtm_story_43.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_44"
+        texturefile = "gfx/event_pictures/svtm_story_44.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_45"
+        texturefile = "gfx/event_pictures/svtm_story_45.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_46"
+        texturefile = "gfx/event_pictures/svtm_story_46.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_47"
+        texturefile = "gfx/event_pictures/svtm_story_47.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_48"
+        texturefile = "gfx/event_pictures/svtm_story_48.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_49"
+        texturefile = "gfx/event_pictures/svtm_story_49.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_5"
+        texturefile = "gfx/event_pictures/svtm_story_5.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_50"
+        texturefile = "gfx/event_pictures/svtm_story_50.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_51"
+        texturefile = "gfx/event_pictures/svtm_story_51.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_52"
+        texturefile = "gfx/event_pictures/svtm_story_52.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_53"
+        texturefile = "gfx/event_pictures/svtm_story_53.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_54"
+        texturefile = "gfx/event_pictures/svtm_story_54.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_55"
+        texturefile = "gfx/event_pictures/svtm_story_55.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_56"
+        texturefile = "gfx/event_pictures/svtm_story_56.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_57"
+        texturefile = "gfx/event_pictures/svtm_story_57.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_58"
+        texturefile = "gfx/event_pictures/svtm_story_58.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_59"
+        texturefile = "gfx/event_pictures/svtm_story_59.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_6"
+        texturefile = "gfx/event_pictures/svtm_story_6.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_60"
+        texturefile = "gfx/event_pictures/svtm_story_60.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_61"
+        texturefile = "gfx/event_pictures/svtm_story_61.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_62"
+        texturefile = "gfx/event_pictures/svtm_story_62.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_63"
+        texturefile = "gfx/event_pictures/svtm_story_63.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_64"
+        texturefile = "gfx/event_pictures/svtm_story_64.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_65"
+        texturefile = "gfx/event_pictures/svtm_story_65.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_66"
+        texturefile = "gfx/event_pictures/svtm_story_66.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_67"
+        texturefile = "gfx/event_pictures/svtm_story_67.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_68"
+        texturefile = "gfx/event_pictures/svtm_story_68.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_69"
+        texturefile = "gfx/event_pictures/svtm_story_69.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_7"
+        texturefile = "gfx/event_pictures/svtm_story_7.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_70"
+        texturefile = "gfx/event_pictures/svtm_story_70.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_71"
+        texturefile = "gfx/event_pictures/svtm_story_71.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_72"
+        texturefile = "gfx/event_pictures/svtm_story_72.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_73"
+        texturefile = "gfx/event_pictures/svtm_story_73.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_74"
+        texturefile = "gfx/event_pictures/svtm_story_74.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_75"
+        texturefile = "gfx/event_pictures/svtm_story_75.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_76"
+        texturefile = "gfx/event_pictures/svtm_story_76.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_77"
+        texturefile = "gfx/event_pictures/svtm_story_77.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_78"
+        texturefile = "gfx/event_pictures/svtm_story_78.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_79"
+        texturefile = "gfx/event_pictures/svtm_story_79.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_8"
+        texturefile = "gfx/event_pictures/svtm_story_8.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_80"
+        texturefile = "gfx/event_pictures/svtm_story_80.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_81"
+        texturefile = "gfx/event_pictures/svtm_story_81.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_82"
+        texturefile = "gfx/event_pictures/svtm_story_82.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_83"
+        texturefile = "gfx/event_pictures/svtm_story_83.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_9"
+        texturefile = "gfx/event_pictures/svtm_story_9.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_86"
+        texturefile = "gfx/event_pictures/svtm_story_86.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_87"
+        texturefile = "gfx/event_pictures/svtm_story_87.png"
+    }
+    spriteType = {
+        name = "GFX_svtm_story_88"
+        texturefile = "gfx/event_pictures/svtm_story_88.png"
+    }
+}

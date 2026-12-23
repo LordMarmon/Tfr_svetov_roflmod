@@ -696,6 +696,18 @@ spriteTypes = {
             animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
         }
     }
+    spriteType = { name = "GFX_goal_svtm_commandments" texturefile = "gfx/interface/goals/svtm/commandments.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_commandments_shine" texturefile = "gfx/interface/goals/svtm/commandments.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/commandments.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
     spriteType = { name = "GFX_goal_svtm_maproom" texturefile = "gfx/interface/goals/svtm/maproom.png" }
     spriteType = {
         name = "GFX_goal_svtm_maproom_shine" texturefile = "gfx/interface/goals/svtm/maproom.png"
@@ -774,6 +786,150 @@ spriteTypes = {
         legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
         animation = {
             animationmaskfile = "gfx/interface/goals/svtm/march.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_prosperity" texturefile = "gfx/interface/goals/svtm/prosperity.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_prosperity_shine" texturefile = "gfx/interface/goals/svtm/prosperity.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/prosperity.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_belgorod" texturefile = "gfx/interface/goals/svtm/belgorod.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_belgorod_shine" texturefile = "gfx/interface/goals/svtm/belgorod.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/belgorod.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_kuban" texturefile = "gfx/interface/goals/svtm/kuban.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_kuban_shine" texturefile = "gfx/interface/goals/svtm/kuban.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/kuban.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_don_ports" texturefile = "gfx/interface/goals/svtm/don_ports.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_don_ports_shine" texturefile = "gfx/interface/goals/svtm/don_ports.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/don_ports.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_don" texturefile = "gfx/interface/goals/svtm/don.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_don_shine" texturefile = "gfx/interface/goals/svtm/don.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/don.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_crimea" texturefile = "gfx/interface/goals/svtm/crimea.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_crimea_shine" texturefile = "gfx/interface/goals/svtm/crimea.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/crimea.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_caspian" texturefile = "gfx/interface/goals/svtm/caspian.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_caspian_shine" texturefile = "gfx/interface/goals/svtm/caspian.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/caspian.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_baltic" texturefile = "gfx/interface/goals/svtm/baltic.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_baltic_shine" texturefile = "gfx/interface/goals/svtm/baltic.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/baltic.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_caucasus" texturefile = "gfx/interface/goals/svtm/caucasus.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_caucasus_shine" texturefile = "gfx/interface/goals/svtm/caucasus.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/caucasus.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_lpr_team" texturefile = "gfx/interface/goals/svtm/lpr_team.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_lpr_team_shine" texturefile = "gfx/interface/goals/svtm/lpr_team.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/lpr_team.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_tax_floor" texturefile = "gfx/interface/goals/svtm/tax_floor.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_tax_floor_shine" texturefile = "gfx/interface/goals/svtm/tax_floor.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/tax_floor.png"
+            animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+            animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
+            animationblendmode = "add" animationtype = "scrolling"
+            animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+    }
+    spriteType = { name = "GFX_goal_svtm_nap" texturefile = "gfx/interface/goals/svtm/nap.png" }
+    spriteType = {
+        name = "GFX_goal_svtm_nap_shine" texturefile = "gfx/interface/goals/svtm/nap.png"
+        legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/svtm/nap.png"
             animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
             animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0
             animationblendmode = "add" animationtype = "scrolling"

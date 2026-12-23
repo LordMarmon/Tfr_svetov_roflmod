@@ -1,0 +1,38 @@
+ideas = {
+    head_minister = {
+        svtm_lpr_shalnev = {
+            picture = svtm_lpr_shalnev
+            allowed = { original_tag = SOV }
+            visible = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            available = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            allowed_to_remove = { always = yes }
+            cost = 50
+            traits = { svtm_lpr_shalnev_trait }
+            ai_will_do = { factor = 2 }
+        }
+    }
+    interior_minister = {
+        svtm_lpr_kichanova = {
+            picture = svtm_lpr_kichanova
+            allowed = { original_tag = SOV }
+            visible = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            available = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            allowed_to_remove = { always = yes }
+            cost = 50
+            traits = { svtm_lpr_kichanova_trait }
+            ai_will_do = { factor = 2 }
+        }
+    }
+    economic_minister = {
+        svtm_lpr_boyko = {
+            picture = svtm_lpr_boyko
+            allowed = { original_tag = SOV }
+            visible = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            available = { svtm_in_office = yes has_country_flag = svtm_lpr_roster }
+            allowed_to_remove = { always = yes }
+            cost = 50
+            traits = { svtm_lpr_boyko_trait }
+            ai_will_do = { factor = 2 }
+        }
+    }
+}

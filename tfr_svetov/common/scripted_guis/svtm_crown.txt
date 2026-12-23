@@ -1,0 +1,8 @@
+scripted_gui = {
+    svtm_crown_event = {
+        context_type = player_context
+        window_name = "svtm_crown_window"
+        visible = { has_country_flag = svtm_crown_on_air }
+        effects = { svtm_crown_close_click = { clr_country_flag = svtm_crown_on_air } }
+    }
+}

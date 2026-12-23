@@ -1,0 +1,9 @@
+svtm_recovery = {
+    icon = GFX_idea_SOV_industrial_automization_idea
+    enable = { tag = SOV }
+    industrial_capacity_factory = svtm_rec_output
+    consumer_goods_factor = svtm_rec_goods
+    production_speed_arms_factory_factor = svtm_rec_arms
+    production_speed_industrial_complex_factor = svtm_rec_civ
+    custom_modifier_tooltip = svtm_recovery_gdp_tt
+}

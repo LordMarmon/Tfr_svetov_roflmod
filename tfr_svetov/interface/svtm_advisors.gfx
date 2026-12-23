@@ -3,4 +3,20 @@ spriteTypes = {
         name = "GFX_idea_svtm_conway"
         texturefile = "gfx/interface/ideas/svtm_conway.png"
     }
+    spriteType = {
+        name = "GFX_idea_svtm_lpr_shalnev"
+        texturefile = "gfx/interface/ideas/svtm_lpr_shalnev.png"
+    }
+    spriteType = {
+        name = "GFX_idea_svtm_lpr_kichanova"
+        texturefile = "gfx/interface/ideas/svtm_lpr_kichanova.png"
+    }
+    spriteType = {
+        name = "GFX_idea_svtm_lpr_boyko"
+        texturefile = "gfx/interface/ideas/svtm_lpr_boyko.png"
+    }
+    spriteType = {
+        name = "GFX_idea_svtm_nap_security"
+        texturefile = "gfx/interface/ideas/svtm_nap_security.png"
+    }
 }

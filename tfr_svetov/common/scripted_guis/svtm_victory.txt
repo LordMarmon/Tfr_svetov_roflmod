@@ -3,6 +3,7 @@ scripted_gui = {
         context_type = player_context
         window_name = "svtm_victory_window"
         visible = { has_country_flag = svtm_victory_on_air }
-        effects = { svtm_victory_close_click = { clr_country_flag = svtm_victory_on_air } }
+        effects = { svtm_victory_close_click = { clr_country_flag = svtm_victory_on_air
+            if = { limit = { has_country_flag = svtm_crown_queued } svtm_crown_screen = yes } } }
     }
 }

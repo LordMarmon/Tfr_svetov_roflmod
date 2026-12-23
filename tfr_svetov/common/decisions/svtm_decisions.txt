@@ -76,7 +76,7 @@ svtm_movement = {
         cost = 0
         priority = 100
         days_re_enable = 1
-        visible = { svtm_in_office = yes is_ai = no NOT = { has_country_flag = svtm_on_air } NOT = { has_country_flag = svtm_victory_on_air } }
+        visible = { svtm_in_office = yes is_ai = no NOT = { has_country_flag = svtm_on_air } NOT = { has_country_flag = svtm_victory_on_air } NOT = { has_country_flag = svtm_crown_on_air } }
         complete_effect = { svtm_screen = yes }
         ai_will_do = { factor = 0 }
     }
@@ -90,7 +90,7 @@ svtm_movement = {
             is_ai = no
             has_country_flag = svtm_victory
             NOT = { has_country_flag = svtm_settlement }
-            NOT = { has_country_flag = svtm_victory_on_air }
+            NOT = { has_country_flag = svtm_victory_on_air } NOT = { has_country_flag = svtm_crown_on_air }
             NOT = { has_country_flag = svtm_on_air }
             OR = {
                 has_country_flag = svtm_victory_announced
@@ -98,6 +98,64 @@ svtm_movement = {
             }
         }
         complete_effect = { svtm_victory_screen = yes }
+        ai_will_do = { factor = 0 }
+    }
+    svtm_replay_crown = {
+        icon = GFX_SOV_svetov
+        priority = 98
+        cost = 0
+        days_re_enable = 1
+        visible = {
+            svtm_in_office = yes
+            is_ai = no
+            has_country_flag = svtm_crown_shown
+            NOT = { has_country_flag = svtm_on_air }
+            NOT = { has_country_flag = svtm_victory_on_air }
+            NOT = { has_country_flag = svtm_crown_on_air }
+        }
+        complete_effect = { svtm_crown_screen = yes }
+        ai_will_do = { factor = 0 }
+    }
+    svtm_invite_shalnev = {
+        icon = GFX_SOV_svetov
+        priority = 91
+        cost = 50
+        days_re_enable = 1
+        visible = {
+            svtm_in_office = yes
+            has_country_flag = svtm_lpr_interviews
+            NOT = { has_idea = svtm_lpr_shalnev }
+        }
+        available = { has_country_flag = svtm_lpr_roster NOT = { has_idea = svtm_lpr_shalnev } }
+        complete_effect = { add_ideas = svtm_lpr_shalnev }
+        ai_will_do = { factor = 0 }
+    }
+    svtm_invite_kichanova = {
+        icon = GFX_SOV_svetov
+        priority = 91
+        cost = 50
+        days_re_enable = 1
+        visible = {
+            svtm_in_office = yes
+            has_country_flag = svtm_lpr_interviews
+            NOT = { has_idea = svtm_lpr_kichanova }
+        }
+        available = { has_country_flag = svtm_lpr_roster NOT = { has_idea = svtm_lpr_kichanova } }
+        complete_effect = { add_ideas = svtm_lpr_kichanova }
+        ai_will_do = { factor = 0 }
+    }
+    svtm_invite_boyko = {
+        icon = GFX_SOV_svetov
+        priority = 91
+        cost = 50
+        days_re_enable = 1
+        visible = {
+            svtm_in_office = yes
+            has_country_flag = svtm_lpr_interviews
+            NOT = { has_idea = svtm_lpr_boyko }
+        }
+        available = { has_country_flag = svtm_lpr_roster NOT = { has_idea = svtm_lpr_boyko } }
+        complete_effect = { add_ideas = svtm_lpr_boyko }
         ai_will_do = { factor = 0 }
     }
 }

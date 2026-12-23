@@ -1,0 +1,47 @@
+guiTypes = {
+    containerWindowType = {
+        name = "svtm_crown_window"
+        size = { width = 1001 height = 639 }
+        position = { x = 0 y = 0 }
+        orientation = center
+        origo = center
+        moveable = yes
+        clipping = no
+        background = { name = "svtm_crown_card" spriteType = "GFX_svtm_crown_card" }
+        iconType = {
+            name = "svtm_crown_frame"
+            spriteType = "GFX_Super_event_bg"
+            position = { x = 0 y = 0 }
+        }
+        instantTextBoxType = {
+            name = "svtm_crown_location"
+            position = { x = 112 y = 11 }
+            font = "VCR02_14"
+            text = "svtm_crown_place"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 776 maxHeight = 19 fixedsize = yes format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_crown_headline"
+            position = { x = 112 y = 31 }
+            font = "VCR02_20"
+            text = "svtm_crown_title"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 776 maxHeight = 26 fixedsize = yes format = center
+        }
+        instantTextBoxType = {
+            name = "svtm_crown_text"
+            position = { x = 205 y = 440 }
+            font = "VCR02_16"
+            text = "svtm_crown_quote"
+            borderSize = { x = 0 y = 0 }
+            maxWidth = 590 maxHeight = 130 fixedsize = yes format = center
+        }
+        buttonType = {
+            name = "svtm_crown_close"
+            position = { x = 350 y = 585 }
+            buttonText = "svtm_crown_button" buttonFont = "VCR02_16"
+            quadTextureSprite = "GFX_spacebar" clicksound = click_ok
+        }
+    }
+}

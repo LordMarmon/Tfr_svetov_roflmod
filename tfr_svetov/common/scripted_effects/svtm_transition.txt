@@ -62,6 +62,7 @@ svtm_victory_broadcast = {
         }
         clr_country_flag = svtm_victory_pending
         set_country_flag = svtm_victory_announced
+        set_country_flag = { flag = svtm_crown_wait value = 1 days = 7 }
         log = "SVTM45 treaty signed"
         if = {
             limit = { NOT = { has_global_flag = super_events_off_flag } }

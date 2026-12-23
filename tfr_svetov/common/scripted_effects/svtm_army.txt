@@ -1,0 +1,166 @@
+# One permanent modifier, updated from completed focuses. Story events live in the tree only.
+svtm_arm_init = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_enabled } }
+        set_country_flag = svtm_arm_enabled
+        set_variable = { svtm_arm_attack = 0 }
+        set_variable = { svtm_arm_defence = 0 }
+        set_variable = { svtm_arm_org = 0 }
+        set_variable = { svtm_arm_count = 0 }
+    }
+}
+svtm_arm_refresh = {
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = svtm_army_rebuilt } } }
+        add_dynamic_modifier = { modifier = svtm_army_rebuilt }
+    }
+    force_update_dynamic_modifier = yes
+}
+# The two post-defeat recovery steps are shared with escort and prosperity.
+# Training beyond those steps stops at the first tier without combat penalties.
+svtm_arm_training = {
+    if = {
+        limit = { OR = { has_idea = lower_military has_idea = low_military has_idea = medium_military has_idea = high_military } }
+        increase_military = yes
+    }
+}
+svtm_arm_reform_station = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_station } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_station
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.01 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.03 }
+        if = { limit = { NOT = { has_country_flag = svtm_rec_done_escort } } increase_military = yes }
+        if = {
+            limit = { OR = { has_idea = SOV_national_catastrophe has_idea = SOV_national_catastrophe2 has_idea = SOV_national_catastrophe3 } }
+            SOV_decrease_national_catastrophe = yes
+        }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_cook = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_cook } NOT = { has_country_flag = svtm_arm_done_staff } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_cook
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.06 }
+        add_to_variable = { svtm_arm_defence = 0.01 }
+        add_to_variable = { svtm_arm_org = 0.02 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_staff = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_staff } NOT = { has_country_flag = svtm_arm_done_cook } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_staff
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.01 }
+        add_to_variable = { svtm_arm_defence = 0.06 }
+        add_to_variable = { svtm_arm_org = 0.02 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_vets = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_vets } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_vets
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.02 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.04 }
+        if = { limit = { NOT = { has_country_flag = svtm_rec_done_prosperity } } increase_military = yes }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_depots = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_depots } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_depots
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.04 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.01 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_signals = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_signals } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_signals
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.02 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.04 }
+        svtm_arm_training = yes
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_reservists = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_reservists } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_reservists
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.01 }
+        add_to_variable = { svtm_arm_defence = 0.04 }
+        add_to_variable = { svtm_arm_org = 0.02 }
+        svtm_arm_training = yes
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_corridors = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_corridors } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_corridors
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.04 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.01 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_vaduz = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_vaduz } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_vaduz
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.01 }
+        add_to_variable = { svtm_arm_defence = 0.03 }
+        add_to_variable = { svtm_arm_org = 0.01 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_arm_reform_march = {
+    if = {
+        limit = { NOT = { has_country_flag = svtm_arm_done_march } }
+        svtm_arm_init = yes
+        set_country_flag = svtm_arm_done_march
+        add_to_variable = { svtm_arm_count = 1 }
+        add_to_variable = { svtm_arm_attack = 0.04 }
+        add_to_variable = { svtm_arm_defence = 0.02 }
+        add_to_variable = { svtm_arm_org = 0.02 }
+        svtm_arm_refresh = yes
+    }
+}
+svtm_restore_army = {
+    if = { limit = { has_completed_focus = svtm_station } svtm_arm_reform_station = yes }
+    if = { limit = { has_completed_focus = svtm_cook } svtm_arm_reform_cook = yes }
+    if = { limit = { has_completed_focus = svtm_staff } svtm_arm_reform_staff = yes }
+    if = { limit = { has_completed_focus = svtm_vets } svtm_arm_reform_vets = yes }
+    if = { limit = { has_completed_focus = svtm_depots } svtm_arm_reform_depots = yes }
+    if = { limit = { has_completed_focus = svtm_signals } svtm_arm_reform_signals = yes }
+    if = { limit = { has_completed_focus = svtm_reservists } svtm_arm_reform_reservists = yes }
+    if = { limit = { has_completed_focus = svtm_corridors } svtm_arm_reform_corridors = yes }
+    if = { limit = { has_completed_focus = svtm_vaduz } svtm_arm_reform_vaduz = yes }
+    if = { limit = { has_completed_focus = svtm_march } svtm_arm_reform_march = yes }
+}

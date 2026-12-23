@@ -1,0 +1,21 @@
+svtm_crown_screen = {
+    clr_country_flag = svtm_crown_queued
+    set_country_flag = svtm_crown_on_air
+    scoped_play_song = "one_minute_of_silence"
+    scoped_sound_effect = svtm_crown_bells
+    log = "SVTM coronation screen [This.GetTag]"
+}
+svtm_crown_broadcast = {
+    if = {
+        limit = { NOT = { has_global_flag = super_events_off_flag } }
+        if = { limit = { is_ai = no } svtm_crown_screen = yes }
+        every_other_country = {
+            limit = { is_ai = no }
+            if = {
+                limit = { has_country_flag = svtm_victory_on_air }
+                set_country_flag = svtm_crown_queued
+            }
+            else = { svtm_crown_screen = yes }
+        }
+    }
+}

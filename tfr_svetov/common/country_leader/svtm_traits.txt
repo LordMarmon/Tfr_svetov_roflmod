@@ -1,4 +1,8 @@
 leader_traits = {
+    svtm_autocrat = {
+        random = no
+        custom_modifier_tooltip = svtm_autocrat_tt
+    }
     svtm_degenerate = {
         random = no
         weekly_manpower = 10000
@@ -9,5 +13,20 @@ leader_traits = {
         political_power_factor = 0.15
         consumer_goods_factor = -0.04
         custom_modifier_tooltip = svtm_conway_prices_tt
+    }
+    svtm_lpr_shalnev_trait = {
+        random = no
+        political_power_factor = 0.10
+        stability_factor = 0.03
+    }
+    svtm_lpr_kichanova_trait = {
+        random = no
+        stability_factor = 0.05
+        drift_defence_factor = 0.10
+    }
+    svtm_lpr_boyko_trait = {
+        random = no
+        industrial_capacity_factory = 0.05
+        consumer_goods_factor = -0.03
     }
 }

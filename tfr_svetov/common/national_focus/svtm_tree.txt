@@ -1,14 +1,16 @@
 focus_tree = {
     id = svtm_tree
     country = { factor = 0 }
-    continuous_focus_position = { x = 1670 y = 1300 }
+    continuous_focus_position = { x = 1750 y = 1450 }
+
+    # POLITICS
     focus = {
         id = svtm_live
         icon = GFX_goal_svtm_live
-        x = 5
+        x = 14
         y = 0
         cost = 1
-        
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         ai_will_do = { factor = 5 }
         completion_reward = {
             SOV_decrease_national_catastrophe = yes add_stability = 0.04 add_political_power = 60
@@ -16,11 +18,26 @@ focus_tree = {
         }
     }
     focus = {
+        id = svtm_town
+        icon = GFX_goal_svtm_town
+        x = 14
+        y = 1
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_live }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_law3a_grant
+            country_event = { id = svtmotion.2 }
+        }
+    }
+    focus = {
         id = svtm_lustration
         icon = GFX_goal_svtm_lustration
-        x = 3
+        x = 11
         y = 1
         cost = 2
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_live }
         ai_will_do = { factor = 5 }
         completion_reward = {
@@ -29,86 +46,30 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_audit
-        icon = GFX_goal_svtm_audit
-        x = 1
-        y = 1
-        cost = 2
-        prerequisite = { focus = svtm_live }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law1a_grant
-            add_political_power = 45 svtm_gain = yes
-            country_event = { id = svtmotion.41 }
-        }
-    }
-    focus = {
-        id = svtm_town
-        icon = GFX_goal_svtm_town
-        x = 5
-        y = 1
-        cost = 2
-        prerequisite = { focus = svtm_live }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law3a_grant
-            country_event = { id = svtmotion.2 }
-        }
-    }
-    focus = {
-        id = svtm_station
-        icon = GFX_goal_svtm_station
-        x = 9
-        y = 1
-        cost = 2
-        prerequisite = { focus = svtm_live }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            army_experience = 20 add_war_support = 0.05 add_stability = 0.03
-            country_event = { id = svtmotion.42 }
-        }
-    }
-    focus = {
-        id = svtm_cuts_law
-        icon = GFX_goal_svtm_cuts_law
-        x = 0
+        id = svtm_lpr_team
+        icon = GFX_goal_svtm_lpr_team
+        x = 11
         y = 2
-        cost = 3
-        prerequisite = { focus = svtm_audit }
-        
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_lustration }
+        available = { svtm_in_office = yes }
         ai_will_do = { factor = 5 }
         completion_reward = {
-            decrease_welfare = yes add_ideas = svtm_cuts svtm_lose = yes add_political_power = 70
-            country_event = { id = svtmotion.43 }
-        }
-    }
-    focus = {
-        id = svtm_shop
-        icon = GFX_goal_svtm_shop
-        x = 2
-        y = 2
-        cost = 3
-        prerequisite = { focus = svtm_audit }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law2a_grant
-            SOV_decrease_devastated_ind = yes add_ideas = svtm_shops
-            country_event = { id = svtmotion.44 }
+            custom_effect_tooltip = svtm_lpr_team_tt
+            hidden_effect = { set_country_flag = svtm_lpr_roster }
+            country_event = { id = svtmotion.86 }
         }
     }
     focus = {
         id = svtm_census_law
         icon = GFX_goal_svtm_census_law
-        x = 4
+        x = 13
         y = 2
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_town }
         mutually_exclusive = { focus = svtm_universal }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             set_country_flag = svtm_no_pension_vote add_ideas = svtm_census svtm_lose_two = yes country_event = { id = svtmotion.3 }
@@ -117,12 +78,12 @@ focus_tree = {
     focus = {
         id = svtm_universal
         icon = GFX_goal_svtm_universal
-        x = 6
+        x = 15
         y = 2
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_town }
         mutually_exclusive = { focus = svtm_census_law }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             svtm_gain = yes add_stability = 0.04 add_political_power = -35
@@ -130,69 +91,13 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_cook
-        icon = GFX_goal_svtm_cook
-        x = 8
-        y = 2
-        cost = 3
-        prerequisite = { focus = svtm_station }
-        mutually_exclusive = { focus = svtm_staff }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            country_event = { id = svtmotion.4 }
-        }
-    }
-    focus = {
-        id = svtm_staff
-        icon = GFX_goal_svtm_staff
-        x = 10
-        y = 2
-        cost = 3
-        prerequisite = { focus = svtm_station }
-        mutually_exclusive = { focus = svtm_cook }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            army_experience = 25 add_war_support = 0.04 svtm_gain = yes
-            country_event = { id = svtmotion.46 }
-        }
-    }
-    focus = {
-        id = svtm_fund
-        icon = GFX_goal_svtm_fund
-        x = 0
-        y = 3
-        cost = 2
-        prerequisite = { focus = svtm_cuts_law }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            decrease_welfare = yes country_event = { id = svtmotion.5 }
-        }
-    }
-    focus = {
-        id = svtm_auction
-        icon = GFX_goal_svtm_auction
-        x = 2
-        y = 3
-        cost = 3
-        prerequisite = { focus = svtm_shop }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law2b_grant
-            country_event = { id = svtmotion.6 }
-        }
-    }
-    focus = {
         id = svtm_press
         icon = GFX_goal_svtm_press
-        x = 5
+        x = 14
         y = 3
-        cost = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_census_law focus = svtm_universal }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             custom_effect_tooltip = svtm_law4a_grant
@@ -201,43 +106,28 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_vets
-        icon = GFX_goal_svtm_vets
-        x = 9
-        y = 3
-        cost = 3
-        prerequisite = { focus = svtm_cook focus = svtm_staff }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law5a_grant
-            add_war_support = 0.06 army_experience = 15 SOV_decrease_national_catastrophe = yes
-            country_event = { id = svtmotion.48 }
-        }
-    }
-    focus = {
-        id = svtm_boom
-        icon = GFX_goal_svtm_boom
-        x = 2
+        id = svtm_civic
+        icon = GFX_goal_svtm_civic
+        x = 11
         y = 4
-        cost = 3
-        prerequisite = { focus = svtm_auction }
-        
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_press }
         ai_will_do = { factor = 5 }
         completion_reward = {
-            custom_effect_tooltip = svtm_law1b_grant
-            SOV_decrease_devastated_ind = yes add_stability = 0.04
-            country_event = { id = svtmotion.49 }
+            custom_effect_tooltip = svtm_law4b_grant
+            add_political_power = 45 add_stability = -0.01
+            country_event = { id = svtmotion.55 }
         }
     }
     focus = {
         id = svtm_debate
         icon = GFX_goal_svtm_debate
-        x = 5
+        x = 14
         y = 4
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_press }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             custom_effect_tooltip = svtm_law3b_grant
@@ -245,30 +135,32 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_borders
-        icon = GFX_goal_svtm_borders
-        x = 9
-        y = 4
-        cost = 3
-        prerequisite = { focus = svtm_vets }
-        
+        id = svtm_school
+        icon = GFX_goal_svtm_school
+        x = 11
+        y = 5
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_civic }
         ai_will_do = { factor = 5 }
         completion_reward = {
-            custom_effect_tooltip = svtm_law5b_grant
-            add_political_power = 30 svtm_gain = yes add_stability = 0.02
-            country_event = { id = svtmotion.50 }
+            add_stability = 0.03 svtm_gain = yes
+            country_event = { id = svtmotion.56 }
         }
     }
     focus = {
         id = svtm_congress
         icon = GFX_goal_svtm_congress
-        x = 5
+        x = 14
         y = 5
-        cost = 3
-        prerequisite = { focus = svtm_boom }
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_debate }
-        prerequisite = { focus = svtm_borders }
-        
+        available = {
+            has_completed_focus = svtm_boom
+            has_completed_focus = svtm_borders
+            has_completed_focus = svtm_vets
+        }
         ai_will_do = { factor = 5 }
         completion_reward = {
             SOV_decrease_national_catastrophe = yes add_political_power = 50 country_event = { id = svtmotion.8 }
@@ -277,12 +169,12 @@ focus_tree = {
     focus = {
         id = svtm_night
         icon = GFX_goal_svtm_night
-        x = 3
+        x = 12
         y = 6
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_congress }
         mutually_exclusive = { focus = svtm_cities }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             set_country_flag = svtm_minarchy add_stability = 0.03
@@ -292,12 +184,12 @@ focus_tree = {
     focus = {
         id = svtm_cities
         icon = GFX_goal_svtm_cities
-        x = 7
+        x = 16
         y = 6
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_congress }
         mutually_exclusive = { focus = svtm_night }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             set_country_flag = svtm_cities add_political_power = 40
@@ -305,11 +197,26 @@ focus_tree = {
         }
     }
     focus = {
+        id = svtm_court
+        icon = GFX_goal_svtm_court
+        x = 11
+        y = 7
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_night }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_stability = 0.04 add_political_power = 30
+            country_event = { id = svtmotion.58 }
+        }
+    }
+    focus = {
         id = svtm_vote
         icon = GFX_goal_svtm_vote
-        x = 5
+        x = 14
         y = 7
         cost = 2
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_night focus = svtm_cities }
         available = { custom_trigger_tooltip = { tooltip = svtm_need_five svtm_ready = yes } }
         ai_will_do = { factor = 5 }
@@ -318,125 +225,13 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_registry
-        icon = GFX_goal_svtm_registry
-        x = 0
-        y = 4
-        cost = 3
-        prerequisite = { focus = svtm_fund }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            add_political_power = 65 add_stability = 0.02
-            country_event = { id = svtmotion.53 }
-        }
-    }
-    focus = {
-        id = svtm_mutual
-        icon = GFX_goal_svtm_mutual
-        x = 0
-        y = 5
-        cost = 3
-        prerequisite = { focus = svtm_registry }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            add_stability = 0.04 svtm_gain = yes
-            country_event = { id = svtmotion.54 }
-        }
-    }
-    focus = {
-        id = svtm_civic
-        icon = GFX_goal_svtm_civic
-        x = 7
-        y = 4
-        cost = 2
-        prerequisite = { focus = svtm_press }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_law4b_grant
-            add_political_power = 45 add_stability = -0.01
-            country_event = { id = svtmotion.55 }
-        }
-    }
-    focus = {
-        id = svtm_school
-        icon = GFX_goal_svtm_school
-        x = 7
-        y = 5
-        cost = 3
-        prerequisite = { focus = svtm_civic }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            add_stability = 0.03 svtm_gain = yes
-            country_event = { id = svtmotion.56 }
-        }
-    }
-    focus = {
-        id = svtm_railway
-        icon = GFX_goal_svtm_railway
-        x = 10
-        y = 5
-        cost = 3
-        prerequisite = { focus = svtm_borders }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
-            country_event = { id = svtmotion.57 }
-        }
-    }
-    focus = {
-        id = svtm_escort
-        icon = GFX_goal_svtm_escort
-        x = 9
-        y = 6
-        cost = 3
-        prerequisite = { focus = svtm_railway }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            country_event = { id = svtmotion.24 }
-        }
-    }
-    focus = {
-        id = svtm_court
-        icon = GFX_goal_svtm_court
-        x = 2
-        y = 7
-        cost = 3
-        prerequisite = { focus = svtm_night }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            add_stability = 0.04 add_political_power = 30
-            country_event = { id = svtmotion.58 }
-        }
-    }
-    focus = {
-        id = svtm_seal
-        icon = GFX_goal_svtm_seal
-        x = 0
-        y = 8
-        cost = 3
-        prerequisite = { focus = svtm_court }
-        
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            add_political_power = 75
-            country_event = { id = svtmotion.59 }
-        }
-    }
-    focus = {
         id = svtm_ports
         icon = GFX_goal_svtm_ports
-        x = 8
+        x = 17
         y = 7
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_cities }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             add_stability = 0.02 add_war_support = 0.03
@@ -444,13 +239,27 @@ focus_tree = {
         }
     }
     focus = {
+        id = svtm_seal
+        icon = GFX_goal_svtm_seal
+        x = 11
+        y = 8
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_court }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_political_power = 75
+            country_event = { id = svtmotion.59 }
+        }
+    }
+    focus = {
         id = svtm_private
         icon = GFX_goal_svtm_private
-        x = 10
+        x = 17
         y = 8
-        cost = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_ports }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             add_political_power = 50 add_stability = 0.02
@@ -460,9 +269,10 @@ focus_tree = {
     focus = {
         id = svtm_charter
         icon = GFX_goal_svtm_charter
-        x = 5
+        x = 14
         y = 9
-        cost = 3
+        cost = 2
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_vote }
         prerequisite = { focus = svtm_seal focus = svtm_private }
         available = { has_country_flag = svtm_ratified }
@@ -474,23 +284,38 @@ focus_tree = {
     focus = {
         id = svtm_last
         icon = GFX_goal_svtm_last
-        x = 5
+        x = 14
         y = 10
         cost = 4
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_charter }
-        
         ai_will_do = { factor = 5 }
         completion_reward = {
             country_event = { id = svtmotion.26 }
         }
     }
     focus = {
+        id = svtm_commandments
+        icon = GFX_goal_svtm_commandments
+        x = 14
+        y = 11
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_last }
+        available = { svtm_in_office = yes }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            country_event = { id = svtmotion.84 }
+        }
+    }
+    focus = {
         id = svtm_maproom
         icon = GFX_goal_svtm_maproom
-        x = 5
-        y = 11
-        cost = 3
-        prerequisite = { focus = svtm_last }
+        x = 14
+        y = 12
+        cost = 2
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_commandments }
         available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
         ai_will_do = { factor = 5 }
         completion_reward = {
@@ -498,84 +323,650 @@ focus_tree = {
         }
     }
     focus = {
-        id = svtm_depots
-        icon = GFX_goal_svtm_depots
-        x = 1
-        y = 12
-        cost = 4
+        id = svtm_march
+        icon = GFX_goal_svtm_march
+        x = 14
+        y = 13
+        cost = 5
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
         prerequisite = { focus = svtm_maproom }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
+        available = {
+            svtm_in_office = yes
+            has_country_flag = svtm_ratified
+            has_completed_focus = svtm_corridors
+            has_completed_focus = svtm_vaduz
+            custom_trigger_tooltip = { tooltip = svtm_has_target any_other_country = { svtm_atlantic = yes } }
+            NOT = { has_country_flag = svtm_campaign }
+        }
         ai_will_do = { factor = 5 }
         completion_reward = {
-            army_experience = 30 country_event = { id = svtmotion.66 }
+            custom_effect_tooltip = svtm_arm_reform_march_tt
+            hidden_effect = { svtm_arm_reform_march = yes }
+            custom_effect_tooltip = svtm_war_tt hidden_effect = { svtm_begin_war = yes } country_event = { id = svtmotion.71 }
+        }
+    }
+
+    # Regional agreements
+    focus = {
+        id = svtm_belgorod
+        icon = GFX_goal_svtm_belgorod
+        x = 9
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_town }
+        available = { svtm_in_office = yes }
+        bypass = { owns_state = 240 owns_state = 1283 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_belgorod_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 240 } }
+                    transfer_state = 240
+                }
+                add_state_core = 240
+                if = {
+                    limit = { NOT = { owns_state = 1283 } }
+                    transfer_state = 1283
+                }
+                add_state_core = 1283
+            }
+            country_event = { id = svtmotion.76 }
+        }
+    }
+    focus = {
+        id = svtm_kuban
+        icon = GFX_goal_svtm_kuban
+        x = 19
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_town }
+        available = { svtm_in_office = yes }
+        bypass = { owns_state = 234 owns_state = 235 owns_state = 1330 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_kuban_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 234 } }
+                    transfer_state = 234
+                }
+                add_state_core = 234
+                if = {
+                    limit = { NOT = { owns_state = 235 } }
+                    transfer_state = 235
+                }
+                add_state_core = 235
+                if = {
+                    limit = { NOT = { owns_state = 1330 } }
+                    transfer_state = 1330
+                }
+                add_state_core = 1330
+            }
+            country_event = { id = svtmotion.77 }
+        }
+    }
+    focus = {
+        id = svtm_don_ports
+        icon = GFX_goal_svtm_don_ports
+        x = 9
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_belgorod }
+        available = { svtm_in_office = yes has_completed_focus = svtm_press }
+        bypass = { owns_state = 853 owns_state = 1396 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_don_ports_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 853 } }
+                    transfer_state = 853
+                }
+                add_state_core = 853
+                if = {
+                    limit = { NOT = { owns_state = 1396 } }
+                    transfer_state = 1396
+                }
+                add_state_core = 1396
+            }
+            country_event = { id = svtmotion.78 }
+        }
+    }
+    focus = {
+        id = svtm_don
+        icon = GFX_goal_svtm_don
+        x = 19
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_kuban }
+        available = { svtm_in_office = yes has_completed_focus = svtm_press }
+        bypass = { owns_state = 218 owns_state = 238 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_don_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 218 } }
+                    transfer_state = 218
+                }
+                add_state_core = 218
+                if = {
+                    limit = { NOT = { owns_state = 238 } }
+                    transfer_state = 238
+                }
+                add_state_core = 238
+            }
+            country_event = { id = svtmotion.79 }
+        }
+    }
+    focus = {
+        id = svtm_crimea
+        icon = GFX_goal_svtm_crimea
+        x = 9
+        y = 6
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_don_ports }
+        available = { svtm_in_office = yes has_completed_focus = svtm_congress }
+        bypass = { owns_state = 137 owns_state = 1059 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_crimea_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 137 } }
+                    transfer_state = 137
+                }
+                add_state_core = 137
+                if = {
+                    limit = { NOT = { owns_state = 1059 } }
+                    transfer_state = 1059
+                }
+                add_state_core = 1059
+            }
+            country_event = { id = svtmotion.80 }
+        }
+    }
+    focus = {
+        id = svtm_caspian
+        icon = GFX_goal_svtm_caspian
+        x = 19
+        y = 6
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_don }
+        available = { svtm_in_office = yes has_completed_focus = svtm_congress }
+        bypass = { owns_state = 237 owns_state = 236 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_caspian_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 237 } }
+                    transfer_state = 237
+                }
+                add_state_core = 237
+                if = {
+                    limit = { NOT = { owns_state = 236 } }
+                    transfer_state = 236
+                }
+                add_state_core = 236
+            }
+            country_event = { id = svtmotion.81 }
+        }
+    }
+    focus = {
+        id = svtm_baltic
+        icon = GFX_goal_svtm_baltic
+        x = 9
+        y = 8
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_crimea }
+        available = { svtm_in_office = yes has_country_flag = svtm_ratified }
+        bypass = { owns_state = 741 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_baltic_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 741 } }
+                    transfer_state = 741
+                }
+                add_state_core = 741
+            }
+            country_event = { id = svtmotion.82 }
+        }
+    }
+    focus = {
+        id = svtm_caucasus
+        icon = GFX_goal_svtm_caucasus
+        x = 19
+        y = 8
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_POLITICS }
+        prerequisite = { focus = svtm_caspian }
+        available = { svtm_in_office = yes has_country_flag = svtm_ratified }
+        bypass = { owns_state = 233 owns_state = 232 owns_state = 828 owns_state = 1284 }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_caucasus_return_tt
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { owns_state = 233 } }
+                    transfer_state = 233
+                }
+                add_state_core = 233
+                if = {
+                    limit = { NOT = { owns_state = 232 } }
+                    transfer_state = 232
+                }
+                add_state_core = 232
+                if = {
+                    limit = { NOT = { owns_state = 828 } }
+                    transfer_state = 828
+                }
+                add_state_core = 828
+                if = {
+                    limit = { NOT = { owns_state = 1284 } }
+                    transfer_state = 1284
+                }
+                add_state_core = 1284
+            }
+            country_event = { id = svtmotion.83 }
+        }
+    }
+
+    # ECONOMY
+    focus = {
+        id = svtm_audit
+        icon = GFX_goal_svtm_audit
+        x = 4
+        y = 1
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_live }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_audit_tt
+            hidden_effect = { svtm_reform_audit = yes }
+            custom_effect_tooltip = svtm_law1a_grant
+            add_political_power = 45 svtm_gain = yes
+            country_event = { id = svtmotion.41 }
+        }
+    }
+    focus = {
+        id = svtm_cuts_law
+        icon = GFX_goal_svtm_cuts_law
+        x = 1
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_audit }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_cuts_law_tt
+            hidden_effect = { svtm_reform_cuts_law = yes }
+            decrease_welfare = yes add_ideas = svtm_cuts svtm_lose = yes add_political_power = 70
+            country_event = { id = svtmotion.43 }
+        }
+    }
+    focus = {
+        id = svtm_shop
+        icon = GFX_goal_svtm_shop
+        x = 4
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_audit }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_shop_tt
+            hidden_effect = { svtm_reform_shop = yes }
+            custom_effect_tooltip = svtm_law2a_grant
+            SOV_decrease_devastated_ind = yes add_ideas = svtm_shops
+            country_event = { id = svtmotion.44 }
+        }
+    }
+    focus = {
+        id = svtm_borders
+        icon = GFX_goal_svtm_borders
+        x = 7
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_audit }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_borders_tt
+            hidden_effect = { svtm_reform_borders = yes }
+            custom_effect_tooltip = svtm_law5b_grant
+            add_political_power = 30 svtm_gain = yes add_stability = 0.02
+            country_event = { id = svtmotion.50 }
+        }
+    }
+    focus = {
+        id = svtm_fund
+        icon = GFX_goal_svtm_fund
+        x = 1
+        y = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_cuts_law }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_fund_tt
+            hidden_effect = { svtm_reform_fund = yes }
+            decrease_welfare = yes country_event = { id = svtmotion.5 }
+        }
+    }
+    focus = {
+        id = svtm_auction
+        icon = GFX_goal_svtm_auction
+        x = 4
+        y = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_shop }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_auction_tt
+            hidden_effect = { svtm_reform_auction = yes }
+            custom_effect_tooltip = svtm_law2b_grant
+            country_event = { id = svtmotion.6 }
+        }
+    }
+    focus = {
+        id = svtm_railway
+        icon = GFX_goal_svtm_railway
+        x = 7
+        y = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_borders }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_railway_tt
+            hidden_effect = { svtm_reform_railway = yes }
+            capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+            country_event = { id = svtmotion.57 }
+        }
+    }
+    focus = {
+        id = svtm_registry
+        icon = GFX_goal_svtm_registry
+        x = 1
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_fund }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_registry_tt
+            hidden_effect = { svtm_reform_registry = yes }
+            add_political_power = 65 add_stability = 0.02
+            country_event = { id = svtmotion.53 }
+        }
+    }
+    focus = {
+        id = svtm_boom
+        icon = GFX_goal_svtm_boom
+        x = 4
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_auction }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_boom_tt
+            hidden_effect = { svtm_reform_boom = yes }
+            custom_effect_tooltip = svtm_law1b_grant
+            SOV_decrease_devastated_ind = yes add_stability = 0.04
+            country_event = { id = svtmotion.49 }
+        }
+    }
+    focus = {
+        id = svtm_escort
+        icon = GFX_goal_svtm_escort
+        x = 7
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_railway }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_escort_tt
+            hidden_effect = { svtm_reform_escort = yes }
+            country_event = { id = svtmotion.24 }
+        }
+    }
+    focus = {
+        id = svtm_mutual
+        icon = GFX_goal_svtm_mutual
+        x = 1
+        y = 5
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_registry }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_mutual_tt
+            hidden_effect = { svtm_reform_mutual = yes }
+            add_stability = 0.04 svtm_gain = yes
+            country_event = { id = svtmotion.54 }
+        }
+    }
+    focus = {
+        id = svtm_tax_floor
+        icon = GFX_goal_svtm_tax_floor
+        x = 4
+        y = 5
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_boom }
+        available = { svtm_in_office = yes }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_tax_floor_tt
+            if = {
+                limit = { NOT = { has_idea = lower_taxes } }
+                add_ideas = lower_taxes
+            }
+            hidden_effect = { svtm_reform_tax_floor = yes }
+            country_event = { id = svtmotion.87 }
+        }
+    }
+    focus = {
+        id = svtm_nap
+        icon = GFX_goal_svtm_nap
+        x = 7
+        y = 5
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_escort }
+        available = { svtm_in_office = yes }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            hidden_effect = { set_country_flag = svtm_nap_unlocked }
+            add_ideas = svtm_nap_security
+            country_event = { id = svtmotion.88 }
+        }
+    }
+    focus = {
+        id = svtm_prosperity
+        icon = GFX_goal_svtm_prosperity
+        x = 4
+        y = 6
+        cost = 4
+        search_filters = { FOCUS_FILTER_SVTM_ECONOMY }
+        prerequisite = { focus = svtm_mutual }
+        prerequisite = { focus = svtm_tax_floor }
+        prerequisite = { focus = svtm_nap }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_reform_prosperity_tt
+            hidden_effect = { svtm_reform_prosperity = yes }
+            country_event = { id = svtmotion.75 }
+        }
+    }
+
+    # ARMY
+    focus = {
+        id = svtm_station
+        icon = GFX_goal_svtm_station
+        x = 24
+        y = 1
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_live }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_station_tt
+            hidden_effect = { svtm_arm_reform_station = yes }
+            army_experience = 20 add_war_support = 0.05 add_stability = 0.03
+            country_event = { id = svtmotion.42 }
+        }
+    }
+    focus = {
+        id = svtm_cook
+        icon = GFX_goal_svtm_cook
+        x = 22
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_station }
+        mutually_exclusive = { focus = svtm_staff }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_cook_tt
+            hidden_effect = { svtm_arm_reform_cook = yes }
+            country_event = { id = svtmotion.4 }
+        }
+    }
+    focus = {
+        id = svtm_staff
+        icon = GFX_goal_svtm_staff
+        x = 26
+        y = 2
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_station }
+        mutually_exclusive = { focus = svtm_cook }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_staff_tt
+            hidden_effect = { svtm_arm_reform_staff = yes }
+            army_experience = 25 add_war_support = 0.04 svtm_gain = yes
+            country_event = { id = svtmotion.46 }
+        }
+    }
+    focus = {
+        id = svtm_vets
+        icon = GFX_goal_svtm_vets
+        x = 24
+        y = 3
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_cook focus = svtm_staff }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_vets_tt
+            hidden_effect = { svtm_arm_reform_vets = yes }
+            custom_effect_tooltip = svtm_law5a_grant
+            add_war_support = 0.06 army_experience = 15 SOV_decrease_national_catastrophe = yes
+            country_event = { id = svtmotion.48 }
+        }
+    }
+    focus = {
+        id = svtm_depots
+        icon = GFX_goal_svtm_depots
+        x = 21
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_vets }
+        available = { svtm_in_office = yes }
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_depots_tt
+            hidden_effect = { svtm_arm_reform_depots = yes }
+            army_experience = 30
+            capital_scope = {
+                add_extra_state_shared_building_slots = 1
+                add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+            }
+            country_event = { id = svtmotion.66 }
         }
     }
     focus = {
         id = svtm_signals
         icon = GFX_goal_svtm_signals
-        x = 5
-        y = 12
-        cost = 3
-        prerequisite = { focus = svtm_maproom }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
+        x = 24
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_vets }
+        available = { svtm_in_office = yes }
         ai_will_do = { factor = 5 }
         completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_signals_tt
+            hidden_effect = { svtm_arm_reform_signals = yes }
             air_experience = 35 country_event = { id = svtmotion.67 }
         }
     }
     focus = {
         id = svtm_reservists
         icon = GFX_goal_svtm_reservists
-        x = 9
-        y = 12
-        cost = 4
-        prerequisite = { focus = svtm_maproom }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
+        x = 27
+        y = 4
+        cost = 2.85
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
+        prerequisite = { focus = svtm_vets }
+        available = { svtm_in_office = yes }
         ai_will_do = { factor = 5 }
         completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_reservists_tt
+            hidden_effect = { svtm_arm_reform_reservists = yes }
             add_manpower = 35000 country_event = { id = svtmotion.68 }
         }
     }
     focus = {
         id = svtm_corridors
         icon = GFX_goal_svtm_corridors
-        x = 3
-        y = 13
+        x = 22
+        y = 5
         cost = 4
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
         prerequisite = { focus = svtm_depots }
         prerequisite = { focus = svtm_signals }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
+        available = { svtm_in_office = yes has_completed_focus = svtm_maproom has_country_flag = svtm_ratified }
         ai_will_do = { factor = 5 }
         completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_corridors_tt
+            hidden_effect = { svtm_arm_reform_corridors = yes }
             custom_effect_tooltip = svtm_clear_dmz hidden_effect = { svtm_clear_zone = yes } country_event = { id = svtmotion.69 }
         }
     }
     focus = {
         id = svtm_vaduz
         icon = GFX_goal_svtm_vaduz
-        x = 7
-        y = 13
+        x = 26
+        y = 5
         cost = 4
+        search_filters = { FOCUS_FILTER_SVTM_ARMY }
         prerequisite = { focus = svtm_signals }
         prerequisite = { focus = svtm_reservists }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified  }
+        available = { svtm_in_office = yes has_completed_focus = svtm_maproom has_country_flag = svtm_ratified }
         ai_will_do = { factor = 5 }
         completion_reward = {
+            custom_effect_tooltip = svtm_arm_reform_vaduz_tt
+            hidden_effect = { svtm_arm_reform_vaduz = yes }
             add_war_support = 0.05 country_event = { id = svtmotion.70 }
-        }
-    }
-    focus = {
-        id = svtm_march
-        icon = GFX_goal_svtm_march
-        x = 5
-        y = 14
-        cost = 5
-        prerequisite = { focus = svtm_corridors }
-        prerequisite = { focus = svtm_vaduz }
-        available = { svtm_in_office = yes has_country_flag = svtm_ratified custom_trigger_tooltip = { tooltip = svtm_has_target any_other_country = { svtm_atlantic = yes } } NOT = { has_country_flag = svtm_campaign } }
-        ai_will_do = { factor = 5 }
-        completion_reward = {
-            custom_effect_tooltip = svtm_war_tt hidden_effect = { svtm_begin_war = yes } country_event = { id = svtmotion.71 }
         }
     }
 }

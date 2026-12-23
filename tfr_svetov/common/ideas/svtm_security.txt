@@ -1,0 +1,28 @@
+ideas = {
+    police_laws = {
+        law = yes
+        use_list_view = yes
+        svtm_nap_security = {
+            level = 1
+            picture = svtm_nap_security
+            cost = 100
+            removal_cost = -1
+            allowed = { original_tag = SOV }
+            visible = {
+                OR = {
+                    has_idea = svtm_nap_security
+                    AND = { svtm_in_office = yes has_country_flag = svtm_nap_unlocked }
+                }
+            }
+            available = { svtm_in_office = yes has_country_flag = svtm_nap_unlocked }
+            allowed_to_remove = { always = yes }
+            modifier = {
+                stability_factor = 0.075
+                resistance_growth = -0.30
+                resistance_decay = 0.30
+                compliance_growth = 0.30
+            }
+            ai_will_do = { base = 0 }
+        }
+    }
+}

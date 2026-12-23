@@ -1,0 +1,7 @@
+svtm_army_rebuilt = {
+    icon = GFX_idea_SOV_grand_army_of_the_democratic_russia_idea
+    enable = { tag = SOV }
+    army_attack_factor = svtm_arm_attack
+    army_defence_factor = svtm_arm_defence
+    army_org_factor = svtm_arm_org
+}
